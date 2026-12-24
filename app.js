@@ -33,6 +33,7 @@ function stopAdvance() {
   clearTimeout(timer);
 }
 
+// 弹窗打开时同步收尾，异步 close 到达时可能已经开始了下一次作答。
 function pauseReview() {
   stopAdvance();
   if (state.review && result === true) renderView();
@@ -341,7 +342,7 @@ function switchReview(enabled) {
 }
 
 function showSummary() {
-  stopAdvance();
+  pauseReview();
   const { whole, byType, missing, anomalies } = summarize(paper, state.answers);
   const rate = row => row.total ? percent.format(row.correct / row.total) : '—';
   $('summaryName').textContent = paper.meta.name + ' · 共 ' + paper.questions.length + ' 题';
@@ -362,7 +363,7 @@ function showSummary() {
 }
 
 function openImage(image) {
-  stopAdvance();
+  pauseReview();
   const large = $('largeImage');
   large.src = image.src;
   large.alt = image.alt;
@@ -486,7 +487,6 @@ for (const dialog of [$('preview'), $('summary')]) {
   dialog.onclick = event => {
     if (event.target === dialog) dialog.close();
   };
-  dialog.onclose = pauseReview;
 }
 $('export').onclick = exportProgress;
 $('import').onclick = () => {
