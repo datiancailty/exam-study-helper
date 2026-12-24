@@ -1,0 +1,2953 @@
+[
+  {
+    "id": "control-B1",
+    "section": "单选",
+    "type": "single",
+    "start": 1,
+    "end": 2,
+    "stem": "下列哪项不属于油气管道 SCADA 系统的主要功能？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "数据采集与监控"
+      },
+      {
+        "label": "B",
+        "text": "远程控制"
+      },
+      {
+        "label": "C",
+        "text": "故障诊断"
+      },
+      {
+        "label": "D",
+        "text": "管道设计"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B3",
+    "section": "单选",
+    "type": "single",
+    "start": 3,
+    "end": 4,
+    "stem": "SCADA系统的中控系统通过通信网络与各（ ）或RTU通信，采集现场设备状态和工艺运行参数数据。",
+    "options": [
+      {
+        "label": "A",
+        "text": "站控系统"
+      },
+      {
+        "label": "B",
+        "text": "执行机构"
+      },
+      {
+        "label": "C",
+        "text": "中继点"
+      },
+      {
+        "label": "D",
+        "text": "现场设备"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B5",
+    "section": "单选",
+    "type": "single",
+    "start": 5,
+    "end": 6,
+    "stem": "SCADA系统与智能仪表或设备一般釆用（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "TCP/IP协议"
+      },
+      {
+        "label": "B",
+        "text": "HART协议"
+      },
+      {
+        "label": "C",
+        "text": "bacnet通信"
+      },
+      {
+        "label": "D",
+        "text": "Modbus通信"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B7",
+    "section": "单选",
+    "type": "single",
+    "start": 7,
+    "end": 8,
+    "stem": "弹性式压力计根据弹性敏感元件形状的不同，又可分为（ ）式、膜片式、膜盒式和波纹管式。",
+    "options": [
+      {
+        "label": "A",
+        "text": "真空"
+      },
+      {
+        "label": "B",
+        "text": "数字"
+      },
+      {
+        "label": "C",
+        "text": "活塞"
+      },
+      {
+        "label": "D",
+        "text": "弹簧管"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B9",
+    "section": "单选",
+    "type": "single",
+    "start": 9,
+    "end": 10,
+    "stem": "压力变送器按（ ）可分为电容式、谐振式、压阻式、力平衡式、电感式和应变式等。",
+    "options": [
+      {
+        "label": "A",
+        "text": "结构"
+      },
+      {
+        "label": "B",
+        "text": "功能"
+      },
+      {
+        "label": "C",
+        "text": "测量原理"
+      },
+      {
+        "label": "D",
+        "text": "感压元件"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B11",
+    "section": "单选",
+    "type": "single",
+    "start": 11,
+    "end": 12,
+    "stem": "智能压力变送器的核心部件是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "电流互感器"
+      },
+      {
+        "label": "B",
+        "text": "传感器"
+      },
+      {
+        "label": "C",
+        "text": "控制器"
+      },
+      {
+        "label": "D",
+        "text": "调节器"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B13",
+    "section": "单选",
+    "type": "single",
+    "start": 13,
+    "end": 14,
+    "stem": "输油气管道上使用的五阀组由高、低压阀、（ ）及两个排污阀组成。",
+    "options": [
+      {
+        "label": "A",
+        "text": "截止阀"
+      },
+      {
+        "label": "B",
+        "text": "针型阀"
+      },
+      {
+        "label": "C",
+        "text": "平衡阀"
+      },
+      {
+        "label": "D",
+        "text": "球型阀"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B15",
+    "section": "单选",
+    "type": "single",
+    "start": 15,
+    "end": 16,
+    "stem": "双金属温度仪表的感温元件是由两片（ ）系数不同的金属片叠焊在一起而制成的。",
+    "options": [
+      {
+        "label": "A",
+        "text": "导热"
+      },
+      {
+        "label": "B",
+        "text": "膨胀"
+      },
+      {
+        "label": "C",
+        "text": "线膨胀"
+      },
+      {
+        "label": "D",
+        "text": "面膨胀"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B17",
+    "section": "单选",
+    "type": "single",
+    "start": 17,
+    "end": 18,
+    "stem": "双金属温度计的结构组成由表壳、指针、（ ）双金属感温元件以及外套、固定螺帽等组成。",
+    "options": [
+      {
+        "label": "A",
+        "text": "螺旋形"
+      },
+      {
+        "label": "B",
+        "text": "弯曲形"
+      },
+      {
+        "label": "C",
+        "text": "直线形"
+      },
+      {
+        "label": "D",
+        "text": "折线形"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B19",
+    "section": "单选",
+    "type": "single",
+    "start": 19,
+    "end": 20,
+    "stem": "热电偶温度仪表是基于（ ）原理测量温度的。",
+    "options": [
+      {
+        "label": "A",
+        "text": "热敏效应"
+      },
+      {
+        "label": "B",
+        "text": "热胀效应"
+      },
+      {
+        "label": "C",
+        "text": "压电效应"
+      },
+      {
+        "label": "D",
+        "text": "热电效应"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B21",
+    "section": "单选",
+    "type": "single",
+    "start": 21,
+    "end": 22,
+    "stem": "热电偶测温原理是：只要测出（ ）的大小，就能判断测温点温度高低。",
+    "options": [
+      {
+        "label": "A",
+        "text": "热电势"
+      },
+      {
+        "label": "B",
+        "text": "热电容"
+      },
+      {
+        "label": "C",
+        "text": "热电偶"
+      },
+      {
+        "label": "D",
+        "text": "热电阻"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B23",
+    "section": "单选",
+    "type": "single",
+    "start": 23,
+    "end": 24,
+    "stem": "目前在长输管道上，热电阻温度传感器使用的标准电阻，分度号为（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "Pt300"
+      },
+      {
+        "label": "B",
+        "text": "Pt200"
+      },
+      {
+        "label": "C",
+        "text": "Pt100"
+      },
+      {
+        "label": "D",
+        "text": "Pt50"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B25",
+    "section": "单选",
+    "type": "single",
+    "start": 25,
+    "end": 26,
+    "stem": "磁致伸缩液位计主要由不导磁的探测杆、磁致伸缩线、浮球及（ ）等组成。",
+    "options": [
+      {
+        "label": "A",
+        "text": "变压器"
+      },
+      {
+        "label": "B",
+        "text": "变送器"
+      },
+      {
+        "label": "C",
+        "text": "整流器"
+      },
+      {
+        "label": "D",
+        "text": "接触器"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B27",
+    "section": "单选",
+    "type": "single",
+    "start": 27,
+    "end": 28,
+    "stem": "差压变送器一般情况都与三阀组配套使用，当正压侧阀门有泄露时，仪表指示应该（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "偏高"
+      },
+      {
+        "label": "B",
+        "text": "偏低"
+      },
+      {
+        "label": "C",
+        "text": "不变"
+      },
+      {
+        "label": "D",
+        "text": "无法判断"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B29",
+    "section": "单选",
+    "type": "single",
+    "start": 29,
+    "end": 34,
+    "stem": "当Cosmos燃气探测器报警后进行复位报警，复位操作方法是，待确认燃气探测器指示浓度低于报警值后，再（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "在站控系统HMI上报警画面点击确认报警；"
+      },
+      {
+        "label": "B",
+        "text": "在站控系统HMI上点击Station Reset按钮；"
+      },
+      {
+        "label": "C",
+        "text": "在气体检测报警装置报警器组件VAL-2上按下Reset；"
+      },
+      {
+        "label": "D",
+        "text": "在气体检测报警装置指示计单元V2M上按下Test。"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B35",
+    "section": "单选",
+    "type": "single",
+    "start": 35,
+    "end": 37,
+    "stem": "爆炸是物质从一种状态，经过物理或化学变化，突然变成另一种状态，并放出巨大的能量。爆炸必须具备的条件不包括（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "爆炸性物质"
+      },
+      {
+        "label": "B",
+        "text": "氧气(空气)"
+      },
+      {
+        "label": "C",
+        "text": "密闭空间"
+      },
+      {
+        "label": "D",
+        "text": "点燃源"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B38",
+    "section": "单选",
+    "type": "single",
+    "start": 38,
+    "end": 39,
+    "stem": "Modbus 通信时支持多种功能码，其中读取保持寄存器的功能码是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "01"
+      },
+      {
+        "label": "B",
+        "text": "03"
+      },
+      {
+        "label": "C",
+        "text": "04"
+      },
+      {
+        "label": "D",
+        "text": "16"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B40",
+    "section": "单选",
+    "type": "single",
+    "start": 40,
+    "end": 41,
+    "stem": "管道仪表流程图中，天然气的介质代号为（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "PG"
+      },
+      {
+        "label": "B",
+        "text": "AR"
+      },
+      {
+        "label": "C",
+        "text": "NG"
+      },
+      {
+        "label": "D",
+        "text": "FL"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B42",
+    "section": "单选",
+    "type": "single",
+    "start": 42,
+    "end": 43,
+    "stem": "防爆区域的仪表设备带电开盖检查前，应通过可燃气体检测仪确认可燃气体浓度不超过（ ）LEL。",
+    "options": [
+      {
+        "label": "A",
+        "text": "10%"
+      },
+      {
+        "label": "B",
+        "text": "15%"
+      },
+      {
+        "label": "C",
+        "text": "30%"
+      },
+      {
+        "label": "D",
+        "text": "50%"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B44",
+    "section": "单选",
+    "type": "single",
+    "start": 44,
+    "end": 45,
+    "stem": "双金属温度计安装、使用的工作温度值在其最大量程的（ ）处。",
+    "options": [
+      {
+        "label": "A",
+        "text": "1/3～1/2"
+      },
+      {
+        "label": "B",
+        "text": "1/3～2/3"
+      },
+      {
+        "label": "C",
+        "text": "1/3～3/4"
+      },
+      {
+        "label": "D",
+        "text": "1/2～2/3"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B46",
+    "section": "单选",
+    "type": "single",
+    "start": 46,
+    "end": 47,
+    "stem": "通过差压式流量计的流量越大，节流装置前、后的压差（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "越不标准"
+      },
+      {
+        "label": "B",
+        "text": "越难以计量"
+      },
+      {
+        "label": "C",
+        "text": "越大"
+      },
+      {
+        "label": "D",
+        "text": "不成比例"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B48",
+    "section": "单选",
+    "type": "single",
+    "start": 48,
+    "end": 52,
+    "stem": "Rosemount 3051压力变送器出现读数不稳定的故障时，应（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "检查变送器是否正确标定"
+      },
+      {
+        "label": "B",
+        "text": "检验测量阻尼是否正确设置"
+      },
+      {
+        "label": "C",
+        "text": "检验输出在不在报警状态"
+      },
+      {
+        "label": "D",
+        "text": "检验信号端子是否接通电源"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B53",
+    "section": "单选",
+    "type": "single",
+    "start": 53,
+    "end": 54,
+    "stem": "下列哪项是安全仪表系统（SIS）的核心标准（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "IEC61508"
+      },
+      {
+        "label": "B",
+        "text": "ISO9001"
+      },
+      {
+        "label": "C",
+        "text": "API670"
+      },
+      {
+        "label": "D",
+        "text": "ANSI B16.5"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B55",
+    "section": "单选",
+    "type": "single",
+    "start": 55,
+    "end": 56,
+    "stem": "在防爆区域，仪表应满足的防爆等级是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "IP65"
+      },
+      {
+        "label": "B",
+        "text": "Ex d"
+      },
+      {
+        "label": "C",
+        "text": "NEMA 4x"
+      },
+      {
+        "label": "D",
+        "text": "SIL3"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B57",
+    "section": "单选",
+    "type": "single",
+    "start": 57,
+    "end": 58,
+    "stem": "HART协议支持的通信方式是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "模拟量信号叠加数字量信号"
+      },
+      {
+        "label": "B",
+        "text": "纯数字信号"
+      },
+      {
+        "label": "C",
+        "text": "无线传输"
+      },
+      {
+        "label": "D",
+        "text": "光纤传输"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B59",
+    "section": "单选",
+    "type": "single",
+    "start": 59,
+    "end": 60,
+    "stem": "ControlWave Micro系列PLC的PSSM模块，正常情况下哪个指示灯常亮（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "IDLE"
+      },
+      {
+        "label": "B",
+        "text": "WD"
+      },
+      {
+        "label": "C",
+        "text": "LED1"
+      },
+      {
+        "label": "D",
+        "text": "LED 1~6"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B61",
+    "section": "单选",
+    "type": "single",
+    "start": 61,
+    "end": 62,
+    "stem": "下列哪种因素会影响油气管道 SCADA 系统的实时性？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "数据采集周期"
+      },
+      {
+        "label": "B",
+        "text": "通信网络延迟"
+      },
+      {
+        "label": "C",
+        "text": "系统处理能力"
+      },
+      {
+        "label": "D",
+        "text": "以上都是"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B63",
+    "section": "单选",
+    "type": "single",
+    "start": 63,
+    "end": 65,
+    "stem": "站场ESD系统采用是Honeyewell的Safety Manager系统，冗余CPU配置，正常运行时两个QPP模块的窗口显示（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "Running  Running"
+      },
+      {
+        "label": "B",
+        "text": "Running with flt  CPReady"
+      },
+      {
+        "label": "C",
+        "text": "Running with flt  Halt"
+      },
+      {
+        "label": "D",
+        "text": "Running  Sync"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B66",
+    "section": "单选",
+    "type": "single",
+    "start": 66,
+    "end": 67,
+    "stem": "Honeywell Safety Manager 的编程语言是：（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "梯形图"
+      },
+      {
+        "label": "B",
+        "text": "功能块图"
+      },
+      {
+        "label": "C",
+        "text": "结构化文本"
+      },
+      {
+        "label": "D",
+        "text": "以上都是"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B68",
+    "section": "单选",
+    "type": "single",
+    "start": 68,
+    "end": 69,
+    "stem": "Honeywell Safety Manager 采用哪种冗余架构来提高系统可靠性？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "二重化DMR"
+      },
+      {
+        "label": "B",
+        "text": "三重化TMQ"
+      },
+      {
+        "label": "C",
+        "text": "四重化QMR"
+      },
+      {
+        "label": "D",
+        "text": "以上都是"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B71",
+    "section": "多选",
+    "type": "multi",
+    "start": 71,
+    "end": 72,
+    "stem": "模拟量输入信号回路排查中,当AI回路出现故障时，应从现场依次排查设备供电、（ ）、浪涌保护器、AI模块通道等是否正常。",
+    "options": [
+      {
+        "label": "A",
+        "text": "回路电流"
+      },
+      {
+        "label": "B",
+        "text": "回路电压"
+      },
+      {
+        "label": "C",
+        "text": "整流回路"
+      },
+      {
+        "label": "D",
+        "text": "保险端子"
+      }
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B73",
+    "section": "多选",
+    "type": "multi",
+    "start": 73,
+    "end": 74,
+    "stem": "ControlWave Micro通信模块一般有4个通信接口，接口类型可以是（ ）或Modem，每个接口都有工作状态指示灯。",
+    "options": [
+      {
+        "label": "A",
+        "text": "RS232"
+      },
+      {
+        "label": "B",
+        "text": "RS485"
+      },
+      {
+        "label": "C",
+        "text": "Radio"
+      },
+      {
+        "label": "D",
+        "text": "CPU234"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B75",
+    "section": "多选",
+    "type": "multi",
+    "start": 75,
+    "end": 76,
+    "stem": "ControlWave过程控制器的AI模块的状态指示类亮红色时，其功能为（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "失败状态"
+      },
+      {
+        "label": "B",
+        "text": "正常状态"
+      },
+      {
+        "label": "C",
+        "text": "未识别板"
+      },
+      {
+        "label": "D",
+        "text": "范围内的AI"
+      }
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B77",
+    "section": "多选",
+    "type": "multi",
+    "start": 77,
+    "end": 78,
+    "stem": "ControlWave过程控制器CPU模块运行期间Port80代码窗口显示的代码包括（ ）等。",
+    "options": [
+      {
+        "label": "A",
+        "text": "BA"
+      },
+      {
+        "label": "B",
+        "text": "BC"
+      },
+      {
+        "label": "C",
+        "text": "BE"
+      },
+      {
+        "label": "D",
+        "text": "BF"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B79",
+    "section": "多选",
+    "type": "multi",
+    "start": 79,
+    "end": 80,
+    "stem": "AB ControlLogix系统的CPU模块的FORCE指示灯为solid amber时，表示（ ） 。",
+    "options": [
+      {
+        "label": "A",
+        "text": "RS232通讯"
+      },
+      {
+        "label": "B",
+        "text": "强制置数被使能"
+      },
+      {
+        "label": "C",
+        "text": "强制的数值存在或不存在"
+      },
+      {
+        "label": "D",
+        "text": "数据收发"
+      }
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B81",
+    "section": "多选",
+    "type": "multi",
+    "start": 81,
+    "end": 82,
+    "stem": "常用的测温元件有（ ）等。",
+    "options": [
+      {
+        "label": "A",
+        "text": "热电偶"
+      },
+      {
+        "label": "B",
+        "text": "热电阻"
+      },
+      {
+        "label": "C",
+        "text": "双金属温度计"
+      },
+      {
+        "label": "D",
+        "text": "压力式温度计"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B83",
+    "section": "多选",
+    "type": "multi",
+    "start": 83,
+    "end": 84,
+    "stem": "可燃气体探测器是对单一或多种可燃气体浓度响应的探测器，包括（ ） 类型。",
+    "options": [
+      {
+        "label": "A",
+        "text": "半导体式"
+      },
+      {
+        "label": "B",
+        "text": "催化燃烧式"
+      },
+      {
+        "label": "C",
+        "text": "可控硅式"
+      },
+      {
+        "label": "D",
+        "text": "红外光学式"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B85",
+    "section": "多选",
+    "type": "multi",
+    "start": 85,
+    "end": 86,
+    "stem": "火焰报警器应至少能输出2个报警信号，用于（ ）报警。",
+    "options": [
+      {
+        "label": "A",
+        "text": "火焰"
+      },
+      {
+        "label": "B",
+        "text": "故障"
+      },
+      {
+        "label": "C",
+        "text": "温度"
+      },
+      {
+        "label": "D",
+        "text": "短路"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B87",
+    "section": "多选",
+    "type": "multi",
+    "start": 87,
+    "end": 88,
+    "stem": "火焰报警器应具有（ ）及报警复位功能，在其面板上应有相应的测试按钮和复位按钮。",
+    "options": [
+      {
+        "label": "A",
+        "text": "各种功能测试"
+      },
+      {
+        "label": "B",
+        "text": "声光报警测试"
+      },
+      {
+        "label": "C",
+        "text": "温度报警测试"
+      },
+      {
+        "label": "D",
+        "text": "压力报警测试"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B89",
+    "section": "多选",
+    "type": "multi",
+    "start": 89,
+    "end": 90,
+    "stem": "火焰探测器应选用（ ）混合探测器或红外三频复合探测器,并对火焰所产生的红外线与紫外线具有灵敏的检测能力。",
+    "options": [
+      {
+        "label": "A",
+        "text": "红外"
+      },
+      {
+        "label": "B",
+        "text": "紫外"
+      },
+      {
+        "label": "C",
+        "text": "伽马"
+      },
+      {
+        "label": "D",
+        "text": "温感"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B91",
+    "section": "多选",
+    "type": "multi",
+    "start": 91,
+    "end": 92,
+    "stem": "输油气管道使用的温度变送器技术指标包含准确度、（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "稳定性"
+      },
+      {
+        "label": "B",
+        "text": "环境温度"
+      },
+      {
+        "label": "C",
+        "text": "防爆等级"
+      },
+      {
+        "label": "D",
+        "text": "防护等级"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B93",
+    "section": "多选",
+    "type": "multi",
+    "start": 93,
+    "end": 94,
+    "stem": "双金属温度计选用时要充分考虑实际应用环境和要求，如（ ）、被测介质种类及环境危险性等。",
+    "options": [
+      {
+        "label": "A",
+        "text": "表盘直径"
+      },
+      {
+        "label": "B",
+        "text": "准确度等级"
+      },
+      {
+        "label": "C",
+        "text": "安装固定方式"
+      },
+      {
+        "label": "D",
+        "text": "电路电压"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B95",
+    "section": "多选",
+    "type": "multi",
+    "start": 95,
+    "end": 96,
+    "stem": "压力变送器一般由（ ）等部件组成。",
+    "options": [
+      {
+        "label": "A",
+        "text": "压力敏感元件"
+      },
+      {
+        "label": "B",
+        "text": "转换元件"
+      },
+      {
+        "label": "C",
+        "text": "测量电路"
+      },
+      {
+        "label": "D",
+        "text": "主导管"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B97",
+    "section": "多选",
+    "type": "multi",
+    "start": 97,
+    "end": 98,
+    "stem": "弹性式压力仪表常见弹性元件包括弹簧管、（ ）等。",
+    "options": [
+      {
+        "label": "A",
+        "text": "膜片"
+      },
+      {
+        "label": "B",
+        "text": "膜盒"
+      },
+      {
+        "label": "C",
+        "text": "波纹管"
+      },
+      {
+        "label": "D",
+        "text": "弹簧"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B99",
+    "section": "多选",
+    "type": "multi",
+    "start": 99,
+    "end": 100,
+    "stem": "压力变送器现场检定时，应选压力变送器测量范围或输出信号的0%、（ ）、100%五个点为标准值进行校准。",
+    "options": [
+      {
+        "label": "A",
+        "text": "25%"
+      },
+      {
+        "label": "B",
+        "text": "45%"
+      },
+      {
+        "label": "C",
+        "text": "50%"
+      },
+      {
+        "label": "D",
+        "text": "75%"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B101",
+    "section": "多选",
+    "type": "multi",
+    "start": 101,
+    "end": 102,
+    "stem": "通过站控系统BristolBabcock PLC的冗余控制器指示灯可以查看（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "主备CPU运行状态"
+      },
+      {
+        "label": "B",
+        "text": "主备电源状态"
+      },
+      {
+        "label": "C",
+        "text": "主备CPU故障状态"
+      },
+      {
+        "label": "D",
+        "text": "Com口通信状态"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B103",
+    "section": "多选",
+    "type": "multi",
+    "start": 103,
+    "end": 104,
+    "stem": "SCADA系统的组成部分包括（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "RTU（远程终端单元）"
+      },
+      {
+        "label": "B",
+        "text": "HMI（人机界面）"
+      },
+      {
+        "label": "C",
+        "text": "PLC（可编程控制器）"
+      },
+      {
+        "label": "D",
+        "text": "通信网络"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B105",
+    "section": "多选",
+    "type": "multi",
+    "start": 105,
+    "end": 106,
+    "stem": "以下属于防爆电气设备类型的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "隔爆型（Exd）"
+      },
+      {
+        "label": "B",
+        "text": "本安型(Exi)"
+      },
+      {
+        "label": "C",
+        "text": "正压型（Ex p）"
+      },
+      {
+        "label": "D",
+        "text": "充油型(Ex o)"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B107",
+    "section": "多选",
+    "type": "multi",
+    "start": 107,
+    "end": 108,
+    "stem": "下列哪些因素会影响压力变送器的测量精度？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "安装位置"
+      },
+      {
+        "label": "B",
+        "text": "环境温度"
+      },
+      {
+        "label": "C",
+        "text": "介质特性"
+      },
+      {
+        "label": "D",
+        "text": "电源电压"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B109",
+    "section": "多选",
+    "type": "multi",
+    "start": 109,
+    "end": 110,
+    "stem": "通过Safety builder可以查看诊断信息，诊断信息的内容包括：（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "模块类型"
+      },
+      {
+        "label": "B",
+        "text": "故障代码"
+      },
+      {
+        "label": "C",
+        "text": "时间标签"
+      },
+      {
+        "label": "D",
+        "text": "模块数量"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B111",
+    "section": "多选",
+    "type": "multi",
+    "start": 111,
+    "end": 112,
+    "stem": "下列哪些技术可以提高油气管道 SCADA 系统的安全性？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "数据加密"
+      },
+      {
+        "label": "B",
+        "text": "用户认证"
+      },
+      {
+        "label": "C",
+        "text": "防火墙"
+      },
+      {
+        "label": "D",
+        "text": "入侵检测"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B113",
+    "section": "多选",
+    "type": "multi",
+    "start": 113,
+    "end": 114,
+    "stem": "油气管道 SCADA 系统的主要功能包括：（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "数据采集与监控"
+      },
+      {
+        "label": "B",
+        "text": "远程控制"
+      },
+      {
+        "label": "C",
+        "text": "故障诊断"
+      },
+      {
+        "label": "D",
+        "text": "管道设计"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B115",
+    "section": "多选",
+    "type": "multi",
+    "start": 115,
+    "end": 115,
+    "stem": "自动调节系统的主要组成部分包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "调节器"
+      },
+      {
+        "label": "B",
+        "text": "调节阀"
+      },
+      {
+        "label": "C",
+        "text": "调节对象"
+      },
+      {
+        "label": "D",
+        "text": "变送器"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B116",
+    "section": "多选",
+    "type": "multi",
+    "start": 116,
+    "end": 116,
+    "stem": "自动调节系统按调节规律分类包括哪些类型？",
+    "options": [
+      {
+        "label": "A",
+        "text": "比例调节"
+      },
+      {
+        "label": "B",
+        "text": "比例积分调节"
+      },
+      {
+        "label": "C",
+        "text": "比例微分调节"
+      },
+      {
+        "label": "D",
+        "text": "比例积分微分调节"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B117",
+    "section": "多选",
+    "type": "multi",
+    "start": 117,
+    "end": 117,
+    "stem": "仪表测量中的五大参数包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "温度"
+      },
+      {
+        "label": "B",
+        "text": "压力"
+      },
+      {
+        "label": "C",
+        "text": "物位"
+      },
+      {
+        "label": "D",
+        "text": "流量"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B118",
+    "section": "多选",
+    "type": "multi",
+    "start": 118,
+    "end": 118,
+    "stem": "数字电路中的基本逻辑关系包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "与"
+      },
+      {
+        "label": "B",
+        "text": "或"
+      },
+      {
+        "label": "C",
+        "text": "非"
+      },
+      {
+        "label": "D",
+        "text": "异或"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B119",
+    "section": "多选",
+    "type": "multi",
+    "start": 119,
+    "end": 119,
+    "stem": "自动调节系统常用的参数整定方法有哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "经验法"
+      },
+      {
+        "label": "B",
+        "text": "衰减曲线法"
+      },
+      {
+        "label": "C",
+        "text": "临界比例度法"
+      },
+      {
+        "label": "D",
+        "text": "反应曲线法"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B120",
+    "section": "多选",
+    "type": "multi",
+    "start": 120,
+    "end": 120,
+    "stem": "执行机构接收的信号类型包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "连续的控制电压信号"
+      },
+      {
+        "label": "B",
+        "text": "控制电流信号"
+      },
+      {
+        "label": "C",
+        "text": "数字量信号"
+      },
+      {
+        "label": "D",
+        "text": "开关量信号"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B121",
+    "section": "多选",
+    "type": "multi",
+    "start": 121,
+    "end": 121,
+    "stem": "可编程调节器采用的国际标准模拟信号包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "1～5V 电压信号"
+      },
+      {
+        "label": "B",
+        "text": "4～20mA 电流信号"
+      },
+      {
+        "label": "C",
+        "text": "0～10V 电压信号"
+      },
+      {
+        "label": "D",
+        "text": "0～20mA 电流信号"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B122",
+    "section": "多选",
+    "type": "multi",
+    "start": 122,
+    "end": 122,
+    "stem": "DCS 系统的组成部分包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "过程输入输出接口单元"
+      },
+      {
+        "label": "B",
+        "text": "过程控制单元"
+      },
+      {
+        "label": "C",
+        "text": "CRT 操作站"
+      },
+      {
+        "label": "D",
+        "text": "高速数据通路"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B123",
+    "section": "多选",
+    "type": "multi",
+    "start": 123,
+    "end": 123,
+    "stem": "按集成块功能分类，集成电路包括哪些类型？",
+    "options": [
+      {
+        "label": "A",
+        "text": "数字集成电路"
+      },
+      {
+        "label": "B",
+        "text": "模拟集成电路"
+      },
+      {
+        "label": "C",
+        "text": "混合集成电路"
+      },
+      {
+        "label": "D",
+        "text": "光电集成电路"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B124",
+    "section": "多选",
+    "type": "multi",
+    "start": 124,
+    "end": 124,
+    "stem": "前馈调节系统的特点包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "根据干扰大小进行调节"
+      },
+      {
+        "label": "B",
+        "text": "为开环调节系统"
+      },
+      {
+        "label": "C",
+        "text": "使用专用调节器"
+      },
+      {
+        "label": "D",
+        "text": "能克服多种干扰"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B125",
+    "section": "多选",
+    "type": "multi",
+    "start": 125,
+    "end": 125,
+    "stem": "流量测量的节流装置包括哪些类型？",
+    "options": [
+      {
+        "label": "A",
+        "text": "孔板"
+      },
+      {
+        "label": "B",
+        "text": "喷嘴"
+      },
+      {
+        "label": "C",
+        "text": "文丘利管"
+      },
+      {
+        "label": "D",
+        "text": "转子流量计"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B126",
+    "section": "多选",
+    "type": "multi",
+    "start": 126,
+    "end": 126,
+    "stem": "调节器加入微分作用的作用包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "克服对象纯滞后"
+      },
+      {
+        "label": "B",
+        "text": "克服对象惯性滞后"
+      },
+      {
+        "label": "C",
+        "text": "减少动态偏差"
+      },
+      {
+        "label": "D",
+        "text": "消除静态偏差"
+      }
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B127",
+    "section": "多选",
+    "type": "multi",
+    "start": 127,
+    "end": 127,
+    "stem": "热电偶测温需要注意的因素包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "热电势大小"
+      },
+      {
+        "label": "B",
+        "text": "冷端温度补偿"
+      },
+      {
+        "label": "C",
+        "text": "补偿导线极性"
+      },
+      {
+        "label": "D",
+        "text": "环境湿度"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B128",
+    "section": "多选",
+    "type": "multi",
+    "start": 128,
+    "end": 128,
+    "stem": "压力变送器调校的内容包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "基本误差校验"
+      },
+      {
+        "label": "B",
+        "text": "再现性试验"
+      },
+      {
+        "label": "C",
+        "text": "环境温度试验"
+      },
+      {
+        "label": "D",
+        "text": "长期运行漂移试验"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B129",
+    "section": "多选",
+    "type": "multi",
+    "start": 129,
+    "end": 129,
+    "stem": "差压式流量计的组成部分包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "节流装置"
+      },
+      {
+        "label": "B",
+        "text": "导压管"
+      },
+      {
+        "label": "C",
+        "text": "变送器"
+      },
+      {
+        "label": "D",
+        "text": "显示仪表"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B130",
+    "section": "多选",
+    "type": "multi",
+    "start": 130,
+    "end": 130,
+    "stem": "以下哪些因素会影响调节阀的实际可调比？",
+    "options": [
+      {
+        "label": "A",
+        "text": "阀芯结构"
+      },
+      {
+        "label": "B",
+        "text": "配管状况"
+      },
+      {
+        "label": "C",
+        "text": "介质温度"
+      },
+      {
+        "label": "D",
+        "text": "环境振动"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B131",
+    "section": "多选",
+    "type": "multi",
+    "start": 131,
+    "end": 131,
+    "stem": "热电阻常用的测温材料包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "铂"
+      },
+      {
+        "label": "B",
+        "text": "铜"
+      },
+      {
+        "label": "C",
+        "text": "镍"
+      },
+      {
+        "label": "D",
+        "text": "锰铜"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B132",
+    "section": "多选",
+    "type": "multi",
+    "start": 132,
+    "end": 132,
+    "stem": "测量误差按表示方法分类包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "绝对误差"
+      },
+      {
+        "label": "B",
+        "text": "相对误差"
+      },
+      {
+        "label": "C",
+        "text": "系统误差"
+      },
+      {
+        "label": "D",
+        "text": "随机误差"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B133",
+    "section": "多选",
+    "type": "multi",
+    "start": 133,
+    "end": 133,
+    "stem": "浮筒液位计可能出现的故障包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "浮筒破裂"
+      },
+      {
+        "label": "B",
+        "text": "浮筒脱落"
+      },
+      {
+        "label": "C",
+        "text": "齿轮磨损"
+      },
+      {
+        "label": "D",
+        "text": "指针松动"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B134",
+    "section": "多选",
+    "type": "multi",
+    "start": 134,
+    "end": 134,
+    "stem": "负反馈在自动控制系统中的作用包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "缓解对象不平衡"
+      },
+      {
+        "label": "B",
+        "text": "实现正确控制"
+      },
+      {
+        "label": "C",
+        "text": "提高系统稳定性"
+      },
+      {
+        "label": "D",
+        "text": "增加放大倍数"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B135",
+    "section": "多选",
+    "type": "multi",
+    "start": 135,
+    "end": 135,
+    "stem": "转速传感器的类型包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "光电式"
+      },
+      {
+        "label": "B",
+        "text": "磁电式"
+      },
+      {
+        "label": "C",
+        "text": "电容式"
+      },
+      {
+        "label": "D",
+        "text": "霍尔式"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B136",
+    "section": "多选",
+    "type": "multi",
+    "start": 136,
+    "end": 136,
+    "stem": "PID 调节器的作用包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "比例作用避免过分振荡"
+      },
+      {
+        "label": "B",
+        "text": "积分作用消除静态偏差"
+      },
+      {
+        "label": "C",
+        "text": "微分作用减少动态偏差"
+      },
+      {
+        "label": "D",
+        "text": "提高测量精度"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B137",
+    "section": "多选",
+    "type": "multi",
+    "start": 137,
+    "end": 137,
+    "stem": "自动化仪表按信号形式分类包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "模拟控制仪表"
+      },
+      {
+        "label": "B",
+        "text": "数字控制仪表"
+      },
+      {
+        "label": "C",
+        "text": "气动控制仪表"
+      },
+      {
+        "label": "D",
+        "text": "电动控制仪表"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B138",
+    "section": "多选",
+    "type": "multi",
+    "start": 138,
+    "end": 138,
+    "stem": "调节阀选型时需要考虑的因素包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "介质特性"
+      },
+      {
+        "label": "B",
+        "text": "压差大小"
+      },
+      {
+        "label": "C",
+        "text": "流量要求"
+      },
+      {
+        "label": "D",
+        "text": "安装位置"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B139",
+    "section": "多选",
+    "type": "multi",
+    "start": 139,
+    "end": 139,
+    "stem": "控制仪表按结构形式分类包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "单元组合式控制仪表"
+      },
+      {
+        "label": "B",
+        "text": "基地式控制仪表"
+      },
+      {
+        "label": "C",
+        "text": "集散控制系统"
+      },
+      {
+        "label": "D",
+        "text": "现场总线控制系统"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B140",
+    "section": "多选",
+    "type": "multi",
+    "start": 140,
+    "end": 140,
+    "stem": "过程检测与控制仪表的日常维护工作包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "巡回检查"
+      },
+      {
+        "label": "B",
+        "text": "定期润滑"
+      },
+      {
+        "label": "C",
+        "text": "定期排污"
+      },
+      {
+        "label": "D",
+        "text": "保温伴热"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B141",
+    "section": "多选",
+    "type": "multi",
+    "start": 141,
+    "end": 141,
+    "stem": "燃气轮机监视仪表系统的功能包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "连续监测转子状态"
+      },
+      {
+        "label": "B",
+        "text": "发出报警信号"
+      },
+      {
+        "label": "C",
+        "text": "自动停机保护"
+      },
+      {
+        "label": "D",
+        "text": "提供故障诊断数据"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B142",
+    "section": "多选",
+    "type": "multi",
+    "start": 142,
+    "end": 142,
+    "stem": "用试凑法整定 PID 参数的步骤包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "先用比例调节"
+      },
+      {
+        "label": "B",
+        "text": "加入积分作用"
+      },
+      {
+        "label": "C",
+        "text": "加入微分作用"
+      },
+      {
+        "label": "D",
+        "text": "调整线性度"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B143",
+    "section": "多选",
+    "type": "multi",
+    "start": 143,
+    "end": 143,
+    "stem": "智能仪表硬件的基本组成部分包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "主机电路"
+      },
+      {
+        "label": "B",
+        "text": "过程输入输出通道"
+      },
+      {
+        "label": "C",
+        "text": "人机联系部件"
+      },
+      {
+        "label": "D",
+        "text": "数据通信接口"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B144",
+    "section": "多选",
+    "type": "multi",
+    "start": 144,
+    "end": 144,
+    "stem": "测量物位仪表的类型包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "差压式物位仪表"
+      },
+      {
+        "label": "B",
+        "text": "浮子式物位仪表"
+      },
+      {
+        "label": "C",
+        "text": "电磁式物位仪表"
+      },
+      {
+        "label": "D",
+        "text": "声波式物位仪表"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B145",
+    "section": "多选",
+    "type": "multi",
+    "start": 145,
+    "end": 145,
+    "stem": "调节器精确度调校的项目包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "手动操作误差试验"
+      },
+      {
+        "label": "B",
+        "text": "闭环跟踪误差调校"
+      },
+      {
+        "label": "C",
+        "text": "比例带刻度误差试验"
+      },
+      {
+        "label": "D",
+        "text": "附加机构动作误差调校"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B146",
+    "section": "多选",
+    "type": "multi",
+    "start": 146,
+    "end": 146,
+    "stem": "差压变送器无输出时可能的原因包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "无电压供给"
+      },
+      {
+        "label": "B",
+        "text": "无压力差"
+      },
+      {
+        "label": "C",
+        "text": "导压管堵塞"
+      },
+      {
+        "label": "D",
+        "text": "电路故障"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B147",
+    "section": "多选",
+    "type": "multi",
+    "start": 147,
+    "end": 147,
+    "stem": "负反馈放大电路的类型包括哪些？",
+    "options": [
+      {
+        "label": "A",
+        "text": "电压负反馈"
+      },
+      {
+        "label": "B",
+        "text": "电流负反馈"
+      },
+      {
+        "label": "C",
+        "text": "串联负反馈"
+      },
+      {
+        "label": "D",
+        "text": "并联负反馈"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B149",
+    "section": "简答",
+    "type": "short",
+    "start": 149,
+    "end": 156,
+    "stem": "如何正确安装压力变送器？从安装位置、安装方向、引压管、接线等方面进行说明。",
+    "referenceAnswer": "正确安装压力变送器\n安装位置：避免安装在振动、冲击和高温环境中。测量气体压力时，取压口应开在流程管道顶端，以避免液体凝结影响测量。测量液体压力时，取压口应开在流程管道侧面，以避免气体混入影响测量。\n安装方向： 一般情况下，压力变送器的膜片应垂直于地面安装。\n安装固定： 使用合适的安装支架或法兰，确保压力变送器安装牢固，避免松动。\n引压管：引压管应尽量短，并保持一定的坡度，以利于排气或排液。引压管内径应足够大，以减少压力损失。引压管应避免急弯和死角，以防止介质沉积堵塞。\n正确接线和调试接线：按照说明书正确接线，注意电源极性，避免接错。使用屏蔽电缆，并做好接地，以减少电磁干扰。\n调试：通电前检查接线是否正确，电源电压是否符合要求。通电后进行零点校准和量程校准，确保测量精度",
+    "images": []
+  },
+  {
+    "id": "control-B157",
+    "section": "简答",
+    "type": "short",
+    "start": 157,
+    "end": 158,
+    "stem": "如果发现Cosmos燃气探测器KD-12B在确认没有天然气的环境中数值显示为5LEL%，如何调整到数值显示为0？",
+    "referenceAnswer": "在确认没有天然气的时候，使用磁棒调整Cosmos燃气探测器零点。步骤如下：使用磁棒点击本体的MODE开关后，在 2 秒以内点击▲开关。【CAL..】显示之后,将显示【…0 】画面。使用磁棒点击▲或▼,调整到【…1】点击ENTER。操作之后将顺序显示【ZERO】、【…0】、【GOOD】,零点调整结束。结束后,自动返回到气体监测状态。",
+    "images": []
+  },
+  {
+    "id": "control-B159",
+    "section": "简答",
+    "type": "short",
+    "start": 159,
+    "end": 161,
+    "stem": "如果S2000-АSPТ干粉灭火器控制器由于各种原因产生误动作，需要紧急取消干粉释放命令，如何操作？",
+    "referenceAnswer": "当紧急需要取消时，需要在30秒内完成任意以下操作之一：\n将控制器操作面板钥匙打到开锁状态，按下控制器面板的Reset按钮。或者将带有门磁开关的压缩机厂房门打开，或者将控制柜断电。",
+    "images": []
+  },
+  {
+    "id": "control-B162",
+    "section": "简答",
+    "type": "short",
+    "start": 162,
+    "end": 168,
+    "stem": "简述站场ESD分级情况，详细说明压气站站场级别ESD触发后，各设备、阀门的变化情况。",
+    "referenceAnswer": "C线站场ESD分为单体设备级、区域级ESD和全站ESD；AB线站场ESD分为1级ESD（保压ESD）、２级ESD（单台机组放空ESD）和3级ESD(全站放空ESD)。压气站场级ESD触发后，各设备、阀门将执行以下动作：\n进出站阀门和其他站进出口阀门、燃料气橇入口阀门关闭；\n紧急放空阀全开到位；\n燃料气撬切断阀全部关闭；\n压缩机组均收到泄压放空命令；压缩机厂房及发电机厂房声光报警；\n燃气发电机收到紧急停机命令。",
+    "images": []
+  },
+  {
+    "id": "control-B169",
+    "section": "简答",
+    "type": "short",
+    "start": 169,
+    "end": 189,
+    "stem": "简要说明压力(差压)变送器常见故障、原因及解决方案。（不少于3种）",
+    "referenceAnswer": "①. 输出信号异常或无信号输出故障现象：\n压力变送器输出信号不稳定、偏差过大，甚至无信号输出。\n可能原因：电源电压不稳定或接线错误。传感器膜片损坏或电路板故障。信号线缆接触不良或断开。\n解决方案：检查电源电压是否在额定范围内（通常为24V DC），并确保接线正确。检查传感器膜片是否受损，必要时更换传感器或电路板。检查信号线缆的连接情况，重新接线或更换线缆。\n②. 测量值偏差大故障现象：\n压力变送器测量值与实际压力值不符，偏差较大。\n可能原因：零点漂移或量程校准不准确。介质温度变化导致传感器性能漂移。传感器内部进入杂质或堵塞。\n解决方案：重新进行零点校准和量程校准，确保测量精度。检查介质温度是否在变送器允许范围内，必要时增加温度补偿措施。清理传感器内部杂质，确保测量通道畅通。\n③. 输出信号波动大故障现象：\n压力变送器输出信号波动频繁，无法稳定。\n可能原因：被测介质压力波动较大。变送器安装位置振动过大。电磁干扰（EMI）影响信号输出。\n解决方案：在系统中增加阻尼装置，减少介质压力波动的影响。重新选择安装位置，避免振动较大的区域，或增加减震装置。检查信号线缆是否屏蔽良好，必要时增加屏蔽措施或远离强电磁干扰源。\n④. 变送器无响应或响应迟缓故障现象：\n压力变送器对压力变化无反应或反应速度慢。\n可能原因：传感器膜片老化或损坏。变送器内部电路故障。介质粘度过高或测量通道堵塞。\n解决方案：检查传感器膜片状态，必要时更换传感器。检查电路板是否损坏，修复或更换电路板。清理测量通道，确保介质流动顺畅，或选择适合高粘度介质的变送器。\n⑤. 变送器显示异常或报警故障现象：\n压力变送器显示屏出现错误代码或报警提示。\n可能原因：变送器内部参数设置错误。传感器超量程使用或过载。环境温度过高或过低，超出变送器工作范围。\n解决方案：检查并重新设置变送器参数，确保符合实际工况要求。确认被测压力是否在变送器量程范围内，避免超量程使用。检查环境温度是否在变送器允许范围内，必要时采取保温或降温措施。",
+    "images": []
+  },
+  {
+    "id": "control-B190",
+    "section": "简答",
+    "type": "short",
+    "start": 190,
+    "end": 194,
+    "stem": "气体检测仪/气体探测器显示的单位%LEL、%VOL、PPM和mg/m3都什么意思？",
+    "referenceAnswer": "%LEL：指可燃气体爆炸下限的百分比，采用百分比表示。即可燃气体与空气混合时，遇到最小点火能量发生爆炸的最低浓度。可燃气体一般使用这个单位。\n%VOL：指混合气体的体积比浓度，也采用百分比表示，这是一个用来描述气体混合比例的通用术语。\nPPM：是英文part per million的缩写，表示百万分之一，无量纲，在一百万份的混合物中，某种物质的份数。常用在有毒有害气体的单位，比如硫化氢（H2S）等。\nmg/m3：质量浓度。",
+    "images": []
+  },
+  {
+    "id": "control-B196",
+    "section": "案例分析",
+    "type": "short",
+    "start": 196,
+    "end": 204,
+    "stem": "智能压力变送器现场有指示、控制室无指示。",
+    "referenceAnswer": "原因：\n①使用万用表串联回路，测量回路电流（4-20mA）是否有正常输出,\n解决方法：如果仪表不能正常输出4-20mA，仪表输出模块或电源模块是否损坏；确认回路另一端是否已正确连接到控制柜AI卡件。\n②仪表回路连接点与回路图纸提供的连接点不一致，包括AI卡件点位不一致、中间端子柜中的连接点位不一致、接线箱内的连接点位不一致\n解决方法：按照回路图纸重新进行线缆的连接\n③控制室工艺画面未绘制仪表显示；工艺画面仪表显示框引用了其他仪表的点位；工程师未对此仪表进行组态或下装\n④仪表现场报故障，引起仪表室内掉线\n解决方法：通过仪表提示故障代码检查或更换仪表部件或更换新表。",
+    "images": []
+  },
+  {
+    "id": "control-B205",
+    "section": "案例分析",
+    "type": "short",
+    "start": 205,
+    "end": 210,
+    "stem": "某电动阀门之前远程操作均正常，现在从HMI画面上无法远程开/关，简述排查处理方法。",
+    "referenceAnswer": "检查当前控制权限是否为站控。\n检查报警记录中是有开/关阀超时报警，检查阀门状态是否是远控、手动、无故障。\n检查开/关阀命令发出后，机柜对应的DO模块的通道是否有输出指示、对应的继电器是否动作，排查控制器与远程IO之间通信是否正常。\n检查DO模块、继电器24VDC供电保险是否正常，检查防雷是否正常、接线是否松动（命令发出后测试电压）。\n检查现场接线箱、执行机构内接线是否松动。",
+    "images": []
+  },
+  {
+    "id": "control-B211",
+    "section": "案例分析",
+    "type": "short",
+    "start": 211,
+    "end": 211,
+    "stem": "场景：某压力变送器在使用中显示值始终偏高，且波动较大。分析可能的原因，如何排查和解决？",
+    "referenceAnswer": "可能原因：① 零点漂移；② 导压管内有气体积聚；③ 环境振动干扰；④ 电源电压不稳定。\n解决方法：① 重新校准零点；② 检查并排空导压管内气体；③ 加装减震装置；④ 检查电源电压并稳定供电。",
+    "images": []
+  },
+  {
+    "id": "control-B212",
+    "section": "案例分析",
+    "type": "short",
+    "start": 212,
+    "end": 212,
+    "stem": "场景：计量区调节阀在小开度运行时频繁振荡，无法稳定控制流量。分析可能原因及解决方法",
+    "referenceAnswer": "可能原因：① 阀门机械问题（阀芯、阀座磨损或杂质卡涩）② 未安装阀门定位器或定位器调整不合理、损坏；③ 调节器参数设置不当。④阀门选型（小开度时调节性能差）、安装问题(位置不合理、系统共振)\n解决方法：① 检查并润滑阀芯，更换磨损部件；② 加装阀门定位器，检查、校准阀门定位器。更换损坏部件；③ 调整 PID 参数。④更换更合适的阀门类型；调整安装位置或加固。",
+    "images": []
+  },
+  {
+    "id": "control-B213",
+    "section": "案例分析",
+    "type": "short",
+    "start": 213,
+    "end": 213,
+    "stem": "场景：某热电阻测温仪表显示值异常跳动。分析可能原因及解决方法",
+    "referenceAnswer": "可能原因：① 接线松动；② 电磁干扰；③ 传感器损坏。\n解决方法：① 检查并紧固接线；② 加装屏蔽层；③ 更换传感器。",
+    "images": []
+  },
+  {
+    "id": "control-B214",
+    "section": "案例分析",
+    "type": "short",
+    "start": 214,
+    "end": 214,
+    "stem": "场景：一台气动调节阀在全行程 50% 位置时，流量未达到预期值。分析可能原因及解决方法",
+    "referenceAnswer": "可能原因：① 阀芯特性不匹配；② 气源压力不足；③ 管道堵塞。\n解决方法：① 更换适合的阀芯；② 提高气源压力；③ 清理管道。",
+    "images": []
+  },
+  {
+    "id": "control-B215",
+    "section": "案例分析",
+    "type": "short",
+    "start": 215,
+    "end": 215,
+    "stem": "场景：某 DCS 系统显示某阀门状态为“开”，但现场实际为“关”。分析可能原因及解决方法",
+    "referenceAnswer": "可能原因：① 反馈信号线断开；② DI 模块故障；③ HMI 组态错误。\n解决方法：① 检查信号线连接；② 测试 DI 模块；③ 核对组态点位。",
+    "images": []
+  },
+  {
+    "id": "control-B216",
+    "section": "案例分析",
+    "type": "short",
+    "start": 216,
+    "end": 216,
+    "stem": "场景：某 PID 调节系统在投运后出现持续振荡，无法稳定。分析可能原因及解决方法",
+    "referenceAnswer": "可能原因：① 比例度过小；② 积分时间过短；③ 微分作用过强。\n解决方法：① 增大比例度；② 延长积分时间；③ 减小微分时间。",
+    "images": []
+  },
+  {
+    "id": "control-B217",
+    "section": "案例分析",
+    "type": "short",
+    "start": 217,
+    "end": 217,
+    "stem": "场景：一台压力式温度计显示反应时间较长，温度变化滞后明显。分析可能原因及解决方法",
+    "referenceAnswer": "可能原因：① 毛细管过长；② 感温液泄漏；③ 测点热阻大。\n解决方法：① 缩短毛细管长度；② 更换感温包；③ 改善测点接触。",
+    "images": []
+  },
+  {
+    "id": "control-B218",
+    "section": "案例分析",
+    "type": "short",
+    "start": 218,
+    "end": 218,
+    "stem": "场景：一台智能变送器通过手操器修改量程后，显示值仍不正确。分析可能原因及解决方法",
+    "referenceAnswer": "可能原因：① 未校准零点；② 参数未下装；③ 传感器损坏。\n解决方法：① 通压力信号校准；② 确认参数生效；③ 更换传感器。",
+    "images": []
+  },
+  {
+    "id": "control-B219",
+    "section": "案例分析",
+    "type": "short",
+    "start": 219,
+    "end": 219,
+    "stem": "场景：某串级控制系统投运后，主回路输出正常，副回路无响应。分析可能原因及解决方法",
+    "referenceAnswer": "可能原因：① 副调节器未投自动；② 主副回路信号未连接；③ 副回路执行机构故障。\n解决方法：① 切换副调节器至自动；② 检查信号连接；③ 检修执行机构。",
+    "images": []
+  },
+  {
+    "id": "control-B220",
+    "section": "案例分析",
+    "type": "short",
+    "start": 220,
+    "end": 220,
+    "stem": "场景：一台电动执行器接受 4～20mA 信号后，阀门未动作。\n问题：可能原因及解决方法是什么？",
+    "referenceAnswer": "可能原因：① 电源故障；② 信号线断开；③ 执行器内部故障（内部电路板、驱动模块或位置反馈板）。④ 机械问题(卡死或机械机械部件损坏、执行器与阀门连接脱落) ⑤ 设置问题（行程或扭矩、信号范围等设置错误）⑥ 信号反馈问题 ⑦ 执行器保护功能触发（过载、过热保护等）\n解决方法：① 检查电源供电；② 测试信号回路；③ 检修执行器：指示灯或故障代码；手动操作检查电机是否正常。④手动操作，是否正常；检查连接部件是否牢固。⑤检查执行器参数设置，确认信号范围4~20mA ⑥ 检查信号反馈是否正常，校准位置反馈⑦ 检查执行器是否过载、过热报警",
+    "images": []
+  },
+  {
+    "id": "control-B221",
+    "section": "案例分析",
+    "type": "short",
+    "start": 221,
+    "end": 224,
+    "stem": "场景：GE机组UCP1柜PCLA I/O包S报警，如何查看报警信息，报警代码及如何处理",
+    "referenceAnswer": "解决方法：①.首先根据状态4个状态指示灯（电源pwr，网络link，通讯tx/rx和诊断atten）判断大体是什么故障，并根据attn的指示灯的闪烁频率来确定故障。\n颜色\t标签\t描述\n绿色\tPWR\t显示控制电源的存在\n绿色\tLINK\t为每个以太网端口提供，以指示是否存在有效的以太网连接\n黄色\tTxRx\t为每个以太网端口提供，以指示 I/O 模块何时在该端口上发送或接收数据\n红绿双色\tATTN\t显示 I/O 模块状态\nLED\t闪烁模式\t描述\n红色 ATTN\t常亮\t启动 - 读取板 ID 之前\n红色 ATTN\t4 Hz 50%\t诊断报警激活\n红色 ATTN\t2 Hz 50%\t等待 IP 地址\n红色 ATTN\t1 Hz 50%\t没有固件要加载（程序模式）\n红色 ATTN\t0.5 Hz 50%\t应用程序代码未加载到 I/O 模块\n红色 ATTN\tLED 熄灭\t初始化，未检测到问题\n红色 ATTN\t常亮\tBIOS（开机时），但如果保持此状态，I/O 模块无法正常工作，应更换\n绿色 ATTN\t2 Hz 50%\t等待自动重新配置释放\n绿色 ATTN\t1 Hz 50%\tI/O 模块处于等待或待机状态\n绿色 ATTN\t每 4 秒两次 4 Hz 闪烁\t应用程序在线\n②.通过toolboxST打开PCLA所在的T10程序，在硬件界面选择PCLA模块，通过查看此模块的diagnostics状态界面，查看具体故障代码，根据故障代码对问题进行处理。",
+    "tableBindings": [
+      {
+        "block": 223,
+        "offset": 83,
+        "rows": 16,
+        "columns": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "control-B225",
+    "section": "案例分析",
+    "type": "short",
+    "start": 225,
+    "end": 226,
+    "stem": "ToolboxST软件T10的PCLA模块出现”Input Signal HWIN_T48E Voting Mismatch. 可能原因，如何处理。",
+    "referenceAnswer": "可能原因：① SCLS板Packs问题；② sclt板或接口有问题；③ SCLS板或sclt板与SCLS板连接线问题。\n解决方法：① 通过查看故障代码，确定问题，如有必要更换I/O包；② 确定现场仪表是否正常，通过fluke744测量热电偶电势或电阻，确认是正常的，电阻如果是无穷大，则故障，电势一般很小，100摄氏度左右，一般为4mv左右；③ 查看sclt板与SCLS板连接线问题，此板块为TMR三冗余设计，通过与正常一路的进行对调，以确定是否时连接线问题。",
+    "images": []
+  },
+  {
+    "id": "control-B227",
+    "section": "案例分析",
+    "type": "short",
+    "start": 227,
+    "end": 228,
+    "stem": "GE机组出现PROC COMPR.SEAL AIR PRESS.LOW TRIP，可能原因，如何处理",
+    "referenceAnswer": "可能原因：① 压缩空气系统问题；② PIT-750压力变送器问题；③ 通讯节点问题。④JB2控制箱内控制模块故障\n解决方法：① SCADA上空压机组出橇压力曲线是否正常，以确定是否时仪表风系统问题；② 通过查看PIT750历史趋势，是否平稳或者与其他机组的隔离气压力PIT-750相比较，确定是否正常，；③ 通过tooboxST查看是否此模块所在的JB2机柜的MTL8502通讯模块工作是否正常。④通过tooboxST查看此模块工作是否正常。",
+    "images": []
+  },
+  {
+    "id": "control-B229",
+    "section": "案例分析",
+    "type": "short",
+    "start": 229,
+    "end": 231,
+    "stem": "站场燃料气调压撬进口阀GHV7001突然关断问题,分析原因，如何处理",
+    "referenceAnswer": "可能原因：① 控制信号线路问题：如接线松动、脱落、短路；② 控制信号供电问题。如保险管熔断；中间继电器故障；浪涌保护器故障；ESD系统通道故障等；③ 阀门执行机构机械问题：如ESD电磁阀故障；执行机构部件损坏等；④ESD控制系统出现故障。\n解决方法：① 检查GHV7001阀的控制系统输出电压是否为正常的24VDC。以排除控制系统问题；② 现场接线和检查输出电压约24VDC，以排除中间线路问题；③ 对GHV7101阀门气路进行检查，确认是否正常。④检查和测量GHV7001 ESD电磁阀是否正常，可以通过测量电磁阀电阻（电阻一般在20-200欧姆直接）或者提供一个24vdc供电（供电后，能够听到电磁阀动作的声音）。⑤通过检查ESD控制柜PLC的状态或者通过safety builder查看系统是否正常。",
+    "images": []
+  },
+  {
+    "id": "control-B233",
+    "section": "实操",
+    "type": "short",
+    "start": 233,
+    "end": 239,
+    "stem": "SCADA服务器主备状态查看、主备切换。",
+    "referenceAnswer": "操作前汇报，站场值班调度、调控中心，说明切换原因、计划开始时间、时长、可能的影响。\n查看当前服务器状态：主备、是否冗余。（不少于2种方法）\n切换操作，切换后进行主备同步、冗余状态查询\n切换后查看各工作站登录情况\n汇报操作结束",
+    "images": []
+  },
+  {
+    "id": "control-B240",
+    "section": "实操",
+    "type": "short",
+    "start": 240,
+    "end": 244,
+    "stem": "差压变送器的停用、投用操作（三阀组、五阀组的操作）。",
+    "referenceAnswer": "停用前汇报\n五阀组(三阀组)操作：停用顺序：① 开平衡阀 → ② 关闭负压阀 → ③ 关闭正压阀 ,停用后 打开排污\n投用：五阀组(三阀组)操作投用操作：① 开平衡阀 → ② 缓慢开启正压阀 → ③ 缓慢开启负压阀 → ④ 关闭平衡阀 （平衡阀关闭前确认差压≤50kPa）",
+    "images": []
+  },
+  {
+    "id": "control-B245",
+    "section": "实操",
+    "type": "short",
+    "start": 245,
+    "end": 248,
+    "stem": "查看站场ESD系统的诊断信息，通过2种方法。",
+    "referenceAnswer": "方法1.工程师站打开safety builder，online management，查看当前、历史报警诊断信息。\n方法2. 通过CPU模块的显示窗口，通过按上下键查看。",
+    "images": []
+  },
+  {
+    "id": "control-B249",
+    "section": "实操",
+    "type": "short",
+    "start": 249,
+    "end": 249,
+    "stem": "使用Hart 475 手操器查看、调整压力变送器量程、零点校准。",
+    "referenceAnswer": "",
+    "images": []
+  },
+  {
+    "id": "control-B250",
+    "section": "实操",
+    "type": "short",
+    "start": 250,
+    "end": 250,
+    "stem": "可燃气探头调整零点。",
+    "referenceAnswer": "",
+    "images": []
+  }
+]

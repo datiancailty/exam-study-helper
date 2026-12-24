@@ -1,0 +1,2134 @@
+[
+  {
+    "id": "survey-B1",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 1,
+    "end": 5,
+    "stem": "关于GE燃气透平GG的水洗，下列说法错误的是：（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "水洗的主要目的是洗掉压气机叶片上的杂质，提高压气机的效率。"
+      },
+      {
+        "label": "B",
+        "text": "如果没有蒸馏水，也可以适当考虑用桶装纯净水进行GG水洗。"
+      },
+      {
+        "label": "C",
+        "text": "冬季气温低，在进行机组水洗过程中，为防止结冰，我们需要在水洗液中加入防冻液。"
+      },
+      {
+        "label": "D",
+        "text": "水洗期间，GG的转速一般在1200rpm，可持续40分钟。"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B18",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 18,
+    "end": 22,
+    "stem": "关于GE压缩机组，下面说法正确的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "矿物油辅助油泵是由PT轴带动的。"
+      },
+      {
+        "label": "B",
+        "text": "箱体差压低报警时，系统会让两台风扇同时运行保证足够差压。"
+      },
+      {
+        "label": "C",
+        "text": "机组进气过滤室不但对GG内参与燃烧的空气过滤，还对箱体通风的空气进行过滤。"
+      },
+      {
+        "label": "D",
+        "text": "矿物油的温控阀以55摄氏度为目标控制温度，此值可以手动在现场执行机构处设定。"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B46",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 46,
+    "end": 47,
+    "stem": "燃气轮机燃烧混合燃气膨胀做功时，带动压缩机转子一起转动，从而把燃料中的化学能部分转变为（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "机械能"
+      },
+      {
+        "label": "B",
+        "text": "电能"
+      },
+      {
+        "label": "C",
+        "text": "势能"
+      },
+      {
+        "label": "D",
+        "text": "热能"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B85",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 85,
+    "end": 87,
+    "stem": "关于GE压缩机组，下面合成油系统中那个条件不影响机组正常启动（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "LT-125报警"
+      },
+      {
+        "label": "B",
+        "text": "合成油加热器故障"
+      },
+      {
+        "label": "C",
+        "text": "矿物油油雾分离器电机故障"
+      },
+      {
+        "label": "D",
+        "text": "合成油供油管线球阀ZSH-131处于全开位置"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B118",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 118,
+    "end": 122,
+    "stem": "关于GE压缩机组，下面说法错误的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "运行中合成油系统的所有泵都是GG轴带动的"
+      },
+      {
+        "label": "B",
+        "text": "GG滑油的油箱位于GG箱体外侧右上方（从后向前看）"
+      },
+      {
+        "label": "C",
+        "text": "离合器的润滑油与液压启动器用油相同规格"
+      },
+      {
+        "label": "D",
+        "text": "每个合成油回油泵前都装有一个过滤网"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B123",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 123,
+    "end": 127,
+    "stem": "关于GE压缩机组，下面说法正确的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "GG箱体通风排气口RTD温度传感器检测到温度高会导致通风风扇主备切换"
+      },
+      {
+        "label": "B",
+        "text": "动力涡轮箱体间温升开关触发会导致通风风扇主备切换"
+      },
+      {
+        "label": "C",
+        "text": "箱体通风排气道可燃气体浓度高会导致通风风扇主备切换"
+      },
+      {
+        "label": "D",
+        "text": "箱体差压低会导致备用通风风扇启动"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B128",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 128,
+    "end": 132,
+    "stem": "关于GE压缩机组，下面说法错误的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "GG空气进气过滤室差压在HMI上高报警，反吹程序触发，开始自动反吹。"
+      },
+      {
+        "label": "B",
+        "text": "防冰阀可以调节开度，不是全开全关的阀门"
+      },
+      {
+        "label": "C",
+        "text": "GG空气进气过滤室差压报警由2个差压变送器监控"
+      },
+      {
+        "label": "D",
+        "text": "GG空气进气过滤室下有6个红外可燃气体探测器"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B142",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 142,
+    "end": 146,
+    "stem": "关于GE压缩机组，箱体通风系统说法正确的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "主备风机出口的挡板开度由控制系统控制"
+      },
+      {
+        "label": "B",
+        "text": "主备风机出口的挡板为机械式，通过重锤和风力控制开度"
+      },
+      {
+        "label": "C",
+        "text": "主备风机是轴流式风机"
+      },
+      {
+        "label": "D",
+        "text": "主风机运行时，主备风机前的挡板都处于开位"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B147",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 147,
+    "end": 152,
+    "stem": "关于GE压缩机组，下图说法错误的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "图中所示为GG的VSV机构扭矩轴之一"
+      },
+      {
+        "label": "B",
+        "text": "图中所示装置安装在GG压气机机匣外"
+      },
+      {
+        "label": "C",
+        "text": "图中所示装置依靠液压驱动"
+      },
+      {
+        "label": "D",
+        "text": "图中所示装置左侧靠近GG进口导流叶片"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": [
+      "images/survey/image4.jpeg"
+    ],
+    "imageBindings": [
+      {
+        "block": 148,
+        "role": "stem",
+        "offset": 21
+      }
+    ]
+  },
+  {
+    "id": "survey-B153",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 153,
+    "end": 155,
+    "stem": "关于GE压缩机组，下图所示的阀门为（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "空冷旁通阀"
+      },
+      {
+        "label": "B",
+        "text": "热旁通阀"
+      },
+      {
+        "label": "C",
+        "text": "防喘阀"
+      },
+      {
+        "label": "D",
+        "text": "加载阀"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": [
+      "images/survey/image5.jpeg"
+    ],
+    "imageBindings": [
+      {
+        "block": 154,
+        "role": "stem",
+        "offset": 21
+      }
+    ]
+  },
+  {
+    "id": "survey-B156",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 156,
+    "end": 161,
+    "stem": "关于GE压缩机组，下图所示的阀门说法错误的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "机组正常运行中处于全开状态"
+      },
+      {
+        "label": "B",
+        "text": "图中阀门为轴流式阀"
+      },
+      {
+        "label": "C",
+        "text": "动力气为压缩空气"
+      },
+      {
+        "label": "D",
+        "text": "该设备有快开满关的设计要求"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": [
+      "images/survey/image5.jpeg"
+    ],
+    "imageBindings": [
+      {
+        "block": 157,
+        "role": "stem",
+        "offset": 26
+      }
+    ]
+  },
+  {
+    "id": "survey-B162",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 162,
+    "end": 164,
+    "stem": "关于GE压缩机组，下图所示的阀门最可能为（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "热旁通阀"
+      },
+      {
+        "label": "B",
+        "text": "加载阀"
+      },
+      {
+        "label": "C",
+        "text": "防冰控制阀"
+      },
+      {
+        "label": "D",
+        "text": "燃料气橇入口阀"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": [
+      "images/survey/image6.jpeg"
+    ],
+    "imageBindings": [
+      {
+        "block": 163,
+        "role": "stem",
+        "offset": 24
+      }
+    ]
+  },
+  {
+    "id": "survey-B165",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 165,
+    "end": 170,
+    "stem": "关于GE压缩机组，下图所示的阀门说法错误的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "该阀门所在的管线内介质是干气密封气。"
+      },
+      {
+        "label": "B",
+        "text": "该阀门为笼式阀"
+      },
+      {
+        "label": "C",
+        "text": "该阀门在机组正常运行中开度受环境温度影响。"
+      },
+      {
+        "label": "D",
+        "text": "该阀门的动力气源上有一个电磁阀"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": [
+      "images/survey/image6.jpeg"
+    ],
+    "imageBindings": [
+      {
+        "block": 166,
+        "role": "stem",
+        "offset": 26
+      }
+    ]
+  },
+  {
+    "id": "survey-B171",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 171,
+    "end": 175,
+    "stem": "关于GE压缩机组，下面关于燃烧室说法错误的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "燃烧室有30个燃料喷嘴"
+      },
+      {
+        "label": "B",
+        "text": "在每个燃料喷嘴外都有一个喇叭形圆盖，起稳定火焰作用"
+      },
+      {
+        "label": "C",
+        "text": "GE机组采用的单环形燃烧室"
+      },
+      {
+        "label": "D",
+        "text": "燃烧室的外壁采用特殊材料，所以没有冷却措施"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B176",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 176,
+    "end": 180,
+    "stem": "下面关于PGT25+燃气透平机组最好的描述是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "单轴航空衍生发动机"
+      },
+      {
+        "label": "B",
+        "text": "三轴航空衍生发动机"
+      },
+      {
+        "label": "C",
+        "text": "双轴重型发动机"
+      },
+      {
+        "label": "D",
+        "text": "三轴重型发动机"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B181",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 181,
+    "end": 185,
+    "stem": "PGT25+燃气透平机组所驱动的设备是通过（ ）联接。",
+    "options": [
+      {
+        "label": "A",
+        "text": "高速轴"
+      },
+      {
+        "label": "B",
+        "text": "低速轴"
+      },
+      {
+        "label": "C",
+        "text": "辅助齿轮箱的双轴"
+      },
+      {
+        "label": "D",
+        "text": "连轴器"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B186",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 186,
+    "end": 190,
+    "stem": "影响GG寿命的主要因素包括（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "启动点火次数"
+      },
+      {
+        "label": "B",
+        "text": "紧急停机次数"
+      },
+      {
+        "label": "C",
+        "text": "燃料气质"
+      },
+      {
+        "label": "D",
+        "text": "以上所有都包括"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B196",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 196,
+    "end": 200,
+    "stem": "关于燃机的压气机出口压力说法正确的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "随着GG负荷增大而升高"
+      },
+      {
+        "label": "B",
+        "text": "随着GG负荷增大而降低"
+      },
+      {
+        "label": "C",
+        "text": "与GG负荷无关"
+      },
+      {
+        "label": "D",
+        "text": "与动力涡轮负荷无关"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B201",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 201,
+    "end": 205,
+    "stem": "GG的正常停机一般是通过（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "切断点火器的供电"
+      },
+      {
+        "label": "B",
+        "text": "切断燃料气"
+      },
+      {
+        "label": "C",
+        "text": "关闭可调导叶"
+      },
+      {
+        "label": "D",
+        "text": "轴承锁紧"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B206",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 206,
+    "end": 210,
+    "stem": "关于GE压缩机组，P3和T3仪表监测的位置为（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "压气机出口"
+      },
+      {
+        "label": "B",
+        "text": "高压涡轮入口"
+      },
+      {
+        "label": "C",
+        "text": "燃烧室"
+      },
+      {
+        "label": "D",
+        "text": "动力涡轮入口"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B211",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 211,
+    "end": 215,
+    "stem": "下面那个不属于布莱顿循环过程中气流的过程（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "膨胀"
+      },
+      {
+        "label": "B",
+        "text": "还原"
+      },
+      {
+        "label": "C",
+        "text": "压缩"
+      },
+      {
+        "label": "D",
+        "text": "燃烧"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B220",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 220,
+    "end": 224,
+    "stem": "关于GE压缩机组，GG 的UV火焰探测器的作用是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "监测GG内部可能出现的火焰"
+      },
+      {
+        "label": "B",
+        "text": "监测涡轮箱体的火焰"
+      },
+      {
+        "label": "C",
+        "text": "监测GG箱体的火焰"
+      },
+      {
+        "label": "D",
+        "text": "监测燃烧室中的火焰"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B225",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 225,
+    "end": 229,
+    "stem": "关于GE压缩机组，GG回油泵的作用是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "使动力涡轮轴承腔的滑油流回"
+      },
+      {
+        "label": "B",
+        "text": "使GG轴承腔的滑油流回"
+      },
+      {
+        "label": "C",
+        "text": "为辅助齿轮箱的部件供油润滑"
+      },
+      {
+        "label": "D",
+        "text": "使启动器液压油流回"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B230",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 230,
+    "end": 234,
+    "stem": "如果环境温度降低，会导致（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "GG效率升高"
+      },
+      {
+        "label": "B",
+        "text": "热耗率升高"
+      },
+      {
+        "label": "C",
+        "text": "相同压缩机转速下GG转速上升"
+      },
+      {
+        "label": "D",
+        "text": "相同GG转速下压缩机转速下降"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B235",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 235,
+    "end": 239,
+    "stem": "关于GE压缩机组，GG进行孔探时的手动盘车器安装在（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "进气道内"
+      },
+      {
+        "label": "B",
+        "text": "启动器上"
+      },
+      {
+        "label": "C",
+        "text": "辅助齿轮箱上"
+      },
+      {
+        "label": "D",
+        "text": "入口齿轮箱上"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B240",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 240,
+    "end": 244,
+    "stem": "关于GE压缩机组，下面说法正确的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "高压补偿气来自于压气机出口气流在密封腔后泄漏"
+      },
+      {
+        "label": "B",
+        "text": "4号轴承腔密封加压气来自第13级"
+      },
+      {
+        "label": "C",
+        "text": "高压补偿气的压力由阀门控制"
+      },
+      {
+        "label": "D",
+        "text": "3号轴承冷却空气全部来自箱体内环境气流"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B245",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 245,
+    "end": 249,
+    "stem": "关于燃气轮机，下面说法正确的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "气流经过压气机动叶时速度不变，压力升高"
+      },
+      {
+        "label": "B",
+        "text": "气流经过涡轮动叶时速度不变，压力降低"
+      },
+      {
+        "label": "C",
+        "text": "气流经过压气机静叶时速度升高，压力不变"
+      },
+      {
+        "label": "D",
+        "text": "气流在经过燃烧室时压力变化不大"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B250",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 250,
+    "end": 254,
+    "stem": "关于GE压缩机组进气过滤室，下面说法正确的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "滤芯的反吹时间在Mark 6e系统中设置"
+      },
+      {
+        "label": "B",
+        "text": "反吹触发时，所有的滤芯同时进行反吹"
+      },
+      {
+        "label": "C",
+        "text": "反吹所用的气流来自压气机第16级"
+      },
+      {
+        "label": "D",
+        "text": "反吹在一定程度上会加速滤芯的损坏，所以不应当对滤芯进行不停的手动反吹"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B257",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 257,
+    "end": 261,
+    "stem": "关于GE压缩机组，下面说法正确的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "矿物油泵在停止时，其油管一般情况下都充满了滑油"
+      },
+      {
+        "label": "B",
+        "text": "备用润滑油过滤器滤芯中无滑油"
+      },
+      {
+        "label": "C",
+        "text": "滑油的定期检验不包括对酸碱度的测定"
+      },
+      {
+        "label": "D",
+        "text": "滑油含水量保持在2%（重量）为宜"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B267",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 267,
+    "end": 268,
+    "stem": "下列那种类型阀可作为压缩机防喘阀（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "球阀"
+      },
+      {
+        "label": "B",
+        "text": "蝶阀"
+      },
+      {
+        "label": "C",
+        "text": "轴流式阀"
+      },
+      {
+        "label": "D",
+        "text": "旋塞阀"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B269",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 269,
+    "end": 271,
+    "stem": "RR机组燃气发生器是由进气机匣、低压压气机、中介机匣、高压部分以及低压涡轮五大单元体组成，其中不属于高压部分的部分是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "高压压气机"
+      },
+      {
+        "label": "B",
+        "text": "燃烧室"
+      },
+      {
+        "label": "C",
+        "text": "燃料总管"
+      },
+      {
+        "label": "D",
+        "text": "高压涡轮转子"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B272",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 272,
+    "end": 276,
+    "stem": "关于RR机组燃烧室，下面说法错误的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "燃烧室一周有18个燃料喷嘴"
+      },
+      {
+        "label": "B",
+        "text": "RB211采用全环形燃料室，火焰筒由内、外壁及环形头部组成"
+      },
+      {
+        "label": "C",
+        "text": "在每个燃料喷嘴外都有一个喇叭形圆盖，起稳定火焰作用"
+      },
+      {
+        "label": "D",
+        "text": "燃烧室的外壁采用特殊材料，所以没有冷却措施"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B284",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 284,
+    "end": 288,
+    "stem": "关于离心式压缩机的平衡鼓，下面说法错误的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "平衡鼓的密封采用迷宫密封环"
+      },
+      {
+        "label": "B",
+        "text": "一般情况下，将压缩机出口气体引入迷宫密封后端"
+      },
+      {
+        "label": "C",
+        "text": "平衡鼓属于压缩机转子总成，可以平衡大部分的轴向力"
+      },
+      {
+        "label": "D",
+        "text": "尽管迷宫的密封齿数很多，但由于两侧差压过高，还是会有很高的泄露量"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B291",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 291,
+    "end": 292,
+    "stem": "关于SOLAR的TITAN130燃机机型技术参数，下面说法错误的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "压气机为14级"
+      },
+      {
+        "label": "B",
+        "text": "ISO功率约为15.2MW"
+      },
+      {
+        "label": "C",
+        "text": "正常排放机型燃料气喷嘴21个"
+      },
+      {
+        "label": "D",
+        "text": "压气机压比为23:1"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B293",
+    "section": "三、单项选择题",
+    "type": "single",
+    "start": 293,
+    "end": 294,
+    "stem": "关于SOLAR TITAN130燃机机型，下面说法下面说法错误的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "GG额定转速10100RPM"
+      },
+      {
+        "label": "B",
+        "text": "压气机为轴流式"
+      },
+      {
+        "label": "C",
+        "text": "动力涡轮为反作用式"
+      },
+      {
+        "label": "D",
+        "text": "燃气透平为2级"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B303",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 303,
+    "end": 307,
+    "stem": "关于GE压缩机组的泄压和保压紧急停机，下列说法正确的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "无论泄压还是保压紧急停机，停机命令发出后，防喘阀和热旁通阀都迅速打开；"
+      },
+      {
+        "label": "B",
+        "text": "停机过程中防喘阀正常状态下保持打开状态；当检测到动力涡轮转速为停止后，热旁通阀关闭；"
+      },
+      {
+        "label": "C",
+        "text": "保压停机信号发出后，压缩机入口阀和出口阀同时开始关闭；"
+      },
+      {
+        "label": "D",
+        "text": "泄压停机信号发出后，进口阀XV4101和出口阀XV4103开始关闭，在两者全关后，放空阀XV784打开；"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B308",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 308,
+    "end": 312,
+    "stem": "关于GE压缩机组，机组正常运行过程中，当正常停机（NS）信号发出后，机组正常停机过程触发，关于正常停机过程下列说法正确的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "机组降速至动力涡轮转速为3965rpm（或3050RPM)）维持300秒，完成冷却过程；"
+      },
+      {
+        "label": "B",
+        "text": "机组降速至GG转速6800rpm维持300秒，完成冷却过程；"
+      },
+      {
+        "label": "C",
+        "text": "完成冷却过程后，燃料气计量阀FCV331关闭，机组开始自由降速；"
+      },
+      {
+        "label": "D",
+        "text": "完成冷却过程后，燃料气计量阀FCV331继续缓慢关闭，驱动机组缓慢降速；"
+      }
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B318",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 318,
+    "end": 320,
+    "stem": "GG与PT如下图所示，其中属于可倾瓦块轴承的有（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "3与4"
+      },
+      {
+        "label": "B",
+        "text": "5"
+      },
+      {
+        "label": "C",
+        "text": "6"
+      },
+      {
+        "label": "D",
+        "text": "7"
+      }
+    ],
+    "answer": [
+      "C",
+      "D"
+    ],
+    "images": [
+      "images/survey/image1.png"
+    ],
+    "imageBindings": [
+      {
+        "block": 319,
+        "role": "stem",
+        "offset": 27
+      }
+    ]
+  },
+  {
+    "id": "survey-B366",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 366,
+    "end": 368,
+    "stem": "RR机组下列哪些属于GG的润滑和液压油综合系统：（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "滑油散热器"
+      },
+      {
+        "label": "B",
+        "text": "预滤装置"
+      },
+      {
+        "label": "C",
+        "text": "单联油滤"
+      },
+      {
+        "label": "D",
+        "text": "必要的阀、控制和仪表部件"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B369",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 369,
+    "end": 371,
+    "stem": "RR机组下列哪些属于空气进气系统：（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "进气口、预滤装置"
+      },
+      {
+        "label": "B",
+        "text": "高效气滤芯"
+      },
+      {
+        "label": "C",
+        "text": "消音器和隔音装置"
+      },
+      {
+        "label": "D",
+        "text": "进气室和检查梯"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B372",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 372,
+    "end": 374,
+    "stem": "RR机组下列哪些属于燃气轮机的箱体通风系统（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "通风系统"
+      },
+      {
+        "label": "B",
+        "text": "消音系统"
+      },
+      {
+        "label": "C",
+        "text": "空气过滤"
+      },
+      {
+        "label": "D",
+        "text": "排气系统"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B375",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 375,
+    "end": 377,
+    "stem": "RR机组 辅助空气系统为下列哪些系统提供压缩空气（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "空气进气系统"
+      },
+      {
+        "label": "B",
+        "text": "水洗系统"
+      },
+      {
+        "label": "C",
+        "text": "主润滑油系统"
+      },
+      {
+        "label": "D",
+        "text": "PT封严空气系统"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B378",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 378,
+    "end": 380,
+    "stem": "RR机组下列哪些属于离心式压缩机的性能曲线（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "气体流量与压比的关系"
+      },
+      {
+        "label": "B",
+        "text": "压比与效率"
+      },
+      {
+        "label": "C",
+        "text": "流量与效率"
+      },
+      {
+        "label": "D",
+        "text": "流量与功率"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B381",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 381,
+    "end": 383,
+    "stem": "RR机组哪股空气用来冷却燃烧室内套和高压转子轴（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "HP6空气"
+      },
+      {
+        "label": "B",
+        "text": "HP3空气"
+      },
+      {
+        "label": "C",
+        "text": "IP7空气"
+      },
+      {
+        "label": "D",
+        "text": "IP4空气"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B384",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 384,
+    "end": 388,
+    "stem": "RR机组 关于可调进气导向叶片说法正确的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "控制范围为-7.5度---- +37.5 度；"
+      },
+      {
+        "label": "B",
+        "text": "停机状态时应在+37.5度；"
+      },
+      {
+        "label": "C",
+        "text": "停机状态时应在0度；"
+      },
+      {
+        "label": "D",
+        "text": "A 、B 、C 三种说法都不对。"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B389",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 389,
+    "end": 391,
+    "stem": "RR机组关于GG清洗说法不正确的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "清洗效果与环境温度无关"
+      },
+      {
+        "label": "B",
+        "text": "清洗后无需起车烘干"
+      },
+      {
+        "label": "C",
+        "text": "冷洗和热洗效果一样"
+      },
+      {
+        "label": "D",
+        "text": "如果冬季寒冷季节洗车添加的防冻液量与环境温度有关"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B392",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 392,
+    "end": 393,
+    "stem": "RR机组压缩机组停车分为几种方式？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正常停车"
+      },
+      {
+        "label": "B",
+        "text": "紧急停车"
+      },
+      {
+        "label": "C",
+        "text": "故障停车"
+      },
+      {
+        "label": "D",
+        "text": "快速停车"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B394",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 394,
+    "end": 398,
+    "stem": "以下会影响RR机组正常启机的选项是：（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "高压压气机转子转速超过250RPM"
+      },
+      {
+        "label": "B",
+        "text": "一个冷停车程序正在进行"
+      },
+      {
+        "label": "C",
+        "text": "GG滑油箱温度小于15℃"
+      },
+      {
+        "label": "D",
+        "text": "机组后润滑未结束"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B399",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 399,
+    "end": 403,
+    "stem": "关于RR机组的冷停车，下列说法正确的是：（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "冷停车命令触发后，电磁阀20GGBV通电打开，中间级放气阀打开防止GG喘振；"
+      },
+      {
+        "label": "B",
+        "text": "冷停车命令触发后，GG转速先降到怠速，然后开始5分钟的冷却时间；"
+      },
+      {
+        "label": "C",
+        "text": "在机组的冷却时间内，如及时将冷停车命令复位，机组可以重新加载；"
+      },
+      {
+        "label": "D",
+        "text": "GG箱体温度高于65℃，会触发冷停车命令。"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B404",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 404,
+    "end": 408,
+    "stem": "关于RR机组GG中间级放气系统，下列说法正确的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "中间级放气系统主要包括2个IP级手动放气阀(Handling Bleed Valve)、1个HP3级手动放气阀、1个起动放气阀(Starting Bleed Valve)、1个放空阀(Vent Valve)、1个控制阀(Control Valve)和1个电磁阀(Solenoid Valve)；"
+      },
+      {
+        "label": "B",
+        "text": "手动放气阀是常开式的机械阀，而起动放气阀是常闭式；"
+      },
+      {
+        "label": "C",
+        "text": "HP3级空气通过电磁阀的开启来控制手动放气阀和起动放气阀的开启；"
+      },
+      {
+        "label": "D",
+        "text": "机组从怠速开始加载的过程中，手动放气阀处于打开状态，而起动放气阀关闭。"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B409",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 409,
+    "end": 413,
+    "stem": "以下有可能造成压缩机轴向推力增加的原因有（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "干气密封放空差压过大"
+      },
+      {
+        "label": "B",
+        "text": "压缩机级间密封损坏导致级间漏气"
+      },
+      {
+        "label": "C",
+        "text": "平衡活塞密封装置损坏"
+      },
+      {
+        "label": "D",
+        "text": "压缩机出口超压"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B414",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 414,
+    "end": 418,
+    "stem": "关于RR机组干气密封系统，下列说法正确的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "当机组停机保压时，动环与静环紧密贴合，理论上来讲，干气密封泄露量应为零"
+      },
+      {
+        "label": "B",
+        "text": "从结构上来讲，辅助密封属于迷宫密封，仪表风从中间通过，起到保护干气密封的作用"
+      },
+      {
+        "label": "C",
+        "text": "干气密封气差压63JSGRT的设定值为269KPA，低停机值为100KPA，高停机值为325KPA"
+      },
+      {
+        "label": "D",
+        "text": "与机械密封相比，干气密封工作时无磨损，辅助系统较简单，密封寿命更长"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B419",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 419,
+    "end": 423,
+    "stem": "动力涡轮和压缩机采用的轴承属于油膜滑动轴承，以下属于形成具有承载能力的挤压油膜的必要条件的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "推力盘或轴颈对瓦块有相对运行"
+      },
+      {
+        "label": "B",
+        "text": "轴承瓦块外表面必须浇铸一层巴氏合金"
+      },
+      {
+        "label": "C",
+        "text": "滑油具有一定的黏性"
+      },
+      {
+        "label": "D",
+        "text": "必须使油隙呈楔形"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B424",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 424,
+    "end": 428,
+    "stem": "关于RR机组的报警和停机，下面说法正确的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "RR机组的主要停机方式包括锁定停机、非锁定停机、冷停机和紧急停机"
+      },
+      {
+        "label": "B",
+        "text": "当控制系统检测到信号的幅值超出设定值，会报信号故障报警，信号故障报警都会触发停机命令"
+      },
+      {
+        "label": "C",
+        "text": "锁定停机命令触发后，瞬间切断GG燃料气供应，机组无法远程重新启动"
+      },
+      {
+        "label": "D",
+        "text": "非锁定停机命令触发后，机组先降到怠速，机组可以远程重新启动"
+      }
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B429",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 429,
+    "end": 433,
+    "stem": "RR机组下面说法错误的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "启机过程中，机组升压时，防喘阀处于打开状态"
+      },
+      {
+        "label": "B",
+        "text": "机组怠速指的是N3＝3120RPM"
+      },
+      {
+        "label": "C",
+        "text": "停机时，每24小时内GG滑油泵启动5分钟的作用是在GG风车转动时保护轴承"
+      },
+      {
+        "label": "D",
+        "text": "根据机组维检规程，Ib级维检时才需要检查所有百叶窗是否动作灵活，并且确保GG箱体百叶窗可气动打开"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B434",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 434,
+    "end": 438,
+    "stem": "RR机组以下报警会造成机组锁定停机的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "GG轴承冷却空气压力高高报警停机"
+      },
+      {
+        "label": "B",
+        "text": "动力涡轮轴向位移高高报警停机"
+      },
+      {
+        "label": "C",
+        "text": "PLC控制网络（ControlNet）故障报警停机"
+      },
+      {
+        "label": "D",
+        "text": "动力涡轮加速程序失败报警停机"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B439",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 439,
+    "end": 444,
+    "stem": "对于RR机组控制系统，以下何种故障出现时，必须对控制器重新下载程序。（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "控制网A（ControlNet）故障，1794系列I/OCNBR模块A状态灯均红色闪烁"
+      },
+      {
+        "label": "B",
+        "text": "控制器发生次要故障报警"
+      },
+      {
+        "label": "C",
+        "text": "控制器OK状态灯红色闪烁"
+      },
+      {
+        "label": "D",
+        "text": "在无电池的情况下，控制器突然失电"
+      }
+    ],
+    "answer": [
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B445",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 445,
+    "end": 449,
+    "stem": "GE机组中，MARK VIE控制系统包括三个主要元件，分别是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "控制器"
+      },
+      {
+        "label": "B",
+        "text": "I/O网络"
+      },
+      {
+        "label": "C",
+        "text": "I/O模块"
+      },
+      {
+        "label": "D",
+        "text": "变送器"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B450",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 450,
+    "end": 451,
+    "stem": "GE公司给出防喘阀的动态特性，当控制信号由20毫安阶跃到4毫安时，阀门自动全开的时间为（ ）：",
+    "options": [
+      {
+        "label": "A",
+        "text": "5秒"
+      },
+      {
+        "label": "B",
+        "text": "≤2秒"
+      },
+      {
+        "label": "C",
+        "text": "最大2.5秒"
+      },
+      {
+        "label": "D",
+        "text": "0.5秒"
+      }
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B452",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 452,
+    "end": 454,
+    "stem": "下列停机值（HH），正确的是（ ）：",
+    "options": [
+      {
+        "label": "A",
+        "text": "T48＞860℃  （0.1秒之内）"
+      },
+      {
+        "label": "B",
+        "text": "NPT≥6710  RPM"
+      },
+      {
+        "label": "C",
+        "text": "压缩机轴向位移：+/-0.8 mm"
+      },
+      {
+        "label": "D",
+        "text": "以上ABC答案都正确"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B455",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 455,
+    "end": 459,
+    "stem": "GE机组控制系统的UCP1/UCP2控制柜内，主要有那些主要设备（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "RST三余度主处理器及I/O模块"
+      },
+      {
+        "label": "B",
+        "text": "防火和GAS探测及ESD双余度PLC及I/O模块"
+      },
+      {
+        "label": "C",
+        "text": "BN3500系统及I/O 模块"
+      },
+      {
+        "label": "D",
+        "text": "UPS控制控制系统及I/O 模块"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B460",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 460,
+    "end": 462,
+    "stem": "关于GG水洗说法不正确的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "清洗效果与环境温度无关"
+      },
+      {
+        "label": "B",
+        "text": "清洗后无需起车烘干"
+      },
+      {
+        "label": "C",
+        "text": "冷洗和热洗效果一样"
+      },
+      {
+        "label": "D",
+        "text": "如果冬季寒冷季节添加的防冻液量与环境温度有关"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B468",
+    "section": "二、多项选择题",
+    "type": "multi",
+    "start": 468,
+    "end": 470,
+    "stem": "关于TITAN130燃机机型的VSV系统，下列说法正确的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "VSV系统共有6级可变静叶"
+      },
+      {
+        "label": "B",
+        "text": "VSV系统由电驱执行机构驱动"
+      },
+      {
+        "label": "C",
+        "text": "VSV系统液压泵使用合成油"
+      },
+      {
+        "label": "D",
+        "text": "VSV系统可变静叶中包括IGV"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "survey-B474",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 474,
+    "end": 475,
+    "stem": "为GE燃驱压缩机组提供仪表风的作用是什么？",
+    "referenceAnswer": "（1）反吹滤芯。（2）气动阀的动力源。（3）油冷却器百叶窗执行机构动力源。（4）干气密封的辅助密封气。5、正压通风柜密封",
+    "images": []
+  },
+  {
+    "id": "survey-B476",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 476,
+    "end": 477,
+    "stem": "GE机组的液压启动系统包括哪两大部分？",
+    "referenceAnswer": "（1）一为液压启动橇，包括驱动电机、液压泵、过滤、调节和控制设备等。（2）二为GG箱体内的液压启动马达和离合器。",
+    "images": []
+  },
+  {
+    "id": "survey-B479",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 479,
+    "end": 480,
+    "stem": "燃驱机组配备箱体通风系统的原因是什么？",
+    "referenceAnswer": "燃气轮机装在箱体内，如果GG发热量散发不出去，箱体内温度会很高，漏泄的油、气具有一定的火灾隐患。为此在采用箱装体时必须配有通风系统，用较低温空气来置换箱体内的空气，达到降温和消除隐患的目的。另一方面，保持箱体内微正压，防止外界可燃气体进入箱体。",
+    "images": []
+  },
+  {
+    "id": "survey-B483",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 483,
+    "end": 484,
+    "stem": "请罗列出你所知的燃驱压缩机组的辅助系统包括那些？请注明机型或品牌。",
+    "referenceAnswer": "以GE机组为例：液压启动系统、燃料气系统、合成润滑油系统、矿物油润滑油系统、燃烧空气过滤系统、箱体通风冷却系统、火&气系统、干气密封系统、水洗系统、MCC电气控制系统、机组自动控制系统。",
+    "images": []
+  },
+  {
+    "id": "survey-B485",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 485,
+    "end": 486,
+    "stem": "燃机的燃烧空气过滤器滤芯损坏对GG的影响？",
+    "referenceAnswer": "（1）外来物损坏叶片。（2）污染叶片，降低性能。（3）涡轮叶片冷却孔堵塞，叶片寿命下降。（4）中修成本增加，维修周期间隔缩短。",
+    "images": []
+  },
+  {
+    "id": "survey-B488",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 488,
+    "end": 489,
+    "stem": "在离心式压缩机进出口管线间设计热旁通阀有什么优点？",
+    "referenceAnswer": "热旁通完善了喘振系统的功能，更安全的保护压缩机组不受损坏。由于机组的进出口管线大小尺寸不同，而且距离较长，当机组紧急停机时，出口管线压力和进口之间的的气压通过防喘振阀不能快速的得到平衡，此时热旁通快速打开，起到快速平衡压缩机组进出口压力的作用，另一方面，加设了热旁通阀，可以将防喘振阀设计尺寸可以小些，降低了设备成本。",
+    "images": []
+  },
+  {
+    "id": "survey-B490",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 490,
+    "end": 491,
+    "stem": "离心式压缩机组干气密封系统为什么需要另外供给压缩空气？",
+    "referenceAnswer": "离心压缩机的干气密封是安装在压缩机组两端轴靠内侧，干气密封外侧是压缩机轴承，机组启动前必须先要通过外供压缩空气，其压力不能低于设计，压缩空气主要将润滑油密封在轴承腔内，防止其进入干气密封，造成密封损坏。也防止次级密封天然气气串入润滑油系统造成安全隐患。",
+    "images": []
+  },
+  {
+    "id": "survey-B492",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 492,
+    "end": 495,
+    "stem": "请列举你所知的燃驱压缩机组润滑油系统共有那几种油泵，并简要回答其运行条件和作用？",
+    "referenceAnswer": "以GE机组为例：（1）轴头泵：机组正常运行时为压缩机和HSPT供油。\n（2）辅助油泵：启机、停机冷却过程中给压缩机组、动力涡轮供油；停机后根据油冷器排油温度自动启动暖管，给液压启动系统供液压油。机组运行中，如供油压力PIT111或PIT182低报也会运行以提高油压。\n（3）应急油泵：在启机检测运行。外电中断或者因润滑油调压阀、辅助油泵缺陷等原因导致供油汇管压力低低报警后运行，只为HSPT供油。",
+    "images": []
+  },
+  {
+    "id": "survey-B496",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 496,
+    "end": 497,
+    "stem": "什么情况下离心式压缩机会发生喘振？",
+    "referenceAnswer": "对于离心式压缩机而言,喘振都发生在小流量(进口流量)和高压比(出口压力高)的运行条件下,当达到上述条件时,出口端气体会倒流至进口端,往复不断,在压缩机内气体产生一个高频,高振幅的气流波动,称作喘振,喘振会对压缩机部件造成严重损坏。",
+    "images": []
+  },
+  {
+    "id": "survey-B501",
+    "section": "四、案例分析题",
+    "type": "short",
+    "start": 501,
+    "end": 510,
+    "stem": "对于燃驱压缩机组在冬季运行时发现燃机的GG箱体压差缓慢下降，请回答可能的原因和分析过程及排查方法、风险及应采取相应的应急处置方法，以避免机组紧急停机（以你熟悉的机型回答）",
+    "referenceAnswer": "参考答案，以GE机组为例：箱体压差的缓慢降低可能原因和排查方法是：\n（1）控制系统故障。通过控制系统的硬件状态上判断。系统故障的可能性一般较小，出现故障影响两个仪表的几率也不大。\n（2）箱体差压变送器故障或引压管路堵塞。该压差是将A/B两个差压变送器检测的信号经2OO2投票选择出的结果，查历史趋势，两台仪表数值若基本一致，可以排除变送器故障，不一致可根据运行经验排查测量数值异常的变送器。对于引压管路堵塞的可能性，基本表现为一台或两台变送器数值几乎不波动。\n（3）箱体通风风机故障或风道和箱体有明显泄漏点。箱体风机的故障可表现在电机异常停止、电机或风机振动过大、风机脱落等方面，能直观低判断出来。风机有无异常的振动和噪音，电机电流是否在正常范围内，历史趋势上机组停机前箱体压差有无断崖式下跌情况，基本可以用来排查风机问题。风道、软连接、箱体的密封完好情况也容易快速现场排查。\n（4））箱体通风风机变频器或控制回路故障。若风机变频器和MCC控制柜有故障，将会自动切换到备用风机，且箱体压差会恢复，且MCC控制柜上有相应报警。若风机未自动切换，且电机的功率基本在正常范围内，现场无异常振动，否者可初步排除是通风风机变频器或控制回路故障。\n（5）进气过滤室滤芯因大雾、大雪天气或表面结霜等原因堵塞滤孔，导致机组箱体通风进气量减少。可通过现场对滤芯表面附着物、环境湿度、过滤室压差变化趋势、滤芯更换周期等因素来判断。\n风险：箱体压差低会触发启动备用风机，若尚未高于停机设定值等条件，将会触发紧急停机。低压差可能损坏滤芯后滤纸进入箱体燃烧触发安全事故。\n应急措施：在特殊天气时除了重点关注GG进气过滤室滤芯压差外，还要监控箱体压差，若出现持续变化或报警，要立刻根据当时天气状况进行研断造成的原因，第一时间做好切机和启动备用发电机应急响应准备，停机后根据排查故障原因。冬季若发现箱体压差缓慢降低且较大可能为天气原因所致，可在切机过程中关闭该机组CO2释放阀，在HMI上许可进入箱体，打开合成油仪表盘的箱体门，已避免机组紧急停机。夏季箱体温度过高时，也可考虑是箱体通风风量不足的因素。若滤芯使用时间较长的原因应考虑是否更换。",
+    "images": []
+  },
+  {
+    "id": "survey-B513",
+    "section": "四、案例分析题",
+    "type": "short",
+    "start": 513,
+    "end": 516,
+    "stem": "某站在冬季大雾天气期间燃驱压缩机组带载运行期间，调度发现燃机空气进气过滤室压差缓慢持续上升，请结合你所知的燃驱机组分析，分析评估该现象对机组的可靠运行和平稳输气的影响，并提出相应的应急处置措施。",
+    "referenceAnswer": "参考答案，以GE机组为例：\n影响：进气过滤室压差过高，会因为避免高压差而降低机组转速导致输气量下降，甚至会触发压缩机组紧急停机，也可能降低滤芯过风量致使箱体压差低，触发备用风机启动拉垮供电系统，或箱体差压低导致紧急停机。高过滤器压差可能会导致滤芯破损损坏GG叶片或箱体内火灾。\n应急处置措施：因大雾、霜雪、潮湿天气导致进气过滤室滤芯压差缓慢上升时，应根据机组负荷、压差上升速率、天气可能好转情况来研判，第一时间做好切机和启动备用发电机的准备，根据情况预留好正常切机时间。切机前及切机过程中，可根据压差接近停机值的情况向调控中心请示降速操作，减缓压差上升。若是冰覆盖或霜雪覆盖，可安排人员手动清除覆盖物。停机后应及时更换湿透或冰堵的滤芯。若该机组配备了外置防冰防潮系统，应及时投用，优化参数设定。",
+    "images": []
+  },
+  {
+    "id": "survey-B520",
+    "section": "四、案例分析题",
+    "type": "short",
+    "start": 520,
+    "end": 526,
+    "stem": "某站在夏季高温天气下双机运行的机组进行切机操作过程中，正常运行的机组出现压缩机出口温度高高报警停机，请回答可能的原因和分析过程及排查方法，并提出预防措施。",
+    "referenceAnswer": "参考答案，可能的原因：（1）控制系统故障。通过控制系统的硬件状态上判断，系统故障的可能性容易排除，出现故障仅影响1-2个仪表的几率也不大。\n（2）检测仪表或回路故障：可根据历史趋势或冗余的仪表信号进行比对，温度信号变化有较大滞后，非阶跃性的小幅波动变化基本不会是仪表或回路问题。\n（3）正常机组操作问题：在切机过程中正常运行的机组一般会在手动调速模式，查一下历史趋势看是否有人为误提速。若是处于自动运行模式，可能会因切机过程造成管网压力波动后自动升速导致出口温度过高停机。\n（4）待停机组操作问题：夏季高温期间大负荷下，若待停机组长时间处于防喘阀打开、高转速状态时，机组出口的高温气体通过防喘线回流到压缩机入口汇管，不断提高机组进口温度，从而出口温度也成比列上升，超过了高高报现导致停机。这种可能性出现几率较大。\n（5）正在启动机组操作问题：夏季高温期间大负荷下，若正在启动机组长时间处于防喘阀打开、高转速状态时，机组出口的高温气体通过防喘线回流到压缩机入口汇管，不断提高机组进口温度，从而出口温度也成比列上升，超过了高高报现导致停机。因此需尽快通过提速活泼开站内循环阀方式让正在启动的机组防喘阀全关。\n（6）工艺操作问题：在切机期间，站内循环阀长期大开度打开、后空冷出口温度较高时，高温气体通过循环线回流到压缩机入口汇管，不断提高机组进口温度，从而出口温度也成比列上升，超过了高高报现导致停机。因此夏季高温时，要尽可能降低后空冷出口天然气温度，减小或全关站内循环阀，时刻监控运行机组出口温度变化。",
+    "images": []
+  },
+  {
+    "id": "survey-B527",
+    "section": "四、案例分析题",
+    "type": "short",
+    "start": 527,
+    "end": 533,
+    "stem": "某压气站的离心式压缩机在干气密封更换运行1000h后，机组带载运行和保压停机时均出现非驱动端干气密封首级排放压力缓慢偏离正常的压力值（150Kpa)）直至稳定在20-50KPa范围内、首级排放流量也逐渐降为为0的现象,驱动端的排放压力和流量均在正常范围内。请回答可能的原因和分析过程及排查方法。若经排查后机组可作紧急备用，请提出防范措施避免出现安全事故。",
+    "referenceAnswer": "参考答案，以GE机组为例，可能存在的问题：（1）控制系统故障。通过控制系统的硬件状态上判断，系统故障的可能性容易排除，出现故障仅影响1-2个仪表的几率也不大。\n（2）检测仪表或回路故障：可根据历史趋势或冗余的仪表信号进行比对，压力信号变化滞后虽较小，但非阶跃性的稳定变化基本不会是仪表或回路问题。仪表引压管路堵塞也有可能，但若参考排放流量为零，基本可以排除该因素。排放管线有无泄露可现场检测。\n（3）排放管线上PCV调压阀故障或设置不当：若该阀故障或设置不当，可能会导致排放压力偏高或偏低。流量为零，那么压力应偏高。若压力较低且流量为零，通过调节PCV阀设定未能明显提高排放压力，基本可排除是PCV阀问题。\n（4）排放流量变送器问题：可以现场观察变送器显示状态、测量变送器回路电流来判断仪表是否故障。一般情况下排放压力低，则流量会偏高，反之流量会偏低，从而可以排除是否为仪表问题。\n（5）排放管路堵塞：若干气密封排放管路堵塞出现在PCV调压阀前时，可能导致排放压力和流量同时偏低甚至较低，出现在PCV阀或流量变送器后会导致排放压力高流量低。需停机放空后进行管路的排查，包括次级放空管路。若发现管路中有明显的黑色粉末等杂物，基本可判断干气密封动静环有过度磨损，未更换之前该机组不可备用。\n（6）干气密封缺陷:干气密封缺陷往往表现在受油、水污染了干气密封，导致干气密封在机组运行或保压时动静环之间无法达到正常的开度。若首级干气密封动静环没完全贴紧导致磨损，首级排放压力和流量有可能较低；若首级干气密封动静环开度正常，次级干气密封动静环之间间隙较大的情况下，首级排放管线内干气将大部分通过次级密封，导致首级排放管线压力和流量过低。可通过测量次级放空管线的天然气浓度来验证，若超过厂家设计的浓度即可佐证。未更换之前该机组可作为紧急备用，且机组运行期间要每周检测干气密封次级放空管、油雾分离器放空管的天然气浓度变化，若异常偏高，应立即停机并放空。",
+    "images": []
+  },
+  {
+    "id": "survey-B535",
+    "section": "四、案例分析题",
+    "type": "short",
+    "start": 535,
+    "end": 551,
+    "stem": "某站的1#燃驱压缩机组在正常运行期间，调度发现操作站的防喘控制界面上的操作点和防喘裕度在大幅度波动，经确认该机组采用手动调速模式，上下游工况相对稳定，机组的转速也平稳无明显波动。请分析可能导致上述现象的原因。由于该站无备用机组，若要在线排除故障，请识别评估可能影响机组可靠运行和平稳输气的风险，并提出防范措施。",
+    "referenceAnswer": "离心式压缩机组防喘画面上操作点位置的计算主要跟压缩机进口压力、出口压力、进口流量等参数有关，若存在大幅度波动的可能原因：\n（1）控制系统故障。通过控制系统的硬件状态上判断，系统故障的可能性容易排除。\n（2）检测仪表或回路故障：可根据历史趋势或冗余的仪表信号进行比对，机组转速相对稳定期间短时间内变化的幅值不会较大。若检测结果又大幅波动，将会影响操作点的计算结果，因此需查看相关参数，若某个参数变化较大，它可能就是影响操作点波动的因素之一\n（3）仪表引压管路堵塞泄露也有可能，但堵塞只能回导致压力变化更稳定。引压管路泄露可能对导致压力测量结果偏低，但不会大幅度波动。泄露回引起压差测量结果异常，但鲜有不会大幅度波动。现场有泄露也易检测到泄露点。\n（4）防喘喘阀未全关且大幅波动：防喘阀未全关大幅波动回引起压缩机进气流量的大幅波动，从而导致操作点明显左右摆动。需排查是控制系统对防喘阀的控制信号问题还是防喘阀本体控制回路、执行机构等问题。\n若要在线排除变送器故障，可能会引起压缩机连锁停机、天然气泄露、仪表供电回路短路烧毁控制设备等风险，需做好相应防范措施：\n（1）稳定机组转速，根据现有工况强制有故障的变送器信号在合理值上（对于压力，可参考附近或冗余表数值，对于流量，参考通工况的其他在用机组）\n（2）在机柜或接线箱上断开仪表回路，最好在现场接线箱断开。\n（3）断开仪表的过程连接。关闭根部阀、引压管路放空、拆除仪表、更换仪表、引压管路投运捡漏、上电、对仪表量程等参数进行设定、观察仪表测量数值是否正常、取消信号强制。\n对于防喘阀本体故障的在线排除，对机组稳定运行影响较大：\n（1）联系调控中心，降低机组转速至最小负载，确保防喘阀处于全开状态，若气源控制回路元器件故障导致阀不能全开，可尝试关闭仪表风。\n（2）根据防喘阀故障现象更换相应元件或消除漏点。\n（3）恢复防喘阀在用状态，根据操作点位置，手动输出控制信号到防喘阀，以确保阀波动问题已排除，但不能让操作点接近防喘线。\n（4）逐渐提高机组转速，直至防喘阀全部关闭到位。\n（5）查看HMI上操作点大幅波动现象是否还存在。",
+    "images": []
+  }
+]

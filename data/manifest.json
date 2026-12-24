@@ -1,0 +1,522 @@
+{
+  "version": "v2",
+  "stage": 3,
+  "priority": [
+    "ge",
+    "control",
+    "mechanical",
+    "electric",
+    "atg",
+    "2017",
+    "survey"
+  ],
+  "counting": {
+    "order": "rank 从 1 开始，数字小者优先。同卷保留原数组首项。file 相对于本清单目录。",
+    "removed": "按被删 ID 归入来源卷。卷内和跨卷互斥，均以最终保留 ID 为准。",
+    "complemented": "按实际补答的保留 ID 计，多来源只算一次。",
+    "conflictItems": "同题异答保留条目，等于硬冲突条目加异文条目。组数全局计算，跨卷组只计一次。",
+    "dualLimitItems": "同一道题同时标两个时间上限，逐 ID 另计，不加进同题异答。标签等结构提示另见报告。",
+    "emptyAnswers": "客观题 answer 为空数组或简答 referenceAnswer 为空串。带图空答为子集，评分不代答。",
+    "digests": "SHA-256 按实际文件字节计算。rawSha256 为输入，sha256 为定稿。distinctImages 按卷内或全局路径去重。"
+  },
+  "totals": {
+    "before": {
+      "total": 2866,
+      "byType": {
+        "single": 574,
+        "multi": 307,
+        "judge": 439,
+        "blank": 717,
+        "short": 829
+      },
+      "emptyAnswers": 27,
+      "emptyWithImages": 6,
+      "emptyWithoutImages": 21,
+      "imageReferences": 112,
+      "distinctImages": 102,
+      "tableBindings": 7,
+      "scoringItems": 113,
+      "explanationItems": 0
+    },
+    "after": {
+      "total": 2786,
+      "byType": {
+        "single": 526,
+        "multi": 291,
+        "judge": 438,
+        "blank": 712,
+        "short": 819
+      },
+      "emptyAnswers": 26,
+      "emptyWithImages": 6,
+      "emptyWithoutImages": 20,
+      "imageReferences": 105,
+      "distinctImages": 98,
+      "tableBindings": 7,
+      "scoringItems": 108,
+      "explanationItems": 0
+    },
+    "removed": 80,
+    "removedWithinBank": 11,
+    "removedCrossBank": 69,
+    "complemented": 1,
+    "conflictItems": 20,
+    "hardConflictItems": 4,
+    "variantItems": 16,
+    "dualLimitItems": 2
+  },
+  "groupCounts": {
+    "sameQuestionGroups": 82,
+    "sameAnswerGroups": 71,
+    "complementedGroups": 1,
+    "conflictGroups": 10,
+    "hardConflictGroups": 2,
+    "variantGroups": 8
+  },
+  "banks": [
+    {
+      "rank": 1,
+      "key": "ge",
+      "name": "GE机组培训题库",
+      "file": "ge.json",
+      "before": {
+        "total": 60,
+        "byType": {
+          "single": 33,
+          "multi": 19,
+          "judge": 0,
+          "blank": 0,
+          "short": 8
+        },
+        "emptyAnswers": 1,
+        "emptyWithImages": 0,
+        "emptyWithoutImages": 1,
+        "imageReferences": 2,
+        "distinctImages": 1,
+        "tableBindings": 0,
+        "scoringItems": 1,
+        "explanationItems": 0
+      },
+      "after": {
+        "total": 60,
+        "byType": {
+          "single": 33,
+          "multi": 19,
+          "judge": 0,
+          "blank": 0,
+          "short": 8
+        },
+        "emptyAnswers": 0,
+        "emptyWithImages": 0,
+        "emptyWithoutImages": 0,
+        "imageReferences": 2,
+        "distinctImages": 1,
+        "tableBindings": 0,
+        "scoringItems": 1,
+        "explanationItems": 0
+      },
+      "removed": 0,
+      "removedWithinBank": 0,
+      "removedCrossBank": 0,
+      "complemented": 1,
+      "conflictItems": 2,
+      "hardConflictItems": 0,
+      "variantItems": 2,
+      "dualLimitItems": 0,
+      "rawBytes": 41811,
+      "rawSha256": "3bfc3bdc77dbe643ca85e28724c232497be67f6f86e62377b2532f33ab52fe73",
+      "bytes": 41826,
+      "sha256": "67c6b0c516c51899cd42d7de6aed14cb054e31ded8799651b298c63772c67164"
+    },
+    {
+      "rank": 2,
+      "key": "control",
+      "name": "自控专业 试题_0228",
+      "file": "control.json",
+      "before": {
+        "total": 112,
+        "byType": {
+          "single": 30,
+          "multi": 55,
+          "judge": 0,
+          "blank": 0,
+          "short": 27
+        },
+        "emptyAnswers": 2,
+        "emptyWithImages": 0,
+        "emptyWithoutImages": 2,
+        "imageReferences": 0,
+        "distinctImages": 0,
+        "tableBindings": 1,
+        "scoringItems": 0,
+        "explanationItems": 0
+      },
+      "after": {
+        "total": 112,
+        "byType": {
+          "single": 30,
+          "multi": 55,
+          "judge": 0,
+          "blank": 0,
+          "short": 27
+        },
+        "emptyAnswers": 2,
+        "emptyWithImages": 0,
+        "emptyWithoutImages": 2,
+        "imageReferences": 0,
+        "distinctImages": 0,
+        "tableBindings": 1,
+        "scoringItems": 0,
+        "explanationItems": 0
+      },
+      "removed": 0,
+      "removedWithinBank": 0,
+      "removedCrossBank": 0,
+      "complemented": 0,
+      "conflictItems": 0,
+      "hardConflictItems": 0,
+      "variantItems": 0,
+      "dualLimitItems": 0,
+      "rawBytes": 70514,
+      "rawSha256": "05d47cb910cfbed0e4858facc4595c4b4832dbf1e7cead56766f5de58b8a343f",
+      "bytes": 70514,
+      "sha256": "05d47cb910cfbed0e4858facc4595c4b4832dbf1e7cead56766f5de58b8a343f"
+    },
+    {
+      "rank": 3,
+      "key": "mechanical",
+      "name": "机械设备专业题库",
+      "file": "mechanical.json",
+      "before": {
+        "total": 191,
+        "byType": {
+          "single": 100,
+          "multi": 68,
+          "judge": 0,
+          "blank": 0,
+          "short": 23
+        },
+        "emptyAnswers": 0,
+        "emptyWithImages": 0,
+        "emptyWithoutImages": 0,
+        "imageReferences": 0,
+        "distinctImages": 0,
+        "tableBindings": 4,
+        "scoringItems": 0,
+        "explanationItems": 0
+      },
+      "after": {
+        "total": 190,
+        "byType": {
+          "single": 100,
+          "multi": 68,
+          "judge": 0,
+          "blank": 0,
+          "short": 22
+        },
+        "emptyAnswers": 0,
+        "emptyWithImages": 0,
+        "emptyWithoutImages": 0,
+        "imageReferences": 0,
+        "distinctImages": 0,
+        "tableBindings": 4,
+        "scoringItems": 0,
+        "explanationItems": 0
+      },
+      "removed": 1,
+      "removedWithinBank": 1,
+      "removedCrossBank": 0,
+      "complemented": 0,
+      "conflictItems": 2,
+      "hardConflictItems": 0,
+      "variantItems": 2,
+      "dualLimitItems": 0,
+      "rawBytes": 120986,
+      "rawSha256": "2f79557bd4064ec5bfb1c2c9346f0cb62b52549f5b3f2672af7574bcc587e9cf",
+      "bytes": 120412,
+      "sha256": "ae0cd75a1181aef3d2d7b2da2f3f2c133a41d8e546f6e0a1155ab1f66cd8d6c3"
+    },
+    {
+      "rank": 4,
+      "key": "electric",
+      "name": "2025年一季度技术考核试题-电气专业",
+      "file": "electric.json",
+      "before": {
+        "total": 80,
+        "byType": {
+          "single": 30,
+          "multi": 30,
+          "judge": 0,
+          "blank": 0,
+          "short": 20
+        },
+        "emptyAnswers": 0,
+        "emptyWithImages": 0,
+        "emptyWithoutImages": 0,
+        "imageReferences": 0,
+        "distinctImages": 0,
+        "tableBindings": 0,
+        "scoringItems": 0,
+        "explanationItems": 0
+      },
+      "after": {
+        "total": 80,
+        "byType": {
+          "single": 30,
+          "multi": 30,
+          "judge": 0,
+          "blank": 0,
+          "short": 20
+        },
+        "emptyAnswers": 0,
+        "emptyWithImages": 0,
+        "emptyWithoutImages": 0,
+        "imageReferences": 0,
+        "distinctImages": 0,
+        "tableBindings": 0,
+        "scoringItems": 0,
+        "explanationItems": 0
+      },
+      "removed": 0,
+      "removedWithinBank": 0,
+      "removedCrossBank": 0,
+      "complemented": 0,
+      "conflictItems": 0,
+      "hardConflictItems": 0,
+      "variantItems": 0,
+      "dualLimitItems": 0,
+      "rawBytes": 48803,
+      "rawSha256": "3f1f4a4ba873bafc5ff80dcfe61d80dc813382a3e0675948d9353ac85527dae8",
+      "bytes": 48803,
+      "sha256": "3f1f4a4ba873bafc5ff80dcfe61d80dc813382a3e0675948d9353ac85527dae8"
+    },
+    {
+      "rank": 5,
+      "key": "atg",
+      "name": "ATG压缩机题库",
+      "file": "atg.json",
+      "before": {
+        "total": 2166,
+        "byType": {
+          "single": 300,
+          "multi": 87,
+          "judge": 439,
+          "blank": 712,
+          "short": 628
+        },
+        "emptyAnswers": 5,
+        "emptyWithImages": 3,
+        "emptyWithoutImages": 2,
+        "imageReferences": 81,
+        "distinctImages": 80,
+        "tableBindings": 0,
+        "scoringItems": 0,
+        "explanationItems": 0
+      },
+      "after": {
+        "total": 2149,
+        "byType": {
+          "single": 292,
+          "multi": 87,
+          "judge": 438,
+          "blank": 707,
+          "short": 625
+        },
+        "emptyAnswers": 5,
+        "emptyWithImages": 3,
+        "emptyWithoutImages": 2,
+        "imageReferences": 79,
+        "distinctImages": 78,
+        "tableBindings": 0,
+        "scoringItems": 0,
+        "explanationItems": 0
+      },
+      "removed": 17,
+      "removedWithinBank": 10,
+      "removedCrossBank": 7,
+      "complemented": 0,
+      "conflictItems": 13,
+      "hardConflictItems": 4,
+      "variantItems": 9,
+      "dualLimitItems": 1,
+      "rawBytes": 1049053,
+      "rawSha256": "1ae79738b2ace76cf46b00ee54cfc04cfaaacf4ce82f4a5f69f46817ddc5f539",
+      "bytes": 1039149,
+      "sha256": "eeab42fac55277158e585a3ff0e0ad30a8a60eb24618724143256c4e14c91b9f"
+    },
+    {
+      "rank": 6,
+      "key": "2017",
+      "name": "2017年布哈拉管理处员工综合考核试题",
+      "file": "2017.json",
+      "before": {
+        "total": 123,
+        "byType": {
+          "single": 6,
+          "multi": 4,
+          "judge": 0,
+          "blank": 5,
+          "short": 108
+        },
+        "emptyAnswers": 19,
+        "emptyWithImages": 3,
+        "emptyWithoutImages": 16,
+        "imageReferences": 18,
+        "distinctImages": 15,
+        "tableBindings": 2,
+        "scoringItems": 112,
+        "explanationItems": 0
+      },
+      "after": {
+        "total": 118,
+        "byType": {
+          "single": 6,
+          "multi": 4,
+          "judge": 0,
+          "blank": 5,
+          "short": 103
+        },
+        "emptyAnswers": 19,
+        "emptyWithImages": 3,
+        "emptyWithoutImages": 16,
+        "imageReferences": 18,
+        "distinctImages": 15,
+        "tableBindings": 2,
+        "scoringItems": 107,
+        "explanationItems": 0
+      },
+      "removed": 5,
+      "removedWithinBank": 0,
+      "removedCrossBank": 5,
+      "complemented": 0,
+      "conflictItems": 1,
+      "hardConflictItems": 0,
+      "variantItems": 1,
+      "dualLimitItems": 0,
+      "rawBytes": 92135,
+      "rawSha256": "2d9d76566daeff21a52af0dd6d6ad5b62b18a77a7ae3408e9d6cc68bb25fdf2c",
+      "bytes": 88439,
+      "sha256": "e6a53b312cab263057dbef11c8855e57d33cdc6487f24cb4eb31ff585e4c5184"
+    },
+    {
+      "rank": 7,
+      "key": "survey",
+      "name": "摸底考试_压缩机组_上交",
+      "file": "survey.json",
+      "before": {
+        "total": 134,
+        "byType": {
+          "single": 75,
+          "multi": 44,
+          "judge": 0,
+          "blank": 0,
+          "short": 15
+        },
+        "emptyAnswers": 0,
+        "emptyWithImages": 0,
+        "emptyWithoutImages": 0,
+        "imageReferences": 11,
+        "distinctImages": 6,
+        "tableBindings": 0,
+        "scoringItems": 0,
+        "explanationItems": 0
+      },
+      "after": {
+        "total": 77,
+        "byType": {
+          "single": 35,
+          "multi": 28,
+          "judge": 0,
+          "blank": 0,
+          "short": 14
+        },
+        "emptyAnswers": 0,
+        "emptyWithImages": 0,
+        "emptyWithoutImages": 0,
+        "imageReferences": 6,
+        "distinctImages": 4,
+        "tableBindings": 0,
+        "scoringItems": 0,
+        "explanationItems": 0
+      },
+      "removed": 57,
+      "removedWithinBank": 0,
+      "removedCrossBank": 57,
+      "complemented": 0,
+      "conflictItems": 2,
+      "hardConflictItems": 0,
+      "variantItems": 2,
+      "dualLimitItems": 1,
+      "rawBytes": 100650,
+      "rawSha256": "c9d8de1e05442ab87d7547bae39547adb01967eff0ecec54d93c69e1190d5732",
+      "bytes": 62857,
+      "sha256": "78f1bc49acc177f0713dd71d5000a645bd83c3b9ad9fef0473bdbfd0b22cdeb5"
+    }
+  ],
+  "complements": [
+    {
+      "id": "ge-B78",
+      "field": "answer",
+      "before": [],
+      "after": [
+        "D"
+      ],
+      "sources": [
+        "atg-B384",
+        "survey-B98"
+      ]
+    }
+  ],
+  "answerReview": {
+    "hardConflictGroups": [
+      [
+        "atg-B822",
+        "atg-B3584"
+      ],
+      [
+        "atg-B1360",
+        "atg-B2308"
+      ]
+    ],
+    "variantGroups": [
+      [
+        "ge-B215",
+        "survey-B488"
+      ],
+      [
+        "ge-B217",
+        "survey-B490"
+      ],
+      [
+        "mechanical-B1176",
+        "mechanical-B1279"
+      ],
+      [
+        "atg-B69",
+        "atg-B81"
+      ],
+      [
+        "atg-B649",
+        "atg-B1048"
+      ],
+      [
+        "atg-B871",
+        "atg-B3582"
+      ],
+      [
+        "atg-B1092",
+        "2017-B98"
+      ],
+      [
+        "atg-B3816",
+        "atg-B3905"
+      ]
+    ],
+    "dualLimitItems": [
+      "atg-B945",
+      "survey-B450"
+    ]
+  },
+  "baselineSha256": "08dda39b597579eac12ff49aa7edd3590a0ac1bea385561f3fbe3f271b8d95c0",
+  "imageTreeSha256": "c50a2f6c0be3323bfaadeb8479fe342d1860f1293e12df4ccf4a34a97bc72121"
+}

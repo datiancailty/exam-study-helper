@@ -1,0 +1,2057 @@
+[
+  {
+    "id": "electric-B2",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 2,
+    "end": 6,
+    "stem": "电流是由（ ）定向流动形成的。",
+    "options": [
+      {
+        "label": "A",
+        "text": "电子"
+      },
+      {
+        "label": "B",
+        "text": "电核"
+      },
+      {
+        "label": "C",
+        "text": "电荷"
+      },
+      {
+        "label": "D",
+        "text": "分子"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B8",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 8,
+    "end": 12,
+    "stem": "电路由三部分组成，即（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "电源、负载和中间环节"
+      },
+      {
+        "label": "B",
+        "text": "电源、负载和导线"
+      },
+      {
+        "label": "C",
+        "text": "电池、负载和中间环节"
+      },
+      {
+        "label": "D",
+        "text": "电源、负载和开关"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B14",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 14,
+    "end": 18,
+    "stem": "通过（ ）设备方便地把交流电变成直流电。",
+    "options": [
+      {
+        "label": "A",
+        "text": "变压"
+      },
+      {
+        "label": "B",
+        "text": "整流"
+      },
+      {
+        "label": "C",
+        "text": "转换"
+      },
+      {
+        "label": "D",
+        "text": "逆变"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B20",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 20,
+    "end": 24,
+    "stem": "使用交流电源的负载，单相供电时称为（ ）负载。",
+    "options": [
+      {
+        "label": "A",
+        "text": "单相"
+      },
+      {
+        "label": "B",
+        "text": "两相"
+      },
+      {
+        "label": "C",
+        "text": "三相"
+      },
+      {
+        "label": "D",
+        "text": "多相"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B26",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 26,
+    "end": 30,
+    "stem": "通常（ ）电网的线电压为380V，相电压为220V。",
+    "options": [
+      {
+        "label": "A",
+        "text": "普通"
+      },
+      {
+        "label": "B",
+        "text": "低压"
+      },
+      {
+        "label": "C",
+        "text": "中压"
+      },
+      {
+        "label": "D",
+        "text": "高压"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B32",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 32,
+    "end": 36,
+    "stem": "中乌项目燃气发电机组的冷却系统通常采用哪种方式？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "风冷"
+      },
+      {
+        "label": "B",
+        "text": "水冷"
+      },
+      {
+        "label": "C",
+        "text": "油冷"
+      },
+      {
+        "label": "D",
+        "text": "气冷"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B38",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 38,
+    "end": 42,
+    "stem": "发电机输出电压的频率通常为多少？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "50Hz"
+      },
+      {
+        "label": "B",
+        "text": "60Hz"
+      },
+      {
+        "label": "C",
+        "text": "50Hz或60Hz"
+      },
+      {
+        "label": "D",
+        "text": "100Hz"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B44",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 44,
+    "end": 48,
+    "stem": "卡特彼勒发电机的启动电池电压通常为多少？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "12V"
+      },
+      {
+        "label": "B",
+        "text": "24V"
+      },
+      {
+        "label": "C",
+        "text": "48V"
+      },
+      {
+        "label": "D",
+        "text": "110V"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B50",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 50,
+    "end": 54,
+    "stem": "发电机运行中，若发现机油压力过高，可能的原因是？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "机油泵故障"
+      },
+      {
+        "label": "B",
+        "text": "机油滤清器堵塞"
+      },
+      {
+        "label": "C",
+        "text": "机油量过多"
+      },
+      {
+        "label": "D",
+        "text": "发动机过热"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B56",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 56,
+    "end": 60,
+    "stem": "发电机运行时，机油压力过低的原因可能是？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "机油泵故障"
+      },
+      {
+        "label": "B",
+        "text": "机油滤清器堵塞"
+      },
+      {
+        "label": "C",
+        "text": "机油量不足"
+      },
+      {
+        "label": "D",
+        "text": "以上都是"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B62",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 62,
+    "end": 66,
+    "stem": "发电机输出电压不稳定的主要原因可能是？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "电压调节器故障"
+      },
+      {
+        "label": "B",
+        "text": "负载波动"
+      },
+      {
+        "label": "C",
+        "text": "发动机转速不稳定"
+      },
+      {
+        "label": "D",
+        "text": "以上都是"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B68",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 68,
+    "end": 72,
+    "stem": "燃气发电机组排气冒黑烟的可能原因是？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "燃烧不充分"
+      },
+      {
+        "label": "B",
+        "text": "机油泄漏"
+      },
+      {
+        "label": "C",
+        "text": "冷却液不足"
+      },
+      {
+        "label": "D",
+        "text": "电压过高"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B74",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 74,
+    "end": 78,
+    "stem": "燃气发动机，曲柄连杆机构由（ ）等组成。",
+    "options": [
+      {
+        "label": "A",
+        "text": "活塞、连杆、曲轴、飞轮连接器组和减震器"
+      },
+      {
+        "label": "B",
+        "text": "活塞、缸体、曲轴、飞轮连接器组和减震器"
+      },
+      {
+        "label": "C",
+        "text": "活塞、连杆、曲轴箱、飞轮连接器组和减震器"
+      },
+      {
+        "label": "D",
+        "text": "气缸、连杆、曲轴、飞轮连接器组和减震器"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B80",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 80,
+    "end": 84,
+    "stem": "做好燃气发电机组日常维护保养，是燃气发电机组正常、可靠地工作和（ ）使用寿命的重要保证。",
+    "options": [
+      {
+        "label": "A",
+        "text": "延长"
+      },
+      {
+        "label": "B",
+        "text": "保证"
+      },
+      {
+        "label": "C",
+        "text": "达到"
+      },
+      {
+        "label": "D",
+        "text": "降低"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B86",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 86,
+    "end": 90,
+    "stem": "燃气发电机组油尺座盖内装有油尺，用于检查（ ）内的油面高度及油质状况。",
+    "options": [
+      {
+        "label": "A",
+        "text": "油壳"
+      },
+      {
+        "label": "B",
+        "text": "油底壳"
+      },
+      {
+        "label": "C",
+        "text": "油箱"
+      },
+      {
+        "label": "D",
+        "text": "机油室"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B92",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 92,
+    "end": 96,
+    "stem": "燃气发电机组长期运行时功率不得低于（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "50%"
+      },
+      {
+        "label": "B",
+        "text": "60%"
+      },
+      {
+        "label": "C",
+        "text": "70%"
+      },
+      {
+        "label": "D",
+        "text": "80%"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B98",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 98,
+    "end": 102,
+    "stem": "更换UPS蓄电池时，需将UPS系统手动切换至（ ）运行。",
+    "options": [
+      {
+        "label": "A",
+        "text": "自动"
+      },
+      {
+        "label": "B",
+        "text": "连通"
+      },
+      {
+        "label": "C",
+        "text": "备用电源"
+      },
+      {
+        "label": "D",
+        "text": "维修旁路"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B104",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 104,
+    "end": 108,
+    "stem": "索克曼UPS的“并机冗余”功能主要用于？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "提高输出功率"
+      },
+      {
+        "label": "B",
+        "text": "延长电池续航"
+      },
+      {
+        "label": "C",
+        "text": "提升系统可靠性"
+      },
+      {
+        "label": "D",
+        "text": "降低能耗"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B110",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 110,
+    "end": 114,
+    "stem": "低压配电柜日常检查时，要求停运或备用的抽屉柜各电器动触头应无（ ）现象。",
+    "options": [
+      {
+        "label": "A",
+        "text": "损伤"
+      },
+      {
+        "label": "B",
+        "text": "变形"
+      },
+      {
+        "label": "C",
+        "text": "锈蚀"
+      },
+      {
+        "label": "D",
+        "text": "烧损"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B116",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 116,
+    "end": 120,
+    "stem": "低压配电柜维护时，要求每（ ）进行一次防雷接地测试。",
+    "options": [
+      {
+        "label": "A",
+        "text": "月"
+      },
+      {
+        "label": "B",
+        "text": "季度"
+      },
+      {
+        "label": "C",
+        "text": "半年"
+      },
+      {
+        "label": "D",
+        "text": "年"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B122",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 122,
+    "end": 126,
+    "stem": "电加热器及电伴热带运行时，如果出现（ ）很大的情况，说明电加热芯有断裂的情况。",
+    "options": [
+      {
+        "label": "A",
+        "text": "阻值"
+      },
+      {
+        "label": "B",
+        "text": "电压"
+      },
+      {
+        "label": "C",
+        "text": "电流"
+      },
+      {
+        "label": "D",
+        "text": "电容"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B128",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 128,
+    "end": 132,
+    "stem": "三相异步电动机过大的启动电流会在线路上产生较大的（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "电压降"
+      },
+      {
+        "label": "B",
+        "text": "电流降"
+      },
+      {
+        "label": "C",
+        "text": "电压"
+      },
+      {
+        "label": "D",
+        "text": "电流"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B134",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 134,
+    "end": 138,
+    "stem": "卡特彼勒燃气发电机机组MFR-15多功能继电器主要用于以下哪种保护功能？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "过电压保护"
+      },
+      {
+        "label": "B",
+        "text": "欠频率保护"
+      },
+      {
+        "label": "C",
+        "text": "逆功率保护"
+      },
+      {
+        "label": "D",
+        "text": "以上都是"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B140",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 140,
+    "end": 144,
+    "stem": "卡特彼勒G3516A燃气发电机机组发电机组机头EMCP控制面板显示故障代码“AL10”时，表示以下哪种问题？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "发动机冷却液高温警报"
+      },
+      {
+        "label": "B",
+        "text": "发动机冷却液低温警报"
+      },
+      {
+        "label": "C",
+        "text": "发电机低频率故障"
+      },
+      {
+        "label": "D",
+        "text": "发动机机油压力低压警报"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B146",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 146,
+    "end": 150,
+    "stem": "管道的法兰应作跨接连接，在非腐蚀环境下，不少于（ ）根螺栓可不跨接。",
+    "options": [
+      {
+        "label": "A",
+        "text": "2"
+      },
+      {
+        "label": "B",
+        "text": "3"
+      },
+      {
+        "label": "C",
+        "text": "4"
+      },
+      {
+        "label": "D",
+        "text": "5"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B152",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 152,
+    "end": 156,
+    "stem": "卡特彼勒G3516A燃气发电机机组每8000小时保养时，水温调节器应该进行（ ）保养内容。",
+    "options": [
+      {
+        "label": "A",
+        "text": "调整"
+      },
+      {
+        "label": "B",
+        "text": "检查"
+      },
+      {
+        "label": "C",
+        "text": "更换"
+      },
+      {
+        "label": "D",
+        "text": "清理"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B158",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 158,
+    "end": 162,
+    "stem": "卡特彼勒G3516A燃气发电机维护保养中当气门杆凸出量达到多少时需要进行顶部大修？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "1mm"
+      },
+      {
+        "label": "B",
+        "text": "2mm"
+      },
+      {
+        "label": "C",
+        "text": "2.3mm"
+      },
+      {
+        "label": "D",
+        "text": "3mm"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B164",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 164,
+    "end": 168,
+    "stem": "燃气发动机点火提前角较小，则排气温度增高，使发动机排气门和排气门座（ ）增大，使之容易发生异常磨损、下陷、烧蚀。",
+    "options": [
+      {
+        "label": "A",
+        "text": "间隙"
+      },
+      {
+        "label": "B",
+        "text": "热负荷"
+      },
+      {
+        "label": "C",
+        "text": "压力"
+      },
+      {
+        "label": "D",
+        "text": "温度"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B170",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 170,
+    "end": 174,
+    "stem": "卡特彼勒G3516A发电机组数字电压调节器（CDVR）的默认电压调节精度范围是？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "±0.25%"
+      },
+      {
+        "label": "B",
+        "text": "±0.5%"
+      },
+      {
+        "label": "C",
+        "text": "±1%"
+      },
+      {
+        "label": "D",
+        "text": "±2%"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B176",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 176,
+    "end": 180,
+    "stem": "卡特彼勒G3516A发电机组数字电压调节器（CDVR）的通信接口通常支持以下哪种工业协议？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "Modbus RTU"
+      },
+      {
+        "label": "B",
+        "text": "CANopen"
+      },
+      {
+        "label": "C",
+        "text": "Ethernet/IP"
+      },
+      {
+        "label": "D",
+        "text": "HART协议"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B183",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 183,
+    "end": 187,
+    "stem": "燃气发电机组日常维护时，必须要正确佩戴个人劳保和安全监测仪器，如（ ）等，防止人员被伤害。",
+    "options": [
+      {
+        "label": "A",
+        "text": "工鞋"
+      },
+      {
+        "label": "B",
+        "text": "工服"
+      },
+      {
+        "label": "C",
+        "text": "气体检测仪"
+      },
+      {
+        "label": "D",
+        "text": "耳塞"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B189",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 189,
+    "end": 193,
+    "stem": "燃气发电机组日常维护保养中，发现任何（ ）和螺栓松脱现象，请停止运行中的燃气发电机组进行修复。",
+    "options": [
+      {
+        "label": "A",
+        "text": "漏水"
+      },
+      {
+        "label": "B",
+        "text": "漏气"
+      },
+      {
+        "label": "C",
+        "text": "漏电"
+      },
+      {
+        "label": "D",
+        "text": "漏油"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B195",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 195,
+    "end": 199,
+    "stem": "燃气发电机组的油尺尺面上的刻线，分别代表油位的（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "中间点"
+      },
+      {
+        "label": "B",
+        "text": "高点"
+      },
+      {
+        "label": "C",
+        "text": "低点"
+      },
+      {
+        "label": "D",
+        "text": "限制点"
+      }
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B201",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 201,
+    "end": 205,
+    "stem": "燃气发电机组散热器分为（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "卧式"
+      },
+      {
+        "label": "B",
+        "text": "立式"
+      },
+      {
+        "label": "C",
+        "text": "复式"
+      },
+      {
+        "label": "D",
+        "text": "组合式"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B207",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 207,
+    "end": 211,
+    "stem": "燃气发电机组电启动系统，主要由启动马达、（ ）及充电装置组成。",
+    "options": [
+      {
+        "label": "A",
+        "text": "停止按钮"
+      },
+      {
+        "label": "B",
+        "text": "启动开关"
+      },
+      {
+        "label": "C",
+        "text": "启动按钮"
+      },
+      {
+        "label": "D",
+        "text": "蓄电池"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B213",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 213,
+    "end": 217,
+    "stem": "燃气发电机组电启动系统出现启动困难的现象，多次启动时间不宜过长，若三次不能启动时，应（ ）后再启动。",
+    "options": [
+      {
+        "label": "A",
+        "text": "查明原因"
+      },
+      {
+        "label": "B",
+        "text": "排除故障"
+      },
+      {
+        "label": "C",
+        "text": "停机1小时"
+      },
+      {
+        "label": "D",
+        "text": "停机半小时"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B219",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 219,
+    "end": 223,
+    "stem": "燃气发电机组控制箱的尘垢会导致。（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "电气事故"
+      },
+      {
+        "label": "B",
+        "text": "中毒事故"
+      },
+      {
+        "label": "C",
+        "text": "散热不良"
+      },
+      {
+        "label": "D",
+        "text": "散热过度"
+      }
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B225",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 225,
+    "end": 229,
+    "stem": "燃气发电机组发动机使用过程中，应密切监视机油液位变化，通常油位过高或过低，会造成（ ）故障。",
+    "options": [
+      {
+        "label": "A",
+        "text": "机油温度升高，燃烧室窜机油现象"
+      },
+      {
+        "label": "B",
+        "text": "机油温度降低，燃烧室窜机油现象"
+      },
+      {
+        "label": "C",
+        "text": "液面过低造成润滑不良"
+      },
+      {
+        "label": "D",
+        "text": "液面过低，造成润滑过度"
+      }
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B231",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 231,
+    "end": 235,
+    "stem": "继电保护装置的基本要求是？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "选择性"
+      },
+      {
+        "label": "B",
+        "text": "速动性"
+      },
+      {
+        "label": "C",
+        "text": "灵敏性"
+      },
+      {
+        "label": "D",
+        "text": "可靠性"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B237",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 237,
+    "end": 241,
+    "stem": "电气设备绝缘老化的原因包括？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "热老化"
+      },
+      {
+        "label": "B",
+        "text": "电老化"
+      },
+      {
+        "label": "C",
+        "text": "机械应力"
+      },
+      {
+        "label": "D",
+        "text": "化学腐蚀"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B243",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 243,
+    "end": 247,
+    "stem": "UPS电源的电池使用寿命取决于（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "环境温度"
+      },
+      {
+        "label": "B",
+        "text": "充电次数"
+      },
+      {
+        "label": "C",
+        "text": "放电次数"
+      },
+      {
+        "label": "D",
+        "text": "充放电时间"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B249",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 249,
+    "end": 253,
+    "stem": "更换UPS蓄电池操作时，需要切换至检修旁路模式后，断开需要更换的蓄电池组的（ ）开关，为更换蓄电池做好准备。",
+    "options": [
+      {
+        "label": "A",
+        "text": "上游"
+      },
+      {
+        "label": "B",
+        "text": "总"
+      },
+      {
+        "label": "C",
+        "text": "下游"
+      },
+      {
+        "label": "D",
+        "text": "旁路"
+      }
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B255",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 255,
+    "end": 259,
+    "stem": "低压配电柜是（ ）用电最基本的设施。",
+    "options": [
+      {
+        "label": "A",
+        "text": "生活"
+      },
+      {
+        "label": "B",
+        "text": "工业"
+      },
+      {
+        "label": "C",
+        "text": "军事"
+      },
+      {
+        "label": "D",
+        "text": "非工业"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B261",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 261,
+    "end": 265,
+    "stem": "低压配电柜日常检查时，要求开关柜（ ）现象。",
+    "options": [
+      {
+        "label": "A",
+        "text": "外观完好"
+      },
+      {
+        "label": "B",
+        "text": "无变形"
+      },
+      {
+        "label": "C",
+        "text": "无油污"
+      },
+      {
+        "label": "D",
+        "text": "接线端子无烧蚀"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B267",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 267,
+    "end": 271,
+    "stem": "低压配电柜日常维护中规定，每半年对绝缘（ ）等做一次绝缘测试。",
+    "options": [
+      {
+        "label": "A",
+        "text": "靴"
+      },
+      {
+        "label": "B",
+        "text": "手套"
+      },
+      {
+        "label": "C",
+        "text": "绳"
+      },
+      {
+        "label": "D",
+        "text": "脚垫"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B273",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 273,
+    "end": 277,
+    "stem": "测量电动机绝缘阻值时，通常都会对电动机（ ）之间的绝缘阻值作出要求。",
+    "options": [
+      {
+        "label": "A",
+        "text": "三相绕组"
+      },
+      {
+        "label": "B",
+        "text": "绕组与外壳"
+      },
+      {
+        "label": "C",
+        "text": "绕组与转子"
+      },
+      {
+        "label": "D",
+        "text": "绕组与定子"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B279",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 279,
+    "end": 283,
+    "stem": "电伴热带的日常检查时，应检查电伴热带（ ）是否正常。",
+    "options": [
+      {
+        "label": "A",
+        "text": "电源供给"
+      },
+      {
+        "label": "B",
+        "text": "接线终端盒"
+      },
+      {
+        "label": "C",
+        "text": "接线触头"
+      },
+      {
+        "label": "D",
+        "text": "接线挡片"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B285",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 285,
+    "end": 289,
+    "stem": "蓄电池的充电方式可分为（ ）运行方式。",
+    "options": [
+      {
+        "label": "A",
+        "text": "充电—放电"
+      },
+      {
+        "label": "B",
+        "text": "直流式"
+      },
+      {
+        "label": "C",
+        "text": "浮充电"
+      },
+      {
+        "label": "D",
+        "text": "交流式"
+      }
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B291",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 291,
+    "end": 295,
+    "stem": "电流互感器（CT）的二次侧必须？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "可靠接地"
+      },
+      {
+        "label": "B",
+        "text": "短路保护"
+      },
+      {
+        "label": "C",
+        "text": "开路保护"
+      },
+      {
+        "label": "D",
+        "text": "并联电阻"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B297",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 297,
+    "end": 301,
+    "stem": "电力系统中，备用电源自动投入（ATS）的条件包括？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "主电源失压"
+      },
+      {
+        "label": "B",
+        "text": "备用电源有压"
+      },
+      {
+        "label": "C",
+        "text": "负载电流正常"
+      },
+      {
+        "label": "D",
+        "text": "断路器分闸"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B303",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 303,
+    "end": 307,
+    "stem": "以下哪些是涡轮增压系统的主要功能？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "提高进气密度"
+      },
+      {
+        "label": "B",
+        "text": "降低排气温度"
+      },
+      {
+        "label": "C",
+        "text": "减少氮氧化物排放"
+      },
+      {
+        "label": "D",
+        "text": "增加燃油经济性"
+      }
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B309",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 309,
+    "end": 313,
+    "stem": "卡特彼勒数字电压调节器（CDVR）有以下哪几种电压调节模式？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "无功功率调节（VAR）"
+      },
+      {
+        "label": "B",
+        "text": "自动电流调节（ACR）"
+      },
+      {
+        "label": "C",
+        "text": "功率因数调节（PF）"
+      },
+      {
+        "label": "D",
+        "text": "自动电压调节（AVR）"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B315",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 315,
+    "end": 319,
+    "stem": "在四冲程循环期间，在哪两个冲程时活塞是朝上死点移动？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "进气冲程"
+      },
+      {
+        "label": "B",
+        "text": "压缩冲程"
+      },
+      {
+        "label": "C",
+        "text": "做功冲程"
+      },
+      {
+        "label": "D",
+        "text": "排气冲程"
+      }
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B321",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 321,
+    "end": 325,
+    "stem": "卡特彼勒G3516A燃气发电机机组发电机组机头EMCP控制面板显示故障代码“AL8 GENERATOR UNDER VOLTAGE FAULT”时机组故障停机，可能的故障原因有？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "控制柜及机头接线松动"
+      },
+      {
+        "label": "B",
+        "text": "EIS模块故障"
+      },
+      {
+        "label": "C",
+        "text": "CDVR模块故障"
+      },
+      {
+        "label": "D",
+        "text": "MFR-15多功能继电保护器故障"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B327",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 327,
+    "end": 331,
+    "stem": "以下哪些是属于卡特彼勒G3516A燃气发电机组1K级别维护保养内容？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "调节火花塞间隙并更换火花塞"
+      },
+      {
+        "label": "B",
+        "text": "更换润滑油及油滤"
+      },
+      {
+        "label": "C",
+        "text": "测量气门挺杆凸出量及调节气门间隙"
+      },
+      {
+        "label": "D",
+        "text": "更换冷却液"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B333",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 333,
+    "end": 337,
+    "stem": "卡特彼勒G3516A燃气发电机组发生爆震故障导致停机，可能的故障原因有？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "爆震传感器故障"
+      },
+      {
+        "label": "B",
+        "text": "燃气调压阀故障"
+      },
+      {
+        "label": "C",
+        "text": "EIS模块损坏"
+      },
+      {
+        "label": "D",
+        "text": "涡轮增压器损坏"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B339",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 339,
+    "end": 343,
+    "stem": "以下哪些是属于卡特彼勒G3516A燃气发电机组顶部大修保养内容？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "更换缸头"
+      },
+      {
+        "label": "B",
+        "text": "清理燃烧室"
+      },
+      {
+        "label": "C",
+        "text": "更换气门桥、摇臂、推杆"
+      },
+      {
+        "label": "D",
+        "text": "拆检清理进气排气管线"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B345",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 345,
+    "end": 349,
+    "stem": "对卡特彼勒G3516A燃气发电机组进行空燃比检查以下步骤正确的是？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "检查空燃比前，确认外部燃气进气压力正常，通过观察进气压力表，数值正常"
+      },
+      {
+        "label": "B",
+        "text": "利用装有适量水的软管，一端连接到燃料气出气管线检测口，另一端连接到空气滤芯指示器的接口，启机空载后测量水位差"
+      },
+      {
+        "label": "C",
+        "text": "正常空载时水位差应该保持在4.5至5inch"
+      },
+      {
+        "label": "D",
+        "text": "空载时调节空燃比水位差，左右两侧的水位差相同后，带载测试，观察负载没有较大变化。"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B351",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 351,
+    "end": 355,
+    "stem": "卡特彼勒G3516A燃气发电机机组发电机组分控柜MFR-15多功能继电保护器控制面板显示故障代码“Overfreq.2”超频率报警导致机组故障停机，可能的故障原因有？（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "MFR-15多功能继电保护器故障"
+      },
+      {
+        "label": "B",
+        "text": "调速器或连杆损坏"
+      },
+      {
+        "label": "C",
+        "text": "爆震探头故障"
+      },
+      {
+        "label": "D",
+        "text": "启动马达故障"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B357",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 357,
+    "end": 361,
+    "stem": "在运卡特彼勒G3516A燃气发电机机组发电机组机头EMCP控制面板显示蓄电池电压持续波动，最高向上漂移至31V，可能的原因有？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "蓄电池接线、充电电机接线、控制柜接线或机头柜接线松动"
+      },
+      {
+        "label": "B",
+        "text": "充电器故障"
+      },
+      {
+        "label": "C",
+        "text": "发电机本体控制盘显示屏故障"
+      },
+      {
+        "label": "D",
+        "text": "发电机通讯控制模块故障"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "electric-B363",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 363,
+    "end": 367,
+    "stem": "简述燃气发电机组系统的组成",
+    "referenceAnswer": "1、发动机部分（控制系统、进排气系统、润滑油系统、冷却系统、发动机机体）\n2、\t发电机部分（定子、转子、励磁系统、调压系统、控制系统）\n3、\t远程控制柜部分",
+    "images": []
+  },
+  {
+    "id": "electric-B368",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 368,
+    "end": 372,
+    "stem": "燃气发电机启动前后注意事项：",
+    "referenceAnswer": "1、\t启动前要注意发电机组的跑冒滴漏检查、电池电压的检查、燃料气压力的检查、润滑油液位的检查、冷却液液位的检查。\n2、\t启动后要注意检查冷却液温度、润滑油温度、转速、频率、电压、排气温度等重点参数。\n3、\t发电机组带载时，不能启动大负荷，要根据发电机组突加负荷容量决定启动负荷的大小。",
+    "images": []
+  },
+  {
+    "id": "electric-B373",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 373,
+    "end": 376,
+    "stem": "简述两台发电机组并机的主要考虑的因素",
+    "referenceAnswer": "1、\t两台机组的相序（相位角）相同\n2、\t两台机组的电压相同\n3、\t两台机组的频率相同",
+    "images": []
+  },
+  {
+    "id": "electric-B377",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 377,
+    "end": 383,
+    "stem": "简述站场失电后你认为燃气发电机组和柴油发电机的先后启动逻辑。",
+    "referenceAnswer": "1、\t站场失电后，第一要务是尽快恢复生产设备供电、恢复输气生产。\n2、\t普遍情况下柴油发电机组的启动带载时间要比燃气发电机组快，燃气发电机组启动带载时间比柴油发电机组长。\n3、\t如果站场的燃气发电机组需要外部电源才能正常启动，那么建议先启动柴油发电机，然后再启动燃气发电机组恢复站场供电。\n4、\t如果燃气发电机组不需要外部电源可以实现自我启动，又因为柴油发电机组仅为少部分应急设备供电，而先启动柴油发电机组并不能尽快恢复站场主要生产设备运行，建议先启动燃气发电机组为站场设备供电，从而缩短站场失电时间。\n5、\t如果燃气发电机组发生燃气泄漏或者区域ESD，则一定不能启动燃气发电机组，需要先启动柴油发电机组，处理完漏气和ESD故障后才能启动燃气发电机组。",
+    "images": []
+  },
+  {
+    "id": "electric-B384",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 384,
+    "end": 387,
+    "stem": "简述ATS双电源自动切换开关功能",
+    "referenceAnswer": "ATS全称为\"自动转换开关电器\"，是Automatic transfer switching equipment的缩写。ATS主要用在紧急供电系统，将负载电路从一个电源自动换接至另一个(备用)电源的开关电器，以确保重要负荷连续、可靠运行。\n当市（主用电路）电故障时,ATS经过0-10秒延时自动把负载切换至发电机（备用电路）端;当市（主用电路）电恢复后,ATS又经过0-10秒延时自动把负载切换至市（主用电路）电端，发电机组（备用电路）经过冷却延时后自动停机。",
+    "images": []
+  },
+  {
+    "id": "electric-B388",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 388,
+    "end": 390,
+    "stem": "简述UPS的作用",
+    "referenceAnswer": "1、\tUPS是不间断供电系统，当外部市电失电后，UPS通过蓄电池为站场的主要系统提供稳定的不间断供电，主要供电设备包括：站场SCADA系统、火气报警系统、ESD系统、通讯系统、计量系统等关键系统。",
+    "images": []
+  },
+  {
+    "id": "electric-B391",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 391,
+    "end": 397,
+    "stem": "简述检修单台、双机、整机UPS时的注意事项。",
+    "referenceAnswer": "检修UPS时注意事项：\n1）\t检修UPS的第一要务，不影响下游设备正常运行。\n2）\t检修单台UPS时，先计算下游用电负荷，确保用电负荷不超过单台UPS的容量（如果超过单台UPS的容量，考虑停止一些非重要设备，从而降低用电负荷功率），然后停止单台机组运行，自动把下游负荷转移到一台UPS设备，正常检修UPS设备。\n3）\t双机UPS需要检修前，需要检查上游维修旁路的输入情况，确保旁路输入正常，然后将UPS至于维修旁路，确保UPS检修期间下游设备正常使用。\n4）\t当整机UPS需要检修时，为了保证下游设备正常使用，再计算下游负荷功率后，选择合适的上游断路器、临时供电电缆，然后从UPS上游临时跨接一条电缆，连接到UPS下游输出断路器，确保整机UPS检修时下游设备正常使用。（连接跨接电缆前应该会同其他专业工程师，讨论关键设备临时断电的可行性，确保临时断电不会烧坏下游设备）。",
+    "images": []
+  },
+  {
+    "id": "electric-B398",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 398,
+    "end": 400,
+    "stem": "简述三相异步电动机常见的接线方式：",
+    "referenceAnswer": "三相异步电动机常见的接线方式主要有两种：星形接法（Y接法）（将U2、V2、W2短接，U1、V1、W1接电源），三角形接法（△接法）（将U1-W2、V1-U2、W1-V2短接，U1、V1、W1接电源），星-三角启动（Y-△启动）启动时采用星形接法，降低启动电流；运行时切换为三角形接法，提高输出功率。",
+    "images": []
+  },
+  {
+    "id": "electric-B401",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 401,
+    "end": 418,
+    "stem": "简述检查蓄电池组的主要内容",
+    "referenceAnswer": "1. 外观检查\n外壳状态：检查电池外壳是否有裂纹、变形、漏液或腐蚀。\n清洁度：确保电池表面干净，无灰尘、污垢或电解液残留。\n连接件：检查端子、连接线和螺栓是否有腐蚀、松动或损坏。\n2. 电压检查\n单节电池电压：使用万用表测量每节电池的电压，确保其在正常范围内（如12V电池应在11.5V-12.8V之间）。\n整组电池电压：检查整组电池的总电压是否符合要求。\n3. 容量检查\n放电测试：通过放电测试检查电池的实际容量是否达到额定容量。\n内阻测试：使用内阻测试仪测量电池内阻，内阻过高可能表明电池老化或损坏。\n4. 电解液检查（适用于铅酸电池）\n液位检查：确保电解液液位在上下限之间，不足时添加蒸馏水。\n比重检查：使用比重计测量电解液比重，判断电池充电状态（充满电时比重通常在1.26-1.28之间）。\n5. 温度检查\n电池温度：检查电池表面温度，确保其在正常范围内（通常不超过35°C）。\n环境温度：确保电池组周围环境温度适宜（通常为20°C-25°C）。",
+    "images": []
+  },
+  {
+    "id": "electric-B419",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 419,
+    "end": 425,
+    "stem": "钳形电流表的使用注意事项",
+    "referenceAnswer": "1.\t首先检查需要测量回路是直流还是交流，从而选择合适的功能\n2.\t在使用钳形电流表时，要正确选择钳形电流表的挡位位置。测量前，根据负载的大小粗估一下电流数值，然后从大挡往小挡切换。换挡时，被测导线要置于钳形电流表卡口之外。\n3.\t测量电动机电流时，扳开钳口，将一根电源线放在钳口中央位置，然后松手使钳口闭合。如果钳口接触不良，应检查是否弹簧损坏或有脏污。\n4.\t在使用钳形电流表时，要尽量远离强磁场。\n5.\t测量小电流时，如果钳形电流表量程较大，可将被测导线在钳形电流表口内多绕几圈，然后去读数。实际的电流值应为仪表读数除以导线在钳形电流表上绕的匝数。",
+    "images": []
+  },
+  {
+    "id": "electric-B427",
+    "section": "四、案例分析题",
+    "type": "short",
+    "start": 427,
+    "end": 431,
+    "stem": "SCADA无法远程启动空冷器故障分析",
+    "referenceAnswer": "空冷器抽屉柜未上电\n空冷器现场控制柱远程、本地位置不对\n空冷器抽屉内故障",
+    "images": []
+  },
+  {
+    "id": "electric-B432",
+    "section": "四、案例分析题",
+    "type": "short",
+    "start": 432,
+    "end": 437,
+    "stem": "发电机组启动后冷却风扇没有启动",
+    "referenceAnswer": "空冷风扇总开关是否正常\n检查现场空冷风扇配电柜内空开是否正常\n检查PLC输出模块相应点位是否正常\n上述都没问题后，手动通过触摸屏启动冷却风扇是否正常。",
+    "images": []
+  },
+  {
+    "id": "electric-B438",
+    "section": "四、案例分析题",
+    "type": "short",
+    "start": 438,
+    "end": 445,
+    "stem": "调压箱加热器不工作",
+    "referenceAnswer": "对应调压箱支路没有天然气通过\n调功器电源是否正常\n未达到设定温度\n功率调节器故障\n温度传感器故障\n现场加热器芯故障",
+    "images": []
+  },
+  {
+    "id": "electric-B446",
+    "section": "四、案例分析题",
+    "type": "short",
+    "start": 446,
+    "end": 450,
+    "stem": "冬季投用发电机加热器后冷却液温度不上升",
+    "referenceAnswer": "控制柜内电加热器空开是否正常\n加热器设定温度比较低\n加热器本体故障",
+    "images": []
+  },
+  {
+    "id": "electric-B451",
+    "section": "四、案例分析题",
+    "type": "short",
+    "start": 451,
+    "end": 455,
+    "stem": "手动启动燃气发电机组，机组转速达到300rpm后不上升。",
+    "referenceAnswer": "检查蓄电池\n检查启动马达\n检查进气系统\n检查执行器系统",
+    "images": []
+  },
+  {
+    "id": "electric-B457",
+    "section": "五、实操题",
+    "type": "short",
+    "start": 457,
+    "end": 463,
+    "stem": "完成燃气发电机组启机并网操作",
+    "referenceAnswer": "启机前的机组状况检查\n启机前与调度人员沟通当前在运行发电机组运行情况、空压机组加卸载情况\n启机后对机组本体检查\n启机后并机条件的判断\n并机后双机组运行参数的检查",
+    "images": []
+  },
+  {
+    "id": "electric-B464",
+    "section": "五、实操题",
+    "type": "short",
+    "start": 464,
+    "end": 468,
+    "stem": "完成燃气发电机组停机退网操作",
+    "referenceAnswer": "停机前与调度人员沟通当前在运行发电机组运行情况、空压机组加卸载情况\n停机时机的选择（避免空压机加卸载瞬间停机）\n停机后在运行机组的检查\n停机后机组本体的检查维护",
+    "images": []
+  },
+  {
+    "id": "electric-B469",
+    "section": "五、实操题",
+    "type": "short",
+    "start": 469,
+    "end": 474,
+    "stem": "完成CAT燃气发电机火花塞检查维护操作",
+    "referenceAnswer": "火花塞电极间隙的检查与调整\n火花塞积碳的清理\n火花塞电极间阻值的测量\n火花塞垫片的检查与更换",
+    "images": []
+  },
+  {
+    "id": "electric-B475",
+    "section": "五、实操题",
+    "type": "short",
+    "start": 475,
+    "end": 481,
+    "stem": "完成办公楼墙体配电箱内一个断路器的更换操作",
+    "referenceAnswer": "更换前检查下游负载运行情况\n断开断路器上游开关\n检查断路器输入端没有电压\n新旧断路器相匹配\n更换后检查接线是否紧固",
+    "images": []
+  },
+  {
+    "id": "electric-B482",
+    "section": "五、实操题",
+    "type": "short",
+    "start": 482,
+    "end": 486,
+    "stem": "用大量程的钳形电流表完成小电动机三相输出回路电流值测量",
+    "referenceAnswer": "测量电流前钳形电流表档位的选择（交流还是直流）\n钳形电流表测量量程的选择\n测量前钳形电流表归零的操作\n测量小电流时，如果钳形电流表量程较大，可将被测导线在钳形电流表口内多绕几圈，然后去读数。实际的电流值应为仪表读数除以导线在钳形电流表上绕的匝数。",
+    "images": []
+  }
+]

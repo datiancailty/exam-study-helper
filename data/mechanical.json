@@ -1,0 +1,5442 @@
+[
+  {
+    "id": "mechanical-B1",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 1,
+    "end": 6,
+    "stem": "轨道式球阀主要由（ ）等组成。",
+    "options": [
+      {
+        "label": "A",
+        "text": "阀座、阀芯、阀杆、手轮"
+      },
+      {
+        "label": "B",
+        "text": "阀座、阀芯、导向轨、传动装置"
+      },
+      {
+        "label": "C",
+        "text": "阀座、阀芯、阀杆、阀盖"
+      },
+      {
+        "label": "D",
+        "text": "阀座、阀芯、阀杆、传动装置"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B8",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 8,
+    "end": 13,
+    "stem": "工艺管线吹扫作业应优先选用：",
+    "options": [
+      {
+        "label": "A",
+        "text": "天然气直接吹扫"
+      },
+      {
+        "label": "B",
+        "text": "氮气吹扫"
+      },
+      {
+        "label": "C",
+        "text": "压缩空气吹扫"
+      },
+      {
+        "label": "D",
+        "text": "蒸汽吹扫"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B15",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 15,
+    "end": 20,
+    "stem": "空压机正常运行时，喷油的主要目的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "仅润滑转子轴承"
+      },
+      {
+        "label": "B",
+        "text": "冷却、润滑、密封、降噪"
+      },
+      {
+        "label": "C",
+        "text": "提升压缩空气压力"
+      },
+      {
+        "label": "D",
+        "text": "防止设备壳体锈蚀"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B22",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 22,
+    "end": 24,
+    "stem": "调压橇工作调压器提高或降低出口的检测压力，每次以（ ）为一步。",
+    "options": [
+      {
+        "label": "A",
+        "text": "1/2 圈"
+      },
+      {
+        "label": "B",
+        "text": "1/3圈"
+      },
+      {
+        "label": "C",
+        "text": "1/4圈"
+      },
+      {
+        "label": "D",
+        "text": "1圈"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B26",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 26,
+    "end": 31,
+    "stem": "安全阀应定期校验（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "允许压力"
+      },
+      {
+        "label": "B",
+        "text": "最高工作压力"
+      },
+      {
+        "label": "C",
+        "text": "最高工作压力为1.05~1.10倍"
+      },
+      {
+        "label": "D",
+        "text": "设定压力值"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B33",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 33,
+    "end": 38,
+    "stem": "调压橇过滤器压差持续升高，最可能的原因是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "管道压力过低"
+      },
+      {
+        "label": "B",
+        "text": "滤芯堵塞积污严重"
+      },
+      {
+        "label": "C",
+        "text": "介质流量过小"
+      },
+      {
+        "label": "D",
+        "text": "调压阀故障"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B40",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 40,
+    "end": 45,
+    "stem": "旋塞阀主要由（ ）三部分组成。",
+    "options": [
+      {
+        "label": "A",
+        "text": "阀体、塞子、填料"
+      },
+      {
+        "label": "B",
+        "text": "阀体、阀杆、填料"
+      },
+      {
+        "label": "C",
+        "text": "阀杆、塞子、填料"
+      },
+      {
+        "label": "D",
+        "text": "阀体、阀杆、塞子"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B47",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 47,
+    "end": 52,
+    "stem": "天然气管道安全阀起跳压力的设定原则是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "等于管道设计压力"
+      },
+      {
+        "label": "B",
+        "text": "略低于管道设计最大工作压力"
+      },
+      {
+        "label": "C",
+        "text": "略高于正常工作压力、不超设计压力"
+      },
+      {
+        "label": "D",
+        "text": "随意设定，无固定规范"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B54",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 54,
+    "end": 59,
+    "stem": "紧急放空阀下游安装节流孔板的作用是：",
+    "options": [
+      {
+        "label": "A",
+        "text": "提高气体温度"
+      },
+      {
+        "label": "B",
+        "text": "增加气体流速"
+      },
+      {
+        "label": "C",
+        "text": "减少管道振动"
+      },
+      {
+        "label": "D",
+        "text": "控制放空速率"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B61",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 61,
+    "end": 66,
+    "stem": "旋风分离器的除尘部件为（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "玻璃纤维滤芯"
+      },
+      {
+        "label": "B",
+        "text": "旋风子"
+      },
+      {
+        "label": "C",
+        "text": "旋风式进口"
+      },
+      {
+        "label": "D",
+        "text": "捕集器"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B68",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 68,
+    "end": 73,
+    "stem": "空压机排气温度过高，可能的原因是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "进气滤芯堵塞"
+      },
+      {
+        "label": "B",
+        "text": "冷却系统故障"
+      },
+      {
+        "label": "C",
+        "text": "润滑油不足"
+      },
+      {
+        "label": "D",
+        "text": "以上都是"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B75",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 75,
+    "end": 80,
+    "stem": "兼具截断、微调流量功能，且耐高温、抗冲刷，适用于站内工艺管线的阀门是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "闸阀"
+      },
+      {
+        "label": "B",
+        "text": "球阀"
+      },
+      {
+        "label": "C",
+        "text": "截止阀"
+      },
+      {
+        "label": "D",
+        "text": "盲板阀"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B82",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 82,
+    "end": 87,
+    "stem": "法兰连接螺栓紧固时应遵循的原则是：",
+    "options": [
+      {
+        "label": "A",
+        "text": "顺时针逐次拧紧"
+      },
+      {
+        "label": "B",
+        "text": "对角线交叉拧紧"
+      },
+      {
+        "label": "C",
+        "text": "从一侧向另一侧顺序拧紧"
+      },
+      {
+        "label": "D",
+        "text": "仅需手动拧紧"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B89",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 89,
+    "end": 94,
+    "stem": "ESD紧急切断阀的联锁触发信号不包括（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "管道压力超高"
+      },
+      {
+        "label": "B",
+        "text": "管道压力超低"
+      },
+      {
+        "label": "C",
+        "text": "站内可燃气体浓度超标"
+      },
+      {
+        "label": "D",
+        "text": "环境温度轻微波动"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B96",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 96,
+    "end": 101,
+    "stem": "球阀阀门上下游差压小于（ ），才能开始操作阀门。",
+    "options": [
+      {
+        "label": "A",
+        "text": "0.4Mpa"
+      },
+      {
+        "label": "B",
+        "text": "0.3Mpa"
+      },
+      {
+        "label": "C",
+        "text": "0.1Mpa"
+      },
+      {
+        "label": "D",
+        "text": "0.2Mpa"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B103",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 103,
+    "end": 108,
+    "stem": "压缩空气缓冲罐/储气罐底部排污阀的定期操作目的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "降低罐内气压"
+      },
+      {
+        "label": "B",
+        "text": "排放罐内积水、油污杂质"
+      },
+      {
+        "label": "C",
+        "text": "检修储罐密封性能"
+      },
+      {
+        "label": "D",
+        "text": "提升气源压力"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B110",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 110,
+    "end": 115,
+    "stem": "止回阀阀体与阀盖之间漏气的主要原因是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "阀体与阀盖间密封垫片损坏或阀盖螺栓未拧紧"
+      },
+      {
+        "label": "B",
+        "text": "阀体与填料之间的间歇过大"
+      },
+      {
+        "label": "C",
+        "text": "阀杆变形或损伤"
+      },
+      {
+        "label": "D",
+        "text": "手轮变形"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B117",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 117,
+    "end": 122,
+    "stem": "冬季运行时，管道电伴热系统的核心作用是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "提升天然气输送压力"
+      },
+      {
+        "label": "B",
+        "text": "防止工艺管道、设备积液结冰堵塞"
+      },
+      {
+        "label": "C",
+        "text": "降低天然气介质温度"
+      },
+      {
+        "label": "D",
+        "text": "净化管道内天然气杂质"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B124",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 124,
+    "end": 129,
+    "stem": "调节阀通过能力选型过大造成（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "调节阀突然开大"
+      },
+      {
+        "label": "B",
+        "text": "调节阀突然关闭"
+      },
+      {
+        "label": "C",
+        "text": "调节阀振动"
+      },
+      {
+        "label": "D",
+        "text": "压力周期性波动"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B131",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 131,
+    "end": 136,
+    "stem": "自用气调压橇备用调压支路的主要作用是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "提升整体供气压力"
+      },
+      {
+        "label": "B",
+        "text": "主路故障或检修时切换，保障连续供气"
+      },
+      {
+        "label": "C",
+        "text": "增加天然气输送流量"
+      },
+      {
+        "label": "D",
+        "text": "过滤更多介质杂质"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B138",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 138,
+    "end": 140,
+    "stem": "过滤分离器和旋风分离器排污前，应先从工作流程中隔离出来，然后放空降压到（ ）MPa后，再进行排污。",
+    "options": [
+      {
+        "label": "A",
+        "text": "0.1"
+      },
+      {
+        "label": "B",
+        "text": "0.5"
+      },
+      {
+        "label": "C",
+        "text": "1"
+      },
+      {
+        "label": "D",
+        "text": "2"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B142",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 142,
+    "end": 147,
+    "stem": "自力式调压阀的工作动力来源是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "外接压缩空气"
+      },
+      {
+        "label": "B",
+        "text": "自身管道介质压力"
+      },
+      {
+        "label": "C",
+        "text": "电力驱动"
+      },
+      {
+        "label": "D",
+        "text": "人工手动调节"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B149",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 149,
+    "end": 151,
+    "stem": "根据2025年新修订的操作规程，过滤分离器滤芯更换压差要求为（ ）Mpa。",
+    "options": [
+      {
+        "label": "A",
+        "text": "0.2"
+      },
+      {
+        "label": "B",
+        "text": "0.15"
+      },
+      {
+        "label": "C",
+        "text": "0.1"
+      },
+      {
+        "label": "D",
+        "text": "0.05"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B153",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 153,
+    "end": 158,
+    "stem": "高压天然气管道止回阀严禁倒装，主要原因是倒装后会（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "降低管道输送流量"
+      },
+      {
+        "label": "B",
+        "text": "完全丧失防倒流功能，引发介质倒流"
+      },
+      {
+        "label": "C",
+        "text": "提升管道运行压力"
+      },
+      {
+        "label": "D",
+        "text": "加速阀门磨损"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B160",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 160,
+    "end": 165,
+    "stem": "轨道式球阀关闭时，靠（ ）来实现密封。",
+    "options": [
+      {
+        "label": "A",
+        "text": "密封圈"
+      },
+      {
+        "label": "B",
+        "text": "机械增压"
+      },
+      {
+        "label": "C",
+        "text": "人工增压"
+      },
+      {
+        "label": "D",
+        "text": "加力杠"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B167",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 167,
+    "end": 172,
+    "stem": "压气站机械设备预防性维护的核心目的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "降低检修工作量，无需日常检查"
+      },
+      {
+        "label": "B",
+        "text": "提前排查隐患，避免设备故障停机"
+      },
+      {
+        "label": "C",
+        "text": "仅满足设备年检要求"
+      },
+      {
+        "label": "D",
+        "text": "减少设备使用寿命"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B174",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 174,
+    "end": 179,
+    "stem": "空压机油气分离器的核心作用是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "过滤空气中固体粉尘"
+      },
+      {
+        "label": "B",
+        "text": "分离压缩空气中的润滑油，产出洁净气源"
+      },
+      {
+        "label": "C",
+        "text": "降低压缩空气温度"
+      },
+      {
+        "label": "D",
+        "text": "平衡罐内压力"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B181",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 181,
+    "end": 186,
+    "stem": "截止阀密封填料漏气的原因是因为密封填料使用太久而失效，其处理的方法是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "增加密封填料"
+      },
+      {
+        "label": "B",
+        "text": "更换密封填料"
+      },
+      {
+        "label": "C",
+        "text": "拧紧压盖"
+      },
+      {
+        "label": "D",
+        "text": "松开压盖"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B188",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 188,
+    "end": 193,
+    "stem": "安全阀定期校验的核心目的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "保证阀门外观完好"
+      },
+      {
+        "label": "B",
+        "text": "确保起跳压力精准、泄压功能可靠"
+      },
+      {
+        "label": "C",
+        "text": "提升锅炉供热效率"
+      },
+      {
+        "label": "D",
+        "text": "降低设备运行噪音"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B195",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 195,
+    "end": 200,
+    "stem": "在更换过滤器滤芯时，要求其端面必须压紧，主要目的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "安装的需要"
+      },
+      {
+        "label": "B",
+        "text": "保证过滤效果"
+      },
+      {
+        "label": "C",
+        "text": "防止滤芯脱落"
+      },
+      {
+        "label": "D",
+        "text": "不压紧无法安装紧固螺栓"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B202",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 202,
+    "end": 207,
+    "stem": "下列设备中，属于工艺辅助压力容器设备的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "空压机主机"
+      },
+      {
+        "label": "B",
+        "text": "压缩空气储罐"
+      },
+      {
+        "label": "C",
+        "text": "锅炉燃烧器"
+      },
+      {
+        "label": "D",
+        "text": "调压阀阀芯"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B209",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 209,
+    "end": 214,
+    "stem": "各站过滤分离器处理量略有不同，以下可能是分离器处理量的是（ ）千标方/小时。",
+    "options": [
+      {
+        "label": "A",
+        "text": "63"
+      },
+      {
+        "label": "B",
+        "text": "1280"
+      },
+      {
+        "label": "C",
+        "text": "736"
+      },
+      {
+        "label": "D",
+        "text": "5"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B216",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 216,
+    "end": 221,
+    "stem": "空压机进气滤芯长期未更换，最直接的影响是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "排气压力异常升高"
+      },
+      {
+        "label": "B",
+        "text": "进气阻力增大、产气效率下降"
+      },
+      {
+        "label": "C",
+        "text": "压缩空气水分超标"
+      },
+      {
+        "label": "D",
+        "text": "设备油温降低"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B223",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 223,
+    "end": 228,
+    "stem": "监控调压器设定值通常应比工作调压器压力设定值（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "低0.1 ～0.2MPa"
+      },
+      {
+        "label": "B",
+        "text": "低0.1～0.2bar"
+      },
+      {
+        "label": "C",
+        "text": "高0.1～0.2bar"
+      },
+      {
+        "label": "D",
+        "text": "高0.1～0.2MPa"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B230",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 230,
+    "end": 235,
+    "stem": "压缩空气系统流程可能的正确顺序是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "空压机→缓冲罐→干燥机→储气罐"
+      },
+      {
+        "label": "B",
+        "text": "空压机→干燥机→储气罐→缓冲罐"
+      },
+      {
+        "label": "C",
+        "text": "储气罐→空压机→干燥机→过滤器"
+      },
+      {
+        "label": "D",
+        "text": "空压机→过滤器→储气罐→干燥机"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B237",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 237,
+    "end": 239,
+    "stem": "调压橇安全切断阀自动切断后需要人工复位，复位前应使（ ）前后的压力基本平衡。",
+    "options": [
+      {
+        "label": "A",
+        "text": "工作调压器"
+      },
+      {
+        "label": "B",
+        "text": "监控调压器"
+      },
+      {
+        "label": "C",
+        "text": "安全切断阀"
+      },
+      {
+        "label": "D",
+        "text": "减压阀"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B241",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 241,
+    "end": 246,
+    "stem": "下列阀门中，不适用于频繁启闭、仅适用于长期全开或全关工况的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "球阀"
+      },
+      {
+        "label": "B",
+        "text": "闸阀"
+      },
+      {
+        "label": "C",
+        "text": "蝶阀"
+      },
+      {
+        "label": "D",
+        "text": "气动调节阀"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B248",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 248,
+    "end": 253,
+    "stem": "ROTORK驱动头力矩设定范围为额定力矩的（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "40%～100%"
+      },
+      {
+        "label": "B",
+        "text": "20%～80%"
+      },
+      {
+        "label": "C",
+        "text": "40%～90%"
+      },
+      {
+        "label": "D",
+        "text": "20%～100%"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B255",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 255,
+    "end": 260,
+    "stem": "调压橇支路上下游设置截断阀的主要作用是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "精准调节供气流量"
+      },
+      {
+        "label": "B",
+        "text": "隔离调压橇支路，满足检修、故障隔离需求"
+      },
+      {
+        "label": "C",
+        "text": "提升供气压力稳定性"
+      },
+      {
+        "label": "D",
+        "text": "过滤管道杂质"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B262",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 262,
+    "end": 267,
+    "stem": "水压试验中,压降不大于（ ）强度试验压力为合格。",
+    "options": [
+      {
+        "label": "A",
+        "text": "5%"
+      },
+      {
+        "label": "B",
+        "text": "3%"
+      },
+      {
+        "label": "C",
+        "text": "1%"
+      },
+      {
+        "label": "D",
+        "text": "1.5%"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B269",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 269,
+    "end": 274,
+    "stem": "压气站工艺放空系统的放空阀适用场景为（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "日常稳定流量调节"
+      },
+      {
+        "label": "B",
+        "text": "设备检修、故障泄压、紧急放空"
+      },
+      {
+        "label": "C",
+        "text": "长期小流量排气"
+      },
+      {
+        "label": "D",
+        "text": "平衡管道日常压力波动"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B276",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 276,
+    "end": 278,
+    "stem": "压缩空气系统应定期手动排污，正常天气时，（ ）小时1次。",
+    "options": [
+      {
+        "label": "A",
+        "text": "5"
+      },
+      {
+        "label": "B",
+        "text": "6"
+      },
+      {
+        "label": "C",
+        "text": "7"
+      },
+      {
+        "label": "D",
+        "text": "8"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B280",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 280,
+    "end": 285,
+    "stem": "空压机运行异响、振动偏大，以下不属于常见故障原因的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "润滑油量不足"
+      },
+      {
+        "label": "B",
+        "text": "滤芯严重堵塞"
+      },
+      {
+        "label": "C",
+        "text": "底座固定松动"
+      },
+      {
+        "label": "D",
+        "text": "气源压力稳定"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B287",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 287,
+    "end": 292,
+    "stem": "旋塞阀全开或全关操作，当手轮旋转到位后，需要回转（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "1/4圈"
+      },
+      {
+        "label": "B",
+        "text": "1/3圈"
+      },
+      {
+        "label": "C",
+        "text": "1/2圈"
+      },
+      {
+        "label": "D",
+        "text": "1圈"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B294",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 294,
+    "end": 299,
+    "stem": "天然气调压橇中，指挥式调压阀相较于普通直接式调压阀的优势是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "结构更简单、造价更低"
+      },
+      {
+        "label": "B",
+        "text": "稳压精度更高、适配大流量高压工况"
+      },
+      {
+        "label": "C",
+        "text": "无需维护、使用寿命更长"
+      },
+      {
+        "label": "D",
+        "text": "启闭速度更快"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B301",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 301,
+    "end": 306,
+    "stem": "更换过滤器滤芯主要考虑的除了过滤器的结构尺寸外，还应该考虑其（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "承载压力"
+      },
+      {
+        "label": "B",
+        "text": "公称压力"
+      },
+      {
+        "label": "C",
+        "text": "使用期限"
+      },
+      {
+        "label": "D",
+        "text": "处理能力"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B308",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 308,
+    "end": 313,
+    "stem": "压气站放散立管的主要设计目的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "降低管道运行压力"
+      },
+      {
+        "label": "B",
+        "text": "高空安全排放天然气，规避低空燃气积聚风险"
+      },
+      {
+        "label": "C",
+        "text": "净化天然气介质"
+      },
+      {
+        "label": "D",
+        "text": "调节管道流量平衡"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B315",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 315,
+    "end": 320,
+    "stem": "蝶阀的日常维护保养工作之一就是定期调紧（ ）以补偿轴密封的磨损.",
+    "options": [
+      {
+        "label": "A",
+        "text": "手柄螺栓"
+      },
+      {
+        "label": "B",
+        "text": "填料压板"
+      },
+      {
+        "label": "C",
+        "text": "法兰螺纹"
+      },
+      {
+        "label": "D",
+        "text": "密封垫片"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B322",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 322,
+    "end": 327,
+    "stem": "调压橇压力高低压报警值的设定依据是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "随意设定，方便巡检即可"
+      },
+      {
+        "label": "B",
+        "text": "上下游管道设备允许工作压力及工艺设计参数"
+      },
+      {
+        "label": "C",
+        "text": "根据环境温度调整"
+      },
+      {
+        "label": "D",
+        "text": "根据设备运行年限调整"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B329",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 329,
+    "end": 334,
+    "stem": "要减小弹簧式安全阀的开启压力,应（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "旋紧调节螺丝"
+      },
+      {
+        "label": "B",
+        "text": "旋松调节螺钉"
+      },
+      {
+        "label": "C",
+        "text": "放松锁紧螺母"
+      },
+      {
+        "label": "D",
+        "text": "增大阀盘的开启高度"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B336",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 336,
+    "end": 341,
+    "stem": "天然气管道泄压阀与安全阀的主要区别是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "泄压阀可连续调节泄压，安全阀多为一次性起跳复位"
+      },
+      {
+        "label": "B",
+        "text": "泄压阀承压等级更高"
+      },
+      {
+        "label": "C",
+        "text": "安全阀可日常调节压力"
+      },
+      {
+        "label": "D",
+        "text": "泄压阀仅适用于低压管道"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B343",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 343,
+    "end": 348,
+    "stem": "气液联动球阀完成手动气压操作后，手柄会（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "停留原处"
+      },
+      {
+        "label": "B",
+        "text": "自动复位"
+      },
+      {
+        "label": "C",
+        "text": "不停跳动"
+      },
+      {
+        "label": "D",
+        "text": "发出动作信号"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B350",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 350,
+    "end": 355,
+    "stem": "压气站调压橇内置安全截断阀的触发动作方式为（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "人工手动远程缓慢关闭"
+      },
+      {
+        "label": "B",
+        "text": "压力超限自动快速截断关闭"
+      },
+      {
+        "label": "C",
+        "text": "流量波动自动调节开度"
+      },
+      {
+        "label": "D",
+        "text": "温度升高自动泄压开启"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B357",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 357,
+    "end": 362,
+    "stem": "ATG压力容器水压试验的周期为（ ）年/次。",
+    "options": [
+      {
+        "label": "A",
+        "text": "2"
+      },
+      {
+        "label": "B",
+        "text": "4"
+      },
+      {
+        "label": "C",
+        "text": "6"
+      },
+      {
+        "label": "D",
+        "text": "8"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B364",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 364,
+    "end": 369,
+    "stem": "天然气工艺管道截断工况中，要求流阻小、密封性好、可双向密封，优先选用的阀门是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "截止阀"
+      },
+      {
+        "label": "B",
+        "text": "固定式球阀"
+      },
+      {
+        "label": "C",
+        "text": "闸阀"
+      },
+      {
+        "label": "D",
+        "text": "蝶阀"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B371",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 371,
+    "end": 376,
+    "stem": "天然气经过过滤分离器滤芯的走向为（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "由内到外"
+      },
+      {
+        "label": "B",
+        "text": "由外到内"
+      },
+      {
+        "label": "C",
+        "text": "由底端到前端"
+      },
+      {
+        "label": "D",
+        "text": "由前端到底端"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B378",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 378,
+    "end": 383,
+    "stem": "自用气调压橇的工作流程正确的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "调压→过滤→计量→输出"
+      },
+      {
+        "label": "B",
+        "text": "过滤→计量→调压→输出"
+      },
+      {
+        "label": "C",
+        "text": "计量→过滤→调压→输出"
+      },
+      {
+        "label": "D",
+        "text": "过滤→计量→增压→输出"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B385",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 385,
+    "end": 390,
+    "stem": "ATG安全阀校验周期为（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "3个月"
+      },
+      {
+        "label": "B",
+        "text": "6个月"
+      },
+      {
+        "label": "C",
+        "text": "9个月"
+      },
+      {
+        "label": "D",
+        "text": "12个月"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B392",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 392,
+    "end": 397,
+    "stem": "空压机疏水阀连续排水、无漏气的工作状态说明（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "疏水阀损坏堵塞"
+      },
+      {
+        "label": "B",
+        "text": "疏水阀工作正常"
+      },
+      {
+        "label": "C",
+        "text": "管道无凝结水"
+      },
+      {
+        "label": "D",
+        "text": "管道压力过低"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B399",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 399,
+    "end": 404,
+    "stem": "空压机储气罐的主要作用不包括（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "储存压缩空气"
+      },
+      {
+        "label": "B",
+        "text": "稳定系统压力"
+      },
+      {
+        "label": "C",
+        "text": "分离水分"
+      },
+      {
+        "label": "D",
+        "text": "保持气体温度"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B406",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 406,
+    "end": 411,
+    "stem": "下列阀门中，不属于工艺安全保护类阀门的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "安全阀"
+      },
+      {
+        "label": "B",
+        "text": "紧急切断阀"
+      },
+      {
+        "label": "C",
+        "text": "泄压阀"
+      },
+      {
+        "label": "D",
+        "text": "手动闸阀"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B413",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 413,
+    "end": 418,
+    "stem": "球阀的启闭件是一个（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "圆盘"
+      },
+      {
+        "label": "B",
+        "text": "锥形塞"
+      },
+      {
+        "label": "C",
+        "text": "带通道的球体"
+      },
+      {
+        "label": "D",
+        "text": "平板"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B420",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 420,
+    "end": 425,
+    "stem": "过滤分离器的滤芯通常需要定期更换，主要原因是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "滤芯会自然老化"
+      },
+      {
+        "label": "B",
+        "text": "滤芯会被液态水和固体颗粒堵塞"
+      },
+      {
+        "label": "C",
+        "text": "滤芯会腐蚀"
+      },
+      {
+        "label": "D",
+        "text": "滤芯会变形"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B427",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 427,
+    "end": 429,
+    "stem": "球阀根据球体在阀体内的安装方式可分为（ ）球体和固定球体两种结构.",
+    "options": [
+      {
+        "label": "A",
+        "text": "活动"
+      },
+      {
+        "label": "B",
+        "text": "浮动"
+      },
+      {
+        "label": "C",
+        "text": "旋转"
+      },
+      {
+        "label": "D",
+        "text": "升降"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B431",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 431,
+    "end": 436,
+    "stem": "球阀开关不灵活的主要原因是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "密封圈变形"
+      },
+      {
+        "label": "B",
+        "text": "球体变大"
+      },
+      {
+        "label": "C",
+        "text": "阀体变小"
+      },
+      {
+        "label": "D",
+        "text": "前后压差为零"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B438",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 438,
+    "end": 443,
+    "stem": "由于轨道式球阀独特的结构设计,具有（ ）等优点，能适合各种苛刻工况的要求.",
+    "options": [
+      {
+        "label": "A",
+        "text": "开关无摩擦，无压差"
+      },
+      {
+        "label": "B",
+        "text": "无压损，无摩擦"
+      },
+      {
+        "label": "C",
+        "text": "无摩擦，密封好"
+      },
+      {
+        "label": "D",
+        "text": "开关无摩擦，关断性能好"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B445",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 445,
+    "end": 450,
+    "stem": "燃气安全切断阀主要由（ ）组成。",
+    "options": [
+      {
+        "label": "A",
+        "text": "主阀"
+      },
+      {
+        "label": "B",
+        "text": "脱扣机构"
+      },
+      {
+        "label": "C",
+        "text": "主阀、脱扣机构"
+      },
+      {
+        "label": "D",
+        "text": "主阀、脱扣机构、传感器"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B452",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 452,
+    "end": 454,
+    "stem": "旋风分离器主要用于分离除去天然气中的液固体杂质。分离器采用超重力分离技术，能够将（ ）μm的固体颗粒脱除。",
+    "options": [
+      {
+        "label": "A",
+        "text": "1"
+      },
+      {
+        "label": "B",
+        "text": "5～10"
+      },
+      {
+        "label": "C",
+        "text": "10～20"
+      },
+      {
+        "label": "D",
+        "text": "20"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B456",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 456,
+    "end": 461,
+    "stem": "旋风分离器在工作时,天然气沿筒体（ ）从进气管进入分离器筒体内,在螺旋叶片的引导下,作向下的回转运动.",
+    "options": [
+      {
+        "label": "A",
+        "text": "正对方向"
+      },
+      {
+        "label": "B",
+        "text": "切线方向"
+      },
+      {
+        "label": "C",
+        "text": "反方向"
+      },
+      {
+        "label": "D",
+        "text": "侧向"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B463",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 463,
+    "end": 468,
+    "stem": "站场阀门编号中“FV”通常表示：",
+    "options": [
+      {
+        "label": "A",
+        "text": "调压阀"
+      },
+      {
+        "label": "B",
+        "text": "手动阀"
+      },
+      {
+        "label": "C",
+        "text": "流量控制阀"
+      },
+      {
+        "label": "D",
+        "text": "止回阀"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B470",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 470,
+    "end": 475,
+    "stem": "工艺管线法兰静电跨接的作用是：",
+    "options": [
+      {
+        "label": "A",
+        "text": "均衡电位差防火花"
+      },
+      {
+        "label": "B",
+        "text": "提高导电性"
+      },
+      {
+        "label": "C",
+        "text": "增强机械强度"
+      },
+      {
+        "label": "D",
+        "text": "平衡阴保电位"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B477",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 477,
+    "end": 482,
+    "stem": "下列哪种阀门具有良好的密封性和快速启闭特性（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "闸阀"
+      },
+      {
+        "label": "B",
+        "text": "蝶阀"
+      },
+      {
+        "label": "C",
+        "text": "球阀"
+      },
+      {
+        "label": "D",
+        "text": "截止阀"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B484",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 484,
+    "end": 489,
+    "stem": "关于电动阀门下列叙述错误的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "阀门全关后，绿色阀位指示灯亮起。"
+      },
+      {
+        "label": "B",
+        "text": "黑色开关选择器有开阀控制和关阀控制两个选项。"
+      },
+      {
+        "label": "C",
+        "text": "手动操作电动阀门时，执行器液晶显示屏无法显示阀门开度。"
+      },
+      {
+        "label": "D",
+        "text": "红色选择器可以锁定在任意三种模式。"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B491",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 491,
+    "end": 496,
+    "stem": "ROTORK电动执行器的功能选择器有远程控制、就地控制和就地停止三种选择模式。在远程控制开阀的动作过程中，切换为就地停止模式是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "有效的，阀门开始关闭"
+      },
+      {
+        "label": "B",
+        "text": "无效的，阀门会继续开启"
+      },
+      {
+        "label": "C",
+        "text": "有效的，阀门的开阀动作会立即停止"
+      },
+      {
+        "label": "D",
+        "text": "有效的，阀门开启后会第一时间自动关闭"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B498",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 498,
+    "end": 503,
+    "stem": "氮气置换天然气作业完成判定标准为出口气体可燃气体浓度低于（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "2%"
+      },
+      {
+        "label": "B",
+        "text": "0.5%"
+      },
+      {
+        "label": "C",
+        "text": "5%"
+      },
+      {
+        "label": "D",
+        "text": "10%"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B505",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 505,
+    "end": 510,
+    "stem": "天然气中硫化氢超标会造成的主要危害是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "管道保温层脱落"
+      },
+      {
+        "label": "B",
+        "text": "钢质设备内壁腐蚀、产生硫化亚铁自燃风险"
+      },
+      {
+        "label": "C",
+        "text": "降低气体热值"
+      },
+      {
+        "label": "D",
+        "text": "过滤器流量增大"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B512",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 512,
+    "end": 517,
+    "stem": "阀门填料函出现轻微外漏，优先处理方式是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "直接更换阀门"
+      },
+      {
+        "label": "B",
+        "text": "均匀拧紧填料压板螺栓"
+      },
+      {
+        "label": "C",
+        "text": "放空管道再更换填料"
+      },
+      {
+        "label": "D",
+        "text": "关闭上下游阀门隔离"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B519",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 519,
+    "end": 524,
+    "stem": "压缩空气干燥机吸附剂失效会直接导致（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "空压机排气压力升高"
+      },
+      {
+        "label": "B",
+        "text": "仪表风带水，冻堵气动阀门、损坏执行器"
+      },
+      {
+        "label": "C",
+        "text": "空压机产气量上升"
+      },
+      {
+        "label": "D",
+        "text": "缓冲罐压力波动减小"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B526",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 526,
+    "end": 531,
+    "stem": "仪表风管线加装过滤器的作用是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "提高供气流量"
+      },
+      {
+        "label": "B",
+        "text": "过滤微小油污粉尘"
+      },
+      {
+        "label": "C",
+        "text": "储存备用压缩空气"
+      },
+      {
+        "label": "D",
+        "text": "降低仪表风温度"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B533",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 533,
+    "end": 538,
+    "stem": "管道进行水压试验时，升压操作要求为（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "一次性快速升至试验压力"
+      },
+      {
+        "label": "B",
+        "text": "分阶段缓慢升压，每级稳压检查无渗漏再升压"
+      },
+      {
+        "label": "C",
+        "text": "边升压边开启放空阀"
+      },
+      {
+        "label": "D",
+        "text": "压力超标后再缓慢泄压"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B540",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 540,
+    "end": 545,
+    "stem": "金属缠绕垫片适用于（ ）工况",
+    "options": [
+      {
+        "label": "A",
+        "text": "低压常温清水管道"
+      },
+      {
+        "label": "B",
+        "text": "高温、高压天然气法兰密封"
+      },
+      {
+        "label": "C",
+        "text": "低压塑料管道"
+      },
+      {
+        "label": "D",
+        "text": "室内仪表信号线接头"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B547",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 547,
+    "end": 552,
+    "stem": "站场SCADA系统远程无法操作阀门，最先排查（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "阀门本体密封情况"
+      },
+      {
+        "label": "B",
+        "text": "执行器仪表风气源、通讯信号"
+      },
+      {
+        "label": "C",
+        "text": "管道介质压力"
+      },
+      {
+        "label": "D",
+        "text": "介质温度"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B554",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 554,
+    "end": 559,
+    "stem": "天然气脱水装置的核心作用是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "脱除气体中液态水，防止管道水合物冻堵"
+      },
+      {
+        "label": "B",
+        "text": "脱除硫化氢杂质"
+      },
+      {
+        "label": "C",
+        "text": "提升天然气热值"
+      },
+      {
+        "label": "D",
+        "text": "降低管道输送流速"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B561",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 561,
+    "end": 566,
+    "stem": "止回阀安装在压缩机出口，主要防止（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "压缩机停机后高压气体倒流损坏叶轮"
+      },
+      {
+        "label": "B",
+        "text": "管道流量变小"
+      },
+      {
+        "label": "C",
+        "text": "出口压力升高"
+      },
+      {
+        "label": "D",
+        "text": "介质温度上升"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B568",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 568,
+    "end": 573,
+    "stem": "管道产生天然气水合物的必备条件不包含（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "高压环境"
+      },
+      {
+        "label": "B",
+        "text": "低温环境"
+      },
+      {
+        "label": "C",
+        "text": "气体含有游离水"
+      },
+      {
+        "label": "D",
+        "text": "管道流量过大"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B575",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 575,
+    "end": 580,
+    "stem": "站内阀门长期不操作，定期活动阀门的目的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "消耗少量介质测试密封性"
+      },
+      {
+        "label": "B",
+        "text": "防止阀座、阀芯粘连卡涩"
+      },
+      {
+        "label": "C",
+        "text": "提升管道输送压力"
+      },
+      {
+        "label": "D",
+        "text": "清理管道内部杂质"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B582",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 582,
+    "end": 587,
+    "stem": "压缩空气系统油分滤芯破损会造成（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "仪表风含油污染调节阀膜片、堵塞小孔"
+      },
+      {
+        "label": "B",
+        "text": "空压机排气温度下降"
+      },
+      {
+        "label": "C",
+        "text": "储气罐压力稳定"
+      },
+      {
+        "label": "D",
+        "text": "进气阻力减小"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B589",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 589,
+    "end": 594,
+    "stem": "天然气管道防腐层破损检测常用设备是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "可燃气体检测仪"
+      },
+      {
+        "label": "B",
+        "text": "管道外防腐层检漏仪（PCM）"
+      },
+      {
+        "label": "C",
+        "text": "压力表"
+      },
+      {
+        "label": "D",
+        "text": "露点仪"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B596",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 596,
+    "end": 601,
+    "stem": "调节阀膜片破损故障现象为（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "阀门调节迟钝、无法稳压，气源持续泄漏"
+      },
+      {
+        "label": "B",
+        "text": "阀门开关速度变快"
+      },
+      {
+        "label": "C",
+        "text": "进出口压差恒定不变"
+      },
+      {
+        "label": "D",
+        "text": "介质流量自动增大"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B603",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 603,
+    "end": 608,
+    "stem": "天然气气质露点指标控制意义是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "保证气体无色无味"
+      },
+      {
+        "label": "B",
+        "text": "防止低温下析出液态水生成水合物"
+      },
+      {
+        "label": "C",
+        "text": "提高气体燃烧速度"
+      },
+      {
+        "label": "D",
+        "text": "降低管道输送阻力"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B610",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 610,
+    "end": 615,
+    "stem": "气动球阀电磁阀故障不换向，最直观现象是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "阀门无法开关动作"
+      },
+      {
+        "label": "B",
+        "text": "管道压力骤降"
+      },
+      {
+        "label": "C",
+        "text": "介质流量大幅波动"
+      },
+      {
+        "label": "D",
+        "text": "过滤器压差快速升高"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B617",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 617,
+    "end": 622,
+    "stem": "工艺管道支架加装滑动支座的作用是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "完全固定管道不产生位移"
+      },
+      {
+        "label": "B",
+        "text": "补偿管道热胀冷缩产生的伸缩位移"
+      },
+      {
+        "label": "C",
+        "text": "提升管道承压能力"
+      },
+      {
+        "label": "D",
+        "text": "过滤介质固体杂质"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B624",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 624,
+    "end": 629,
+    "stem": "场站巡检时发现安全阀轻微内漏，正确处置是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "放任运行，待年度校验处理"
+      },
+      {
+        "label": "B",
+        "text": "安排隔离校验维修"
+      },
+      {
+        "label": "C",
+        "text": "紧固安全阀阀体螺栓消除泄漏"
+      },
+      {
+        "label": "D",
+        "text": "开大上下游阀门增大流量"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B631",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 631,
+    "end": 636,
+    "stem": "螺杆空压机主机转子间隙变大，不会出现以下哪种现象（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "排气压力不足"
+      },
+      {
+        "label": "B",
+        "text": "产气效率下降"
+      },
+      {
+        "label": "C",
+        "text": "排气温度偏低"
+      },
+      {
+        "label": "D",
+        "text": "油耗升高"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B638",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 638,
+    "end": 643,
+    "stem": "空压机冷却器翅片积灰堵塞，最直接影响设备哪项运行参数（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "排气温度升高"
+      },
+      {
+        "label": "B",
+        "text": "进气流量增大"
+      },
+      {
+        "label": "C",
+        "text": "润滑油粘度上升"
+      },
+      {
+        "label": "D",
+        "text": "储气罐压力上涨"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B645",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 645,
+    "end": 650,
+    "stem": "螺杆空压机最小压力阀损坏关闭不严，会造成（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "停机后储气罐气体倒流回主机，下次启动负载过大"
+      },
+      {
+        "label": "B",
+        "text": "过滤器压差降低"
+      },
+      {
+        "label": "C",
+        "text": "压缩空气露点合格"
+      },
+      {
+        "label": "D",
+        "text": "机组振动减小"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B652",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 652,
+    "end": 657,
+    "stem": "空压机油气分离器芯破损，压缩空气系统会出现（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "后端管路、阀门附着大量油污"
+      },
+      {
+        "label": "B",
+        "text": "机组自动停机"
+      },
+      {
+        "label": "C",
+        "text": "排气压力大幅上升"
+      },
+      {
+        "label": "D",
+        "text": "进气阻力减小"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B659",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 659,
+    "end": 664,
+    "stem": "空压机联轴器弹性缓冲垫老化破损，典型特征是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "机组启停震动大、出现周期性撞击异响"
+      },
+      {
+        "label": "B",
+        "text": "排气温度持续偏低"
+      },
+      {
+        "label": "C",
+        "text": "润滑油消耗减少"
+      },
+      {
+        "label": "D",
+        "text": "进出口压差变小"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B666",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 666,
+    "end": 671,
+    "stem": "空压机干燥机消音器内部填料粉化失效，最明显表现为（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "设备排气噪音急剧增大"
+      },
+      {
+        "label": "B",
+        "text": "压缩空气压力骤降"
+      },
+      {
+        "label": "C",
+        "text": "空压机频繁卸载"
+      },
+      {
+        "label": "D",
+        "text": "干燥吸附效果提升"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B673",
+    "section": "一、单选题",
+    "type": "single",
+    "start": 673,
+    "end": 678,
+    "stem": "调压橇安全切断阀脱扣机构卡涩，故障现象为（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "压力超限时无法自动切断，失去超压保护功能"
+      },
+      {
+        "label": "B",
+        "text": "阀门持续处于关闭状态无法供气"
+      },
+      {
+        "label": "C",
+        "text": "进出口压差自动归零"
+      },
+      {
+        "label": "D",
+        "text": "滤芯堵塞速度变慢"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B682",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 682,
+    "end": 687,
+    "stem": "快开盲板操作要求说明正确的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "不准正对快开盲板操作"
+      },
+      {
+        "label": "B",
+        "text": "不开球筒放空阀"
+      },
+      {
+        "label": "C",
+        "text": "不准任何人正对快开盲板站立"
+      },
+      {
+        "label": "D",
+        "text": "不准正对快开盲板放置任何东西"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B689",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 689,
+    "end": 694,
+    "stem": "调压橇投运前必须确认的条件包括（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "上下游阀门处于关闭状态"
+      },
+      {
+        "label": "B",
+        "text": "仪表风/电源已投用"
+      },
+      {
+        "label": "C",
+        "text": "伴热系统正常（寒冷地区）"
+      },
+      {
+        "label": "D",
+        "text": "工作调压阀动作正常"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B696",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 696,
+    "end": 701,
+    "stem": "空压机排气温度过高的原因可能包括（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "环境温度高"
+      },
+      {
+        "label": "B",
+        "text": "冷却器积灰或堵塞"
+      },
+      {
+        "label": "C",
+        "text": "润滑油量不足"
+      },
+      {
+        "label": "D",
+        "text": "排气压力设定过高"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B703",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 703,
+    "end": 708,
+    "stem": "止回阀的阀瓣开启方式主要有（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "升降式"
+      },
+      {
+        "label": "B",
+        "text": "伸缩式"
+      },
+      {
+        "label": "C",
+        "text": "弹簧式"
+      },
+      {
+        "label": "D",
+        "text": "旋启式"
+      }
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B710",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 710,
+    "end": 715,
+    "stem": "调压橇运行过程中过滤器压差升高，可能诱因有（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "上游管道锈蚀杂质大量进入"
+      },
+      {
+        "label": "B",
+        "text": "滤芯长期超期未更换堵塞"
+      },
+      {
+        "label": "C",
+        "text": "瞬时输气流量大幅上涨"
+      },
+      {
+        "label": "D",
+        "text": "调压阀阀芯磨损内漏"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B717",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 717,
+    "end": 722,
+    "stem": "Shafer气液联动执行机构有哪几种开关模式（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "远程开关"
+      },
+      {
+        "label": "B",
+        "text": "就地气动手柄开关"
+      },
+      {
+        "label": "C",
+        "text": "液压手泵开关"
+      },
+      {
+        "label": "D",
+        "text": "ESD关断"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B724",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 724,
+    "end": 729,
+    "stem": "可能造成安全阀出现阀门到规定值没有动作的原因（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "开启压力高于规定值"
+      },
+      {
+        "label": "B",
+        "text": "安全阀冻结"
+      },
+      {
+        "label": "C",
+        "text": "阀瓣被介质凝结物、结晶堵塞"
+      },
+      {
+        "label": "D",
+        "text": "阀瓣损坏"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B731",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 731,
+    "end": 736,
+    "stem": "压气站压缩空气系统的作用（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "作为气动阀门的动力气"
+      },
+      {
+        "label": "B",
+        "text": "作为压缩机干气密封隔离气"
+      },
+      {
+        "label": "C",
+        "text": "作为压缩机组进气滤芯反吹气"
+      },
+      {
+        "label": "D",
+        "text": "作为燃机箱体正压通风"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B738",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 738,
+    "end": 743,
+    "stem": "球阀在天然气系统中的优点包括（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "启闭迅速"
+      },
+      {
+        "label": "B",
+        "text": "密封性能好"
+      },
+      {
+        "label": "C",
+        "text": "流阻小"
+      },
+      {
+        "label": "D",
+        "text": "适合长期节流调节"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B745",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 745,
+    "end": 750,
+    "stem": "过滤器检修时可以利用（ ）排除筒内剩余压力，直至压力为零。",
+    "options": [
+      {
+        "label": "A",
+        "text": "排污阀"
+      },
+      {
+        "label": "B",
+        "text": "球阀"
+      },
+      {
+        "label": "C",
+        "text": "放空阀"
+      },
+      {
+        "label": "D",
+        "text": "注水阀"
+      }
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B752",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 752,
+    "end": 757,
+    "stem": "压力容器定期法定检验包含内容有（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "壁厚测厚检测，判断腐蚀减薄量"
+      },
+      {
+        "label": "B",
+        "text": "安全阀、压力表强制校验"
+      },
+      {
+        "label": "C",
+        "text": "罐体焊缝无损探伤"
+      },
+      {
+        "label": "D",
+        "text": "内部油水滤芯更换"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B759",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 759,
+    "end": 764,
+    "stem": "空压机系统中的滤芯类型包括（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "空气滤芯"
+      },
+      {
+        "label": "B",
+        "text": "油过滤器"
+      },
+      {
+        "label": "C",
+        "text": "油气分离器（油分芯）"
+      },
+      {
+        "label": "D",
+        "text": "水过滤器"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B766",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 766,
+    "end": 771,
+    "stem": "具备自动切断保护功能的气液联动执行机构，（ ）情况下会自动关断？",
+    "options": [
+      {
+        "label": "A",
+        "text": "检测压力低于低压关断设定值"
+      },
+      {
+        "label": "B",
+        "text": "检测压力高于高压关断设定值"
+      },
+      {
+        "label": "C",
+        "text": "检测压降速率高于压降速率关断设定值"
+      },
+      {
+        "label": "D",
+        "text": "检测压力瞬间产生压力波动时"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B773",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 773,
+    "end": 778,
+    "stem": "安全切断阀切断后关闭不严的原因是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "阀座密封圈损坏"
+      },
+      {
+        "label": "B",
+        "text": "上游来气超压"
+      },
+      {
+        "label": "C",
+        "text": "阀芯密封垫损坏"
+      },
+      {
+        "label": "D",
+        "text": "下游压力低"
+      }
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B780",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 780,
+    "end": 785,
+    "stem": "阀门安装时应注意（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "流向标识与介质流向一致"
+      },
+      {
+        "label": "B",
+        "text": "法兰螺栓对角均匀紧固"
+      },
+      {
+        "label": "C",
+        "text": "执行机构便于操作和维护"
+      },
+      {
+        "label": "D",
+        "text": "选择压力等级相匹配的缠绕垫"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B787",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 787,
+    "end": 792,
+    "stem": "调压橇中“监控调压阀”的特点包括（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "平时处于全开状态"
+      },
+      {
+        "label": "B",
+        "text": "主调压阀失效时自动投入工作"
+      },
+      {
+        "label": "C",
+        "text": "设定压力略高于主阀"
+      },
+      {
+        "label": "D",
+        "text": "通常不具备远程调节功能"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B794",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 794,
+    "end": 799,
+    "stem": "润滑脂的主要作用（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "冲洗密封面的杂质"
+      },
+      {
+        "label": "B",
+        "text": "形成油膜减少摩擦阻力"
+      },
+      {
+        "label": "C",
+        "text": "为阀门活动部件降温"
+      },
+      {
+        "label": "D",
+        "text": "注入密封脂后使用帮助润滑"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B801",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 801,
+    "end": 806,
+    "stem": "空压机频繁加载卸载，可采取的优化整改措施有（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "增容扩容空气储罐，加大缓冲容积"
+      },
+      {
+        "label": "B",
+        "text": "合理拉大压力上下限启停区间"
+      },
+      {
+        "label": "C",
+        "text": "排查管网、阀门微小泄漏点并封堵"
+      },
+      {
+        "label": "D",
+        "text": "直接调高空压机额定排气压力"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B808",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 808,
+    "end": 813,
+    "stem": "可能造成调压器调压后压力继续升高的原因的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "阀芯与上腔密封不严密"
+      },
+      {
+        "label": "B",
+        "text": "阀芯表面有磨损"
+      },
+      {
+        "label": "C",
+        "text": "实际流量超过调压器的设计流量"
+      },
+      {
+        "label": "D",
+        "text": "内引压口不畅通"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B815",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 815,
+    "end": 820,
+    "stem": "闸阀的维护保养中，润滑主要是对（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "铜套"
+      },
+      {
+        "label": "B",
+        "text": "弹子盘"
+      },
+      {
+        "label": "C",
+        "text": "密封填料"
+      },
+      {
+        "label": "D",
+        "text": "活动部件等"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B822",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 822,
+    "end": 827,
+    "stem": "ATG站场常用的执行机构类型有（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "气动执行机构"
+      },
+      {
+        "label": "B",
+        "text": "电动执行机构"
+      },
+      {
+        "label": "C",
+        "text": "气液联动执行机构"
+      },
+      {
+        "label": "D",
+        "text": "手动执行机构"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B829",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 829,
+    "end": 834,
+    "stem": "调压橇自力式调压阀出口压力频繁大幅波动，现场需要检查的部位有（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "指挥信号取压管存在积液、堵塞"
+      },
+      {
+        "label": "B",
+        "text": "调压阀内部弹簧疲劳刚度衰减"
+      },
+      {
+        "label": "C",
+        "text": "上下游管线瞬时流量剧烈变化"
+      },
+      {
+        "label": "D",
+        "text": "紧急切断阀处于全开无卡阻状态"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B836",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 836,
+    "end": 841,
+    "stem": "各种设备均应按“（ ）”要求定期维护保养，确保设备完好，充分发挥设计能力。",
+    "options": [
+      {
+        "label": "A",
+        "text": "清洁"
+      },
+      {
+        "label": "B",
+        "text": "润滑"
+      },
+      {
+        "label": "C",
+        "text": "紧固"
+      },
+      {
+        "label": "D",
+        "text": "防腐"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B843",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 843,
+    "end": 848,
+    "stem": "气液联动阀门压降速率超限、防护误动作的原因有（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "压降速率、延时时间调整不当"
+      },
+      {
+        "label": "B",
+        "text": "蓄压阀（参比罐、泄压阀）漏"
+      },
+      {
+        "label": "C",
+        "text": "信号采集气源误关断，关断点到信号采集点气路有泄漏"
+      },
+      {
+        "label": "D",
+        "text": "防护管段发生大面积泄露"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B850",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 850,
+    "end": 855,
+    "stem": "压缩空气系统设置储气罐，主要作用包含（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "增大缓冲容积，稳定末端仪表气源压力"
+      },
+      {
+        "label": "B",
+        "text": "沉降压缩空气中油水杂质"
+      },
+      {
+        "label": "C",
+        "text": "降低空压机频繁加载卸载频次"
+      },
+      {
+        "label": "D",
+        "text": "提高压缩空气额定输出压力"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B857",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 857,
+    "end": 862,
+    "stem": "下面可能造成Shafer气液联动执行机构手泵操作不动作的原因（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "缺液压油"
+      },
+      {
+        "label": "B",
+        "text": "手泵故障"
+      },
+      {
+        "label": "C",
+        "text": "气缸没有压力"
+      },
+      {
+        "label": "D",
+        "text": "旋翼执行器内漏"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B864",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 864,
+    "end": 869,
+    "stem": "下列设备中属于压力容器的有（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "缓冲罐"
+      },
+      {
+        "label": "B",
+        "text": "分离器"
+      },
+      {
+        "label": "C",
+        "text": "压缩空气储气罐"
+      },
+      {
+        "label": "D",
+        "text": "残液罐"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B871",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 871,
+    "end": 876,
+    "stem": "调压阀后压力异常下降的主要原因是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "阀后压力调整不正确"
+      },
+      {
+        "label": "B",
+        "text": "阀口结冰、无上游压力"
+      },
+      {
+        "label": "C",
+        "text": "阀口被污物堵塞"
+      },
+      {
+        "label": "D",
+        "text": "下游用气设备停运期间，环境温度上升。"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B878",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 878,
+    "end": 883,
+    "stem": "电动阀门关不死、存在内漏，故障排查内容包含（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "阀座密封面有焊渣、铁锈卡阻"
+      },
+      {
+        "label": "B",
+        "text": "电动执行机构零位行程校准偏移"
+      },
+      {
+        "label": "C",
+        "text": "阀杆填料过紧导致阀芯卡滞"
+      },
+      {
+        "label": "D",
+        "text": "上下游介质运行压差偏小"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B885",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 885,
+    "end": 890,
+    "stem": "Shafer气液联动执行机构异常关闭的原因有（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "压力变送器引压管堵塞"
+      },
+      {
+        "label": "B",
+        "text": "梭阀漏气"
+      },
+      {
+        "label": "C",
+        "text": "电磁阀异常打开或关闭"
+      },
+      {
+        "label": "D",
+        "text": "选择手柄位置错误"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B892",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 892,
+    "end": 897,
+    "stem": "离心式分离器主要是用来分离重力式分离器难以分离的天然气中的（ ） 颗粒。",
+    "options": [
+      {
+        "label": "A",
+        "text": "微小的液体"
+      },
+      {
+        "label": "B",
+        "text": "较大的液体杂质"
+      },
+      {
+        "label": "C",
+        "text": "较大的固体杂质"
+      },
+      {
+        "label": "D",
+        "text": "微小的固体杂质"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B899",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 899,
+    "end": 904,
+    "stem": "调压橇过滤器压差持续偏高的诱因有（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "介质含粉尘、铁锈杂质超标"
+      },
+      {
+        "label": "B",
+        "text": "滤芯长期未更换、堵塞板结"
+      },
+      {
+        "label": "C",
+        "text": "滤芯选型精度过低"
+      },
+      {
+        "label": "D",
+        "text": "管道瞬时流量骤增"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B906",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 906,
+    "end": 911,
+    "stem": "看懂工艺流程图，就是要求能（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "识别各种设备、管线、仪表"
+      },
+      {
+        "label": "B",
+        "text": "掌握各种物料的走向或来龙去脉"
+      },
+      {
+        "label": "C",
+        "text": "掌握生产工艺及其操作方法"
+      },
+      {
+        "label": "D",
+        "text": "了解流体在站内的流动过程"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B913",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 913,
+    "end": 918,
+    "stem": "空压机排气压力持续偏低、加载无力的常见原因有（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "系统用气量大于输出气量"
+      },
+      {
+        "label": "B",
+        "text": "进气阀开度不足、加载故障"
+      },
+      {
+        "label": "C",
+        "text": "管路系统存在泄漏"
+      },
+      {
+        "label": "D",
+        "text": "干燥机吸附、再生时间设置不匹配"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B920",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 920,
+    "end": 925,
+    "stem": "关于磁翻板液位计参数，说法正确的是（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "无工作压力"
+      },
+      {
+        "label": "B",
+        "text": "无介质温度"
+      },
+      {
+        "label": "C",
+        "text": "有防爆等级"
+      },
+      {
+        "label": "D",
+        "text": "有防护等级"
+      }
+    ],
+    "answer": [
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B927",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 927,
+    "end": 932,
+    "stem": "螺杆空压机卸载后管网压力快速掉压，重点排查（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "储气罐底部排污阀密封内漏"
+      },
+      {
+        "label": "B",
+        "text": "后端气动阀门执行机构管路接头渗漏"
+      },
+      {
+        "label": "C",
+        "text": "干燥机再生气开度过大"
+      },
+      {
+        "label": "D",
+        "text": "空压机进气滤芯安装不当"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B934",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 934,
+    "end": 939,
+    "stem": "压气站压缩空气系统的作用（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "作为所有气动阀门的动力气"
+      },
+      {
+        "label": "B",
+        "text": "作为压缩机组空气隔离气"
+      },
+      {
+        "label": "C",
+        "text": "作为压缩机组进气滤芯反吹气"
+      },
+      {
+        "label": "D",
+        "text": "作为卧式分离器滤芯更换的吹扫气"
+      }
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B941",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 941,
+    "end": 946,
+    "stem": "下列选项中属于Shafer气液联动执行机构气动开阀操作步骤的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "将“手动换向阀”上标有“OPEN（开）”侧的“手掌按钮”推入"
+      },
+      {
+        "label": "B",
+        "text": "将梭动阀体上标记“OPEN（开）”的操纵杆下拉"
+      },
+      {
+        "label": "C",
+        "text": "开阀过程中观察阀位指示器转动"
+      },
+      {
+        "label": "D",
+        "text": "当指向“开”位置时，松开操纵杆，即实现开阀操作"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B948",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 948,
+    "end": 953,
+    "stem": "旋塞阀的类型通常有（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "颠倒式旋塞阀"
+      },
+      {
+        "label": "B",
+        "text": "动态平衡式旋塞阀"
+      },
+      {
+        "label": "C",
+        "text": "柱式旋塞阀"
+      },
+      {
+        "label": "D",
+        "text": "锥形旋塞阀"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B955",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 955,
+    "end": 960,
+    "stem": "对球阀进行排污可以有效防止对球阀的损坏，可在（ ）情况进行排污。",
+    "options": [
+      {
+        "label": "A",
+        "text": "当阀门关闭不严时"
+      },
+      {
+        "label": "B",
+        "text": "在寒冷季节来临之前"
+      },
+      {
+        "label": "C",
+        "text": "清洗管线之后"
+      },
+      {
+        "label": "D",
+        "text": "水压试验之后"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B962",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 962,
+    "end": 967,
+    "stem": "ROTORK执行机构主要由电机、蜗轮、蜗杆、就地操作面板（ ）组成。",
+    "options": [
+      {
+        "label": "A",
+        "text": "位置传感器"
+      },
+      {
+        "label": "B",
+        "text": "驱动轴"
+      },
+      {
+        "label": "C",
+        "text": "控制单元"
+      },
+      {
+        "label": "D",
+        "text": "手轮"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B969",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 969,
+    "end": 974,
+    "stem": "当Rotork执行机构操作阀门过程中，当阀门在阀座上卡住时，执行器电机电源将（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "直接断开，不再操作阀门"
+      },
+      {
+        "label": "B",
+        "text": "等待几秒后断开，不再操作阀门"
+      },
+      {
+        "label": "C",
+        "text": "持续操作阀门，持续执行开关命令"
+      },
+      {
+        "label": "D",
+        "text": "等待几秒断开，间隔一段时间后重新执行开关命令"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B976",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 976,
+    "end": 981,
+    "stem": "Rotork执行机构配备的电池电压为（ ）V。",
+    "options": [
+      {
+        "label": "A",
+        "text": "1.5"
+      },
+      {
+        "label": "B",
+        "text": "6"
+      },
+      {
+        "label": "C",
+        "text": "9"
+      },
+      {
+        "label": "D",
+        "text": "10.8"
+      }
+    ],
+    "answer": [
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B983",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 983,
+    "end": 985,
+    "stem": "Atlas喷油螺杆空压机组，润滑油喷入机头的作用为（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "冷却"
+      },
+      {
+        "label": "B",
+        "text": "润滑轴承和转子"
+      },
+      {
+        "label": "C",
+        "text": "转子间和转子与压缩腔的密封"
+      },
+      {
+        "label": "D",
+        "text": "防腐蚀"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B987",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 987,
+    "end": 992,
+    "stem": "电动阀驱动机构包括以下（ ）部分。",
+    "options": [
+      {
+        "label": "A",
+        "text": "电机"
+      },
+      {
+        "label": "B",
+        "text": "限位器和扭矩开关"
+      },
+      {
+        "label": "C",
+        "text": "齿轮箱"
+      },
+      {
+        "label": "D",
+        "text": "计数齿轮"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B994",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 994,
+    "end": 999,
+    "stem": "安全截断阀切断压力不对的原因可能是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "调节弹簧断裂"
+      },
+      {
+        "label": "B",
+        "text": "导阀膜片破裂"
+      },
+      {
+        "label": "C",
+        "text": "锁扣杠杆机构摩擦"
+      },
+      {
+        "label": "D",
+        "text": "弹簧压力设定不正确"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1001",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1001,
+    "end": 1006,
+    "stem": "站场有多个不同压力等级的设备区域一般不设（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "放空总阀"
+      },
+      {
+        "label": "B",
+        "text": "排污总阀"
+      },
+      {
+        "label": "C",
+        "text": "安全阀"
+      },
+      {
+        "label": "D",
+        "text": "止回阀"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1008",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1008,
+    "end": 1013,
+    "stem": "现场阀门的维护应以（ ）为主，（ ）为辅。",
+    "options": [
+      {
+        "label": "A",
+        "text": "清洁"
+      },
+      {
+        "label": "B",
+        "text": "活动"
+      },
+      {
+        "label": "C",
+        "text": "拆装"
+      },
+      {
+        "label": "D",
+        "text": "注脂密封"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1015",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1015,
+    "end": 1020,
+    "stem": "压力调节阀的主要结构形式有（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "直接作用式"
+      },
+      {
+        "label": "B",
+        "text": "间接作用式"
+      },
+      {
+        "label": "C",
+        "text": "气动薄膜式"
+      },
+      {
+        "label": "D",
+        "text": "自力式"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1022",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1022,
+    "end": 1027,
+    "stem": "关于水浴换热器下列说法正确的是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "天然气在盘管内流过"
+      },
+      {
+        "label": "B",
+        "text": "热水在盘管内流过"
+      },
+      {
+        "label": "C",
+        "text": "热水从高位进低位出"
+      },
+      {
+        "label": "D",
+        "text": "热水从低位进高位出"
+      }
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1029",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1029,
+    "end": 1034,
+    "stem": "导致调压阀出口压力不稳的可能原因有（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "指挥器喷嘴堵塞"
+      },
+      {
+        "label": "B",
+        "text": "下游用气量剧烈波动"
+      },
+      {
+        "label": "C",
+        "text": "阀芯密封面磨损"
+      },
+      {
+        "label": "D",
+        "text": "过滤器压差过高"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1036",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1036,
+    "end": 1041,
+    "stem": "下列设备中属于压力容器的有（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "缓冲罐"
+      },
+      {
+        "label": "B",
+        "text": "分离器"
+      },
+      {
+        "label": "C",
+        "text": "储气罐（空压机用）"
+      },
+      {
+        "label": "D",
+        "text": "过滤器壳体（设计压力≥0.1MPa）"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1043",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1043,
+    "end": 1048,
+    "stem": "空压机定期保养内容应包括（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "更换空气滤芯、油滤、油分芯"
+      },
+      {
+        "label": "B",
+        "text": "检查电机轴承润滑状况"
+      },
+      {
+        "label": "C",
+        "text": "清洁后冷却器"
+      },
+      {
+        "label": "D",
+        "text": "校验安全阀"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1050",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1050,
+    "end": 1055,
+    "stem": "压气站设备保温或电伴热的主要目的包括（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "防止调压后节流降温形成水合物"
+      },
+      {
+        "label": "B",
+        "text": "保证仪表引压管不冻堵"
+      },
+      {
+        "label": "C",
+        "text": "维持润滑油流动性"
+      },
+      {
+        "label": "D",
+        "text": "提高气体热值"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1057",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1057,
+    "end": 1062,
+    "stem": "ATG站场调压橇通常包含以下哪些核心组件？（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "过滤器"
+      },
+      {
+        "label": "B",
+        "text": "主调压阀"
+      },
+      {
+        "label": "C",
+        "text": "安全切断阀（SSV）"
+      },
+      {
+        "label": "D",
+        "text": "流量计"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1064",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1064,
+    "end": 1069,
+    "stem": "止回阀在压气站中的主要作用是（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "防止介质倒流"
+      },
+      {
+        "label": "B",
+        "text": "保护压缩机免受反压冲击"
+      },
+      {
+        "label": "C",
+        "text": "避免调压橇反向供气"
+      },
+      {
+        "label": "D",
+        "text": "调节流量"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1071",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1071,
+    "end": 1076,
+    "stem": "阀门内漏的可能原因包括（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "阀座或阀芯密封面损伤"
+      },
+      {
+        "label": "B",
+        "text": "阀杆弯曲导致关闭不到位"
+      },
+      {
+        "label": "C",
+        "text": "执行机构推力不足"
+      },
+      {
+        "label": "D",
+        "text": "填料函泄漏"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1078",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1078,
+    "end": 1083,
+    "stem": "天然气调压系统常用的执行机构类型有（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "气动执行机构"
+      },
+      {
+        "label": "B",
+        "text": "电动执行机构"
+      },
+      {
+        "label": "C",
+        "text": "电液联动执行机构"
+      },
+      {
+        "label": "D",
+        "text": "手轮手动操作"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1085",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1085,
+    "end": 1090,
+    "stem": "阀门日常巡检内容应包括（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "阀体及法兰是否存在泄漏"
+      },
+      {
+        "label": "B",
+        "text": "执行机构是否完好、无锈蚀"
+      },
+      {
+        "label": "C",
+        "text": "阀位指示与DCS是否一致"
+      },
+      {
+        "label": "D",
+        "text": "支架及螺栓是否牢固"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1092",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1092,
+    "end": 1097,
+    "stem": "调压橇冬季运行防冻措施包括（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "投用电伴热"
+      },
+      {
+        "label": "B",
+        "text": "设置电加热器"
+      },
+      {
+        "label": "C",
+        "text": "定期排污防止积液"
+      },
+      {
+        "label": "D",
+        "text": "提高出口压力"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1099",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1099,
+    "end": 1104,
+    "stem": "机械设备预防性维护包含的核心工作有（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "定期滤芯、润滑油耗材更换"
+      },
+      {
+        "label": "B",
+        "text": "安全附件按期校验标定"
+      },
+      {
+        "label": "C",
+        "text": "运行参数趋势分析、隐患预判"
+      },
+      {
+        "label": "D",
+        "text": "故障发生后统一抢修"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1106",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1106,
+    "end": 1111,
+    "stem": "可能造成气液联动阀门执行机构不能驱动阀门的原因有（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "气源压力不足"
+      },
+      {
+        "label": "B",
+        "text": "管路及接头漏气、漏油、堵塞"
+      },
+      {
+        "label": "C",
+        "text": "换向阀选择不正确"
+      },
+      {
+        "label": "D",
+        "text": "ESD手柄触发后未复位"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1113",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1113,
+    "end": 1118,
+    "stem": "下列属于调压橇与调压箱核心共性配套部件的有（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "前置过滤器"
+      },
+      {
+        "label": "B",
+        "text": "自力式调压阀"
+      },
+      {
+        "label": "C",
+        "text": "高低压紧急切断阀"
+      },
+      {
+        "label": "D",
+        "text": "大型余热换热管束"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1120",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1120,
+    "end": 1125,
+    "stem": "Shafer气液联动执行机构的动力来源包含（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "管道自身天然气介质压力"
+      },
+      {
+        "label": "B",
+        "text": "配套小型储气罐储存气源"
+      },
+      {
+        "label": "C",
+        "text": "外接市电电力驱动"
+      },
+      {
+        "label": "D",
+        "text": "手动液压备用泵"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1127",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1127,
+    "end": 1132,
+    "stem": "下列可能造成球阀内漏的原因有（ ）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "球阀限位不准确"
+      },
+      {
+        "label": "B",
+        "text": "阀杆弯曲"
+      },
+      {
+        "label": "C",
+        "text": "管线中有坚硬的杂质，划伤球面，导致密封不严"
+      },
+      {
+        "label": "D",
+        "text": "阀座本身带有缺陷"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1134",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1134,
+    "end": 1139,
+    "stem": "压力容器运行中出现超压报警，可采取合规处置措施有（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "缓慢开启放空阀泄压至正常工作压力"
+      },
+      {
+        "label": "B",
+        "text": "检查后端用气设备是否全部关闭憋压"
+      },
+      {
+        "label": "C",
+        "text": "核查安全阀是否卡涩未起跳"
+      },
+      {
+        "label": "D",
+        "text": "直接敲击安全阀强制起跳泄压"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1141",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1141,
+    "end": 1146,
+    "stem": "调压橇紧急切断阀触发后无法手动复位，故障原因有（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "切断阀复位弹簧卡涩变形"
+      },
+      {
+        "label": "B",
+        "text": "切断阀上下游差压过大"
+      },
+      {
+        "label": "C",
+        "text": "内部阀芯被固体杂质卡死"
+      },
+      {
+        "label": "D",
+        "text": "监控调压阀引压管堵塞"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1148",
+    "section": "二、多选题",
+    "type": "multi",
+    "start": 1148,
+    "end": 1153,
+    "stem": "空压机高温停机的常见故障原因有（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "冷却器积尘堵塞、散热不良"
+      },
+      {
+        "label": "B",
+        "text": "润滑油变质、换热性能下降"
+      },
+      {
+        "label": "C",
+        "text": "环境温度过高、通风不良"
+      },
+      {
+        "label": "D",
+        "text": "进气滤芯过于清洁"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1156",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1156,
+    "end": 1165,
+    "stem": "简述现场切换空压机组的简要步骤。",
+    "referenceAnswer": "（1）检查备用机组参数、油位等，确认机组无异常\n（2）检查确认并导通备用空压机组工艺流程\n（3）汇报值班调度，确认发电机负载功率在允许范围内\n（4）切换控制面板按钮至“就地”控制模式\n（5）确认机组控制模式“单控”or“联控”\n（6）再次汇报值班调度并取得同意后，根据机组控制模式单独停用干燥塔、空压机或者一键停用空压机组。\n（7）待停用机组正常停机后，与值班调度再次确认发电机符合满足要求后启动另一台空压机组。\n（8）检查空压机组运行状态，至少观察一个空压机加卸载、干燥塔切换流程后汇报调度，机组切换成功。\n（9）恢复联控柜控制按钮至“远控状态”",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1166",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1166,
+    "end": 1175,
+    "stem": "简述更换密封圈并关闭过滤分离器快开盲板的操作顺序。",
+    "referenceAnswer": "（1）非常小心地清洗密封圈，并用发动机油类型的轻油润滑。使用太粘稠的油脂会导致在低压下的泄漏。\n（2）清洁并用润滑油润滑盲板密封圈凹槽表面。\n（3）将密封圈放入凹槽内，注意内外表面方向，不要放反。\n（4）按照12点、6点、3点、9点顺序按压密封圈，逐步将密封圈压实。\n（5）关闭快开盲板（在操作时必须先置门于平行大法兰口或垂直于过滤器轴线，然后正对着往里推）。\n（6）顺时针旋转操作手柄， 使锁头进入环槽。\n（7）清洁并检查放空螺栓孔是否有脏物堵塞。\n（8）放回锁板（使锁棍插入内锁系统的孔中）。\n（9）用手拧紧放空螺栓。",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1176",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1176,
+    "end": 1186,
+    "stem": "简述清洗旋风分离器的操作顺序。",
+    "referenceAnswer": "（1）分离器排污操作前，该分离器应处于停用状态，即分离器上、下游阀门关闭。\n（2）打开分离器放空阀，放空分离器内天然气至压力表为零。\n（3）连接注水设施至注水管口。\n（4）打开排污阀门。\n（5）向分离器内注水，观察排出液体的清洁情况。\n（6）排出液体清洁后停止注水，将分离器内水排净。\n（7）打开人孔增强通风，同时检查清洗效果。\n（8）待分离器干燥后，关闭人孔、放空阀、排污阀。\n（9）缓慢开启旁通阀，分阶段检漏。\n（10）检查无异常现象后，开启下游截断阀，使分离器恢复正常运行状态。",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1187",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1187,
+    "end": 1193,
+    "stem": "简述空压机组的干燥塔充填干燥剂的操作顺序。",
+    "referenceAnswer": "（1）确信干燥机已泄压;\n（2）移开干燥塔上的充填口的堵头和法兰。\n（3）用手电筒检查确认每个塔体内是空的。\n（4）确认干燥剂排出口已关闭;\n（5）填充氧化铝干燥剂; （主动答出两端大颗粒、中间小颗粒的酌情加分）\n（6）关紧充填口;",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1194",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1194,
+    "end": 1200,
+    "stem": "简述球阀内漏处理方法。",
+    "referenceAnswer": "（1）首先检查阀门的限位，看能否通过调整限位能解决阀门的内漏。\n（2）先注入一定量的润滑脂看是否能止漏，这时注入速度一定要慢，同时观察注脂枪出口压力表指针的变化来确定阀门的内漏情况。\n（3）如果不能止漏，有可能是早期注入的密封脂变硬或密封面损坏造成内漏。建议这时注入阀门清洗液，对阀门的密封面以及阀座进行清洗。一般最少浸泡半小时，如果有必要可以浸泡几小时甚至几天，待固化物全部溶解后再做下一步处理。在这一过程中最好能开关活动阀门几次。\n（4）重新注入润滑脂，间断的开、关阀门，将杂质排出阀座后腔和密封面。\n（5）在全关位进行检查，如果仍有泄漏，应注入加强级密封脂，同时打开阀腔进行放空，这样可以产生大的压差，有助于密封，一般情况下，通过注入加强级密封脂内漏可以消除。\n（6）如果仍然有内漏，就要对阀门进行维修或更换。",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1201",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1201,
+    "end": 1209,
+    "stem": "简述Shafer执行机构油位检查步骤。",
+    "referenceAnswer": "（1）确认执行机构所在阀门的开关状态。\n（2）确认或切换执行机构为就地控制模式。\n（3）打开油罐并清洁油尺；\n（4）重新充分插入油尺并取出观察油标尺上油位：\n（5）确认油位：阀门在全开位时，关油罐油位在油标尺的白线上15-20cm（根据执行机构大小而定）；阀门在全关位时，开油罐油位在油标尺的白线上15-20cm（根据执行机构大小而定）。\n（6）根据实际情况补充液压油。\n（7）回装油尺并关闭油罐。\n（8）切换执行机构至原控制模式。",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1210",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1210,
+    "end": 1221,
+    "stem": "简述空压机组8K保养内容。（不同品牌略有不同）",
+    "referenceAnswer": "（1）更换空气和机油过滤器\n（2）更换润滑油\n（3）主电机注脂\n（4）疏水阀保养\n（5）冷却器外部清洗\n（6）断油阀保养\n（7）出口单向阀保养\n（8）最小压力阀保养\n（9）减荷阀保养\n（10）更换油分离器芯\n（11）干燥塔保养：前后除尘除油滤芯等。",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1222",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1222,
+    "end": 1228,
+    "stem": "先导式安全阀常见故障及处理。",
+    "referenceAnswer": "（1）主阀、先导阀阀芯软密封件损坏导致关闭不严、漏气，需换软密封件。\n（2）有污物堵塞导致调节、给定不灵，清洗先导阀过滤器。\n（3）安全阀达到给定压力未动作，可能的原因及处理方法为：\n（4）O型圈等密封部件损坏，更换损坏的零件。\n（5）受脏物、铁屑卡住，进行清洁排除污物。\n（6）先导阀弹簧损坏，更换弹簧。",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1229",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1229,
+    "end": 1233,
+    "stem": "干燥机露点达不到要求，如何处理。",
+    "referenceAnswer": "（1）干燥塔的处理量不够，减少下游用气量。\n（2）干燥剂失效，更换干燥剂。\n（3）再生气量不足，调整再生气量。\n（4）再生时间不足，延长再生时间。",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1235",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1235,
+    "end": 1236,
+    "stem": "调压阀出口压力不正常升高原因分析。",
+    "referenceAnswer": "原因分析\t处理措施\n调压阀或指挥器阀口不严\t清理阀口污物或更换阀垫\n调压阀或指挥器皮膜漏气\t更换皮膜\n指挥器气体呼吸孔堵塞\t检查并清理指挥器气路",
+    "tableBindings": [
+      {
+        "block": 1236,
+        "offset": 0,
+        "rows": 4,
+        "columns": 2
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1238",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1238,
+    "end": 1239,
+    "stem": "空压机组出口温度高原因分析。",
+    "referenceAnswer": "原因分析\t处理措施\n箱体冷却通道不畅通\t处理堵塞物，或者适当增加排气窗开度\n冷却风扇工作异常\t检查并处理异常状况\n润滑油不足\t检查油位并补充润滑油\n油滤阻塞\t检查润滑油参数并视情更换油滤\n温控阀故障\t检查油温、温控阀工作情况并视情更换\n断油阀工作异常\t检查润滑油参数、断油阀情况并视情更换",
+    "tableBindings": [
+      {
+        "block": 1239,
+        "offset": 0,
+        "rows": 7,
+        "columns": 2
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1241",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1241,
+    "end": 1242,
+    "stem": "Shafer执行机构开阀时动作过慢",
+    "referenceAnswer": "原因分析\t处理措施\n速度控制阀开度过小\t调节速度控制阀的开度\n阀门或执行器扭矩过大\t充分清洗阀门或执行器\n气源压力过低\t增加气源压力\n气路通道异物堆积\t清洗气路通道中的滤芯和其它组件\n旋翼执行器内漏\t更换执行器密封件",
+    "tableBindings": [
+      {
+        "block": 1242,
+        "offset": 0,
+        "rows": 6,
+        "columns": 2
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1244",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1244,
+    "end": 1245,
+    "stem": "空压机组排气量不足原因分析。",
+    "referenceAnswer": "原因分析\t处理措施\n出口管线或用气设备有漏气点\t对干燥器、下游管线或用气设备严密性进行检查；切换至备用机组运行，在同样干燥器和用气设备的情况下进行对比检查。\n进气滤芯堵塞造成进气不畅\t更换进气滤芯。\n压缩机排气不畅\t检查出口管线、单向阀、最小压力阀是否存在堵塞。\n转子磨损或间隙变大降低输出效率\t需要检查转子表面及间隙。\n卸荷阀故障\t检查卸荷阀及其控制气路。",
+    "tableBindings": [
+      {
+        "block": 1245,
+        "offset": 0,
+        "rows": 6,
+        "columns": 2
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "mechanical-B1247",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1247,
+    "end": 1252,
+    "stem": "现场手动开电动球阀操作（Rotork）。",
+    "referenceAnswer": "（1）汇报调度申请开阀\n（2）操作红色选择器按钮，选择“就地”位置\n（3）操作黑色选择器按钮，（逆时针旋转）开启电动球阀\n（4）确认阀门状态并汇报值班调度\n（5）操作按钮恢复至远控状态",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1253",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1253,
+    "end": 1259,
+    "stem": "空压机组切换操作。",
+    "referenceAnswer": "（1）向值班调度汇报\n（2）确认发电机功率：保证切换期间发电机组负载范围正常\n（3）备用机组状态检查：参数、工艺流程等\n（4）切换过程：按钮选择、先停后起等\n（5）切换后检查：\n（6）运行状态检查：至少一个加卸载、干燥机主备用切换等一个循环。",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1260",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1260,
+    "end": 1266,
+    "stem": "空冷器现场启停操作。",
+    "referenceAnswer": "（1）现场检查设备无异常。\n（2）向值班调度汇报并获得操作许可。\n（3）将现场开关选择至“Local”，配电室开关确认在“Remote”。\n（4）按压启动或者停止按钮。\n（5）现场操作盘对应指示灯亮起，设备开始或停止运转，检查无异常后，操作结束。\n（6）汇报值班调度，现场开关恢复至“Remote”",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1267",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1267,
+    "end": 1277,
+    "stem": "过滤分离器的离线排污操作。",
+    "referenceAnswer": "（1）关闭分离器上下游球阀；\n（2）缓慢开启分离器的放空阀，压力降至约1.0MPa左右；\n（3）导通残液罐放空流程；\n（4）全开排污管上的手动球阀，然后在缓慢的开启阀套式排污阀（注意：缓慢开启，控制流量);操作排污时，应仔细听排污管内流体的声音，判断管内的流体是液体、固体、还是气体，一旦听到气流声时立即关闭排污阀;\n（5）排污结束时，如果过滤分离器内压力已放尽排污管路内仍有液体声音，应对分离支路进行充压至1.0MPa，再次进行排污作业，直至排污完成；\n（6）确认排污截止阀关闭后，及时关闭排污球阀；排污后，应及时确认排污阀门“关严”无内漏;\n（7）确认关闭残液罐放空流程。\n（8）恢复分离器工艺流程;\n（9）对过滤分离器及排污设施进行检查，确认正常后方可离开现场:整理工具和收拾现场;\n（10）向调度中心汇报排污操作的具体时间和排污结果。",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1279",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1279,
+    "end": 1289,
+    "stem": "简述清洗旋风分离器的操作顺序。",
+    "referenceAnswer": "（1）分离器排污操作前，该分离器应处于停用状态，即分离器上、下游阀门关闭。\n（2）打开分离器放空阀，放空分离器内天然气至压力表为零。\n（3）连接注水设施至注水管口。\n（4）打开排污阀门。\n（5）向分离器内注水，观察排出液体的清洁情况。\n（6）排出液体清洁后停止注水，将分离器内水排净。\n（7）打开人孔增强通风，同时检查清洗效果。\n（8）待分离器干燥后，关闭人孔、放空阀、排污阀。\n（9）缓慢开启旁通阀，分阶段充压检漏。\n（10）检查无异常现象后，开启下游截断阀，使分离器恢复正常运行状态。",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1299",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1299,
+    "end": 1302,
+    "stem": "简述调整燃料气橇调压阀设定压力的步骤。",
+    "referenceAnswer": "（1）调压阀的上下游阀门处于开状态，停运安全截断阀，使其始终处于开启状态。确认进站天然气压力在调压装置允许的范围内。\n（2）如果是要提高出口的检测压力，则先松开调压器指挥器调整螺钉的锁紧螺母，然后顺时针慢慢向里旋进调整螺钉，每次以1/4圈为一步。观察下游出口压力，直至达到需要的压力值为止。最后拧紧调整螺钉的锁紧螺母。\n（3）如果是要降低出口的检测压力，则先松开调压器指挥器调整螺钉的锁紧螺母，然后逆时针慢慢向外旋出调整螺钉，每次以1/4圈为一步。观察下游出口压力，直至达到需要的压力值为止。最后拧紧调整螺钉的锁紧螺母。",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1304",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1304,
+    "end": 1305,
+    "stem": "阀门的日常维护内容：",
+    "referenceAnswer": "（1）传动机构的传动部位和轴承、弹子盘、阀杆的清洁润滑。（2）闸板、阀芯、阀座、等密封面的清洁除垢。（3）连接螺丝的紧固。（4）盘根、密封垫片的调整和更换。（5）动力机构的检查、保养、调校。（5）较长时间不动作阀门应根据具体情况定期进行开关活动。",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1307",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1307,
+    "end": 1313,
+    "stem": "简述SHAFER阀门自动关断的工作原理",
+    "referenceAnswer": "（1）检测管线中气体压力；\n（2）判断检测压力是否正常；\n（3）如检测压力达到关断条件，则通过电磁阀控制气路的通断；\n（4）气路压力的变化导致液缸中气体压力发生变化；\n（5）旋转叶片两端压差增大，使传动轴转动，带动阀门动作。\n（5）保持调压装置表面清洁，无腐蚀。",
+    "images": []
+  },
+  {
+    "id": "mechanical-B1315",
+    "section": "三、简答题",
+    "type": "short",
+    "start": 1315,
+    "end": 1318,
+    "stem": "在什么情况下会导致气液联动阀自动关断？",
+    "referenceAnswer": "（1）检测压力低于低压关断设定值\n（2）检测压力高于高压关断设定值\n（3）检测压降速率高于压降速率关断设定值",
+    "images": []
+  }
+]
