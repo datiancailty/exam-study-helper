@@ -146,6 +146,8 @@ function renderFilters() {
   $('review').setAttribute('aria-pressed', Boolean(state.review));
   $('reviewText').textContent = state.review ? '返回整卷' : '错题本';
   $('wrongCount').hidden = Boolean(state.review);
+  $('shuffle').setAttribute('aria-pressed', state.order != null);
+  $('reshuffle').hidden = state.order == null;
   for (const mode of ['practice', 'study']) $(mode).setAttribute('aria-pressed', mode === progress.mode);
 }
 
@@ -155,11 +157,12 @@ function chapterLabel({ section, type }) {
   return name + '题' === types[type] ? '' : section;
 }
 
-function renderView() {
+function renderView(orderChanged = false) {
   stopAdvance();
   view = state.review || state.normal;
   list = visibleQuestions(paper, state);
   index = Math.max(0, list.findIndex(q => q.id === view.id));
+  const keepAttempt = orderChanged && question === list[index] && (revealed || result !== null);
   question = list[index];
   view.id = question?.id ?? null;
   renderFilters();
@@ -179,6 +182,10 @@ function renderView() {
     $('resetFilters').textContent = '清除筛选';
     return;
   }
+  $('position').replaceChildren(element('strong', index + 1), ' / ' + list.length);
+  $('position').title = '原卷第 ' + question.number + ' 题 · ' + question.id;
+  $('prev').disabled = index === 0;
+  if (keepAttempt) return;
   const saved = !state.review && question.choices && progress.mode === 'practice' && state.answers[question.id];
   selected = saved ? [...saved.selected] : progress.mode === 'practice' ? view.draft : [];
   result = saved ? saved.correct : null;
@@ -186,9 +193,6 @@ function renderView() {
   $('card').dataset.questionId = question.id;
   $('typeTag').textContent = types[question.type];
   $('chapter').textContent = chapterLabel(question);
-  $('position').replaceChildren(element('strong', index + 1), ' / ' + list.length);
-  $('position').title = '原卷第 ' + question.number + ' 题 · ' + question.id;
-  $('prev').disabled = index === 0;
   renderText($('stem'), question, 'stem');
   renderChoices($('options'), question);
   $('answerContent').replaceChildren();
@@ -305,11 +309,27 @@ function renderSheet(page = Math.floor(index / pageSize)) {
   $('rangeCount').textContent = (state.review ? '错题 ' : '共 ') + list.length + ' 题';
 }
 
-function navigate() {
+function navigate(orderChanged = false) {
   $('sheetToggle').setAttribute('aria-expanded', 'false');
-  renderView();
+  renderView(orderChanged);
   save();
   if ($('card').getBoundingClientRect().top < 0) $('card').scrollIntoView({ block: 'start' });
+}
+
+function reshuffle() {
+  const previous = state.order ?? paper.questions.map(q => q.id);
+  const order = previous.slice();
+  do {
+    for (let i = order.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
+  } while (order.length > 1 && order.every((id, i) => id === previous[i]));
+  state.order = order;
+  state.normal.draft = [];
+  view.draft = [];
+  view.id = null;
+  navigate(true);
 }
 
 function goTo(id) {
@@ -452,6 +472,12 @@ for (const mode of ['practice', 'study']) {
   };
 }
 $('review').onclick = () => switchReview(!state.review);
+$('shuffle').onclick = () => {
+  if (state.order == null) return reshuffle();
+  state.order = null;
+  navigate(true);
+};
+$('reshuffle').onclick = reshuffle;
 $('resetBank').onclick = () => {
   if (!window.confirm('重置「' + paper.meta.name + '」？\n本卷的答题记录、错题、筛选和草稿将被清除，并回到第 1 题。其他试卷不受影响。')) return;
   state = progress.banks[paper.meta.key] = newBank();
@@ -491,11 +517,22 @@ $('card').onclick = event => {
   const option = event.target.closest('.choice');
   if (option) choose(Number(option.dataset.index));
 };
+function toggleShortcuts() {
+  const panel = $('shortcutPanel');
+  panel.hidden = !panel.hidden;
+  $('shortcutToggle').setAttribute('aria-expanded', !panel.hidden);
+}
+
+$('shortcutToggle').onclick = toggleShortcuts;
 document.addEventListener('keydown', event => {
   const { key } = event;
   const focus = document.activeElement;
-  if (event.defaultPrevented || !question || $('question').hidden || $('workspace').hidden ||
-      $('workspace').inert || document.querySelector('dialog[open]') ||
+  if (event.defaultPrevented || document.querySelector('dialog[open]')) return;
+  if (key === 'Escape' && !$('shortcutPanel').hidden && !event.isComposing && !event.repeat) {
+    toggleShortcuts();
+    return;
+  }
+  if (!question || $('question').hidden || $('workspace').hidden || $('workspace').inert ||
       focus.matches('select, input, textarea') || focus.isContentEditable) return;
 
   const blocked = event.repeat || event.isComposing || event.keyCode === 229 ||
@@ -530,7 +567,15 @@ document.addEventListener('keydown', event => {
     }
     return;
   }
-  if (!question.choices || !/^[a-f1-6]$/i.test(key)) return;
+  if (!question.choices) {
+    if ((key === '1' || key === '2') && progress.mode === 'practice' && result === null &&
+        !question.excluded && !$('remembered').hidden && !$('forgot').hidden) {
+      event.preventDefault();
+      $(key === '1' ? 'remembered' : 'forgot').click();
+    }
+    return;
+  }
+  if (!/^[a-f1-6]$/i.test(key)) return;
   const i = /^[1-6]$/.test(key) ? Number(key) - 1
     : question.choices.findIndex(option => option.label === key.toUpperCase());
   const button = $('options').children[i];

@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#f5f7fb">
   <meta name="description" content="七卷专业试题练习，支持分章刷题、背题和错题重练，进度保存在本机。">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'none'; object-src 'none'">
-  <title>刷题学习助手 · v2.0.2</title>
+  <title>刷题学习助手 · v2.0.3</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234255d9'/%3E%3Cpath d='m8 16 6 6L25 10' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="./styles.css">
   <script type="module" src="./app.js"></script>
@@ -26,6 +26,9 @@
         <select id="bank" aria-label="切换试卷" disabled><option>正在读取试卷清单</option></select>
       </label>
       <div class="transfer">
+        <button id="shortcutToggle" class="text-button" aria-expanded="false" aria-controls="shortcutPanel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M6 9h.1M10 9h.1M14 9h.1M18 9h.1M6 12h.1M10 12h.1M14 12h.1M18 12h.1M8 15h8"/></svg>快捷键
+        </button>
         <button id="export" class="text-button" disabled>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>导出进度
         </button>
@@ -34,6 +37,13 @@
         </button>
         <input id="progressFile" type="file" accept=".json,application/json" hidden>
       </div>
+    </div>
+    <div id="shortcutPanel" class="wrap" hidden>
+      <div><span><kbd>A–F</kbd> / <kbd>1–6</kbd></span><span>选择选项<span>（单选 / 多选 / 判断）</span></span></div>
+      <div><span><kbd>Enter</kbd></span><span>确认多选 / 显示参考答案</span></div>
+      <div><span><kbd>1</kbd> 答对了 · <kbd>2</kbd> 没记住</span><span>填空 / 简答展开答案后</span></div>
+      <div><span><kbd>←</kbd> / <kbd>→</kbd></span><span>上一题 / 下一题</span></div>
+      <div><span><kbd>Alt</kbd> + <kbd>Enter</kbd></span><span>放大带图选项配图</span></div>
     </div>
   </header>
 
@@ -53,6 +63,12 @@
           <button id="study" aria-pressed="false">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5Q16 3 12 6Zm0 0v14"/></svg>背题
           </button>
+        </div>
+        <div class="order-actions">
+          <button id="shuffle" class="secondary" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h2c6 0 8 12 14 12h2m-3-3 3 3-3 3M3 18h2c2 0 3.5-1.3 5-3.2M14 9.2C15.5 7.3 17 6 19 6h2m-3-3 3 3-3 3"/></svg>乱序
+          </button>
+          <button id="reshuffle" class="text-button" hidden>重排</button>
         </div>
         <div class="filters">
           <label class="picker"><select id="type" aria-label="题型"></select></label>

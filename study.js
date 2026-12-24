@@ -92,11 +92,12 @@ export function newView() {
 }
 
 export function newBank() {
-  return { normal: newView(), review: null, answers: {} };
+  return { normal: newView(), review: null, answers: {}, order: null };
 }
 
 export function visibleQuestions(paper, state, view = state.review || state.normal) {
-  return paper.questions.filter(q =>
+  const questions = state.order == null ? paper.questions : state.order.map(id => paper.byId.get(id));
+  return questions.filter(q =>
     (view !== state.review || state.answers[q.id]?.correct === false) &&
     (!view.type || q.type === view.type) &&
     (!view.module || q.group === view.module) &&
@@ -142,6 +143,14 @@ function validSelection(q, indices) {
 
 export function checkBank(state, paper) {
   if (!isObject(state) || !isObject(state.answers)) throw new Error('缺少试卷答题记录');
+  const { order } = state;
+  if (order != null) {
+    const ids = Array.isArray(order) && new Set(order);
+    if (!ids || order.length !== paper.questions.length || ids.size !== order.length ||
+        !paper.questions.every(q => ids.has(q.id))) {
+      throw new Error('乱序题号须完整且不重复，并且都属于本卷');
+    }
+  }
   for (const [id, record] of Object.entries(state.answers)) {
     const q = paper.byId.get(id);
     const selected = record?.selected;
