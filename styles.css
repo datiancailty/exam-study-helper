@@ -1,5 +1,6 @@
 :root {
-  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font: 16px/1.6 "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
   font-variant-numeric: tabular-nums;
   color: #19243c;
   background: #f4f6fb;
@@ -17,6 +18,8 @@
 [hidden] { display: none !important; }
 body, h1, h2, h3, p, dl, dd, ol { margin: 0; }
 body { padding-bottom: max(32px, env(safe-area-inset-bottom)); }
+h1, h2, h3, strong, #gradable, #wrongCount, .totals dd { font-weight: 600; }
+label, .letter, .question-meta, .blanks span, .totals dt, .legend { font-weight: 500; }
 h2, h3 { font-size: 16px; line-height: 1.5; }
 svg {
   width: 18px;
@@ -32,11 +35,12 @@ button, select {
   min-width: 0;
   font: inherit;
   font-size: 14px;
-  font-weight: 550;
+  font-weight: 500;
   color: var(--ink);
   cursor: pointer;
   touch-action: manipulation;
 }
+option { font: inherit; }
 button {
   display: inline-flex;
   align-items: center;
@@ -142,10 +146,11 @@ select {
   scroll-margin-top: 16px;
 }
 .question-meta { gap: 13px; color: var(--muted); font-size: 14px; }
-#typeTag { flex: none; padding: 4px 12px; background: var(--accent-soft); color: var(--accent); font-weight: 650; border-radius: 8px; }
+#typeTag { flex: none; padding: 4px 12px; background: var(--accent-soft); color: var(--accent); border-radius: 8px; }
+#chapter:empty { display: none; }
 #position { margin-left: auto; flex: none; letter-spacing: .02em; }
-#position strong { color: var(--accent); font-size: 20px; font-weight: 700; }
-#stem { margin: 25px 0 24px; font-size: 22px; line-height: 1.7; font-weight: 650; }
+#position strong { color: var(--accent); font-size: 20px; }
+#stem { margin: 25px 0 24px; font-size: 20px; line-height: 1.7; }
 .rich, .choice-text { white-space: pre-wrap; overflow-wrap: anywhere; }
 .rich img, .choice img { cursor: zoom-in; max-width: 100%; height: auto; background: white; }
 .rich img { display: block; max-height: 380px; margin: 16px auto; object-fit: contain; }
@@ -161,7 +166,7 @@ select {
   text-align: left;
   font-size: 16px;
   line-height: 1.65;
-  font-weight: 450;
+  font-weight: 400;
   min-height: 64px;
   padding: 14px 18px;
   background: #fff;
@@ -178,7 +183,6 @@ select {
   border-radius: 50%;
   background: #f0f3f9;
   font-size: 15px;
-  font-weight: 650;
   color: #4f5e77;
 }
 .multi .letter { border-radius: 8px; }
@@ -225,6 +229,7 @@ table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.
 .progress-copy, .sheet-heading, .dialog-title { justify-content: space-between; }
 .progress-copy span, .legend, .totals dt { color: var(--muted); font-size: 13px; }
 .progress-copy strong { color: var(--accent); font-size: 15px; }
+#resetBank { min-height: 28px; padding: 3px 0; font-size: 13px; white-space: nowrap; }
 progress {
   appearance: none;
   display: block;
@@ -245,7 +250,7 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 10px; }
 .totals > div { text-align: center; }
 .totals > div + div { border-left: 1px solid var(--line); }
 .totals dt { display: flex; align-items: center; justify-content: center; gap: 6px; }
-.totals dd { font-size: 23px; line-height: 1.3; margin-top: 5px; font-weight: 650; }
+.totals dd { font-size: 23px; line-height: 1.3; margin-top: 5px; }
 .dot { width: 8px; height: 8px; background: #b5bfd0; border-radius: 50%; }
 .dot.good { background: #17ae7a; }
 .dot.bad { background: #e66170; }
@@ -297,7 +302,7 @@ dialog::backdrop { background: #111d3e88; }
   border-radius: 12px;
   font-size: 14px;
 }
-#score { font-size: 30px; line-height: 1.25; }
+#score { font-size: 30px; line-height: 1.25; font-weight: 700; }
 .results :is(td, th) { padding: 10px 3px; text-align: right; border-bottom: 1px solid var(--line); }
 .results th:first-child { text-align: left; }
 .results thead { color: var(--muted); font-size: 13px; }
@@ -327,7 +332,7 @@ dialog::backdrop { background: #111d3e88; }
   .layout { grid-template-columns: minmax(0, 1fr) 285px; gap: 16px; }
   .sidebar { padding: 18px; }
   .question-card { padding: 25px; }
-  #stem { font-size: 20px; }
+  #stem { font-size: 19px; }
 }
 @media (max-width: 900px) {
   .layout { grid-template-columns: minmax(0, 1fr); grid-template-areas: "sidebar" "card"; gap: 14px; }
@@ -345,6 +350,7 @@ dialog::backdrop { background: #111d3e88; }
   .overview progress { flex: 1; margin: 0; min-width: 0; }
   .progress-copy { gap: 12px; }
   .progress-copy h2 { font-size: 14px; }
+  #resetBank { min-height: 44px; }
   #sheetToggle { display: inline-flex; color: var(--accent); padding-inline: 0; }
   .sidebar:has([aria-expanded="false"]) #sheet { display: none; }
   #sheet { padding-bottom: 14px; }
@@ -364,7 +370,7 @@ dialog::backdrop { background: #111d3e88; }
   .choice { font-size: 16px; padding: 13px; min-height: 56px; gap: 12px; }
   .question-card { padding: 22px; }
   .question-meta { font-size: 13px; }
-  #stem { font-size: 19px; margin: 18px 0; }
+  #stem { margin: 18px 0; }
   select { font-size: 16px; }
 }
 @media (max-width: 570px) {

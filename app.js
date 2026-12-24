@@ -149,6 +149,12 @@ function renderFilters() {
   for (const mode of ['practice', 'study']) $(mode).setAttribute('aria-pressed', mode === progress.mode);
 }
 
+function chapterLabel({ section, type }) {
+  const name = section.trim().replace(/^[一二三四五六七八九十\d]+、\s*/, '')
+    .replace(/[：:]$/, '').replace(/题$/, '').replace(/^([单多])项选择$/, '$1选');
+  return name + '题' === types[type] ? '' : section;
+}
+
 function renderView() {
   stopAdvance();
   view = state.review || state.normal;
@@ -179,7 +185,7 @@ function renderView() {
   revealed = false;
   $('card').dataset.questionId = question.id;
   $('typeTag').textContent = types[question.type];
-  $('chapter').textContent = question.section;
+  $('chapter').textContent = chapterLabel(question);
   $('position').replaceChildren(element('strong', index + 1), ' / ' + list.length);
   $('position').title = '原卷第 ' + question.number + ' 题 · ' + question.id;
   $('prev').disabled = index === 0;
@@ -424,6 +430,11 @@ for (const mode of ['practice', 'study']) {
   };
 }
 $('review').onclick = () => switchReview(!state.review);
+$('resetBank').onclick = () => {
+  if (!window.confirm('重置「' + paper.meta.name + '」？\n本卷的答题记录、错题、筛选和草稿将被清除，并回到第 1 题。其他试卷不受影响。')) return;
+  state = progress.banks[paper.meta.key] = newBank();
+  navigate();
+};
 $('submitPaper').onclick = showSummary;
 $('redo').onclick = () => {
   $('summary').close();
@@ -458,16 +469,54 @@ $('card').onclick = event => {
   const option = event.target.closest('.choice');
   if (option) choose(Number(option.dataset.index));
 };
-$('card').onkeydown = event => {
-  if (event.key !== 'Enter' && event.key !== ' ') return;
-  const target = event.target;
-  const image = target.matches('.choice') && event.altKey && event.key === 'Enter'
-    ? target.querySelector('img') : target;
-  if (image?.matches('img')) {
-    event.preventDefault();
-    openImage(image);
+document.addEventListener('keydown', event => {
+  const { key } = event;
+  const focus = document.activeElement;
+  if (event.defaultPrevented || !question || $('question').hidden || $('workspace').hidden ||
+      $('workspace').inert || document.querySelector('dialog[open]') ||
+      focus.matches('select, input, textarea') || focus.isContentEditable) return;
+
+  const blocked = event.repeat || event.isComposing || event.keyCode === 229 ||
+    event.ctrlKey || event.metaKey || event.shiftKey;
+  if (blocked || event.altKey) {
+    if (key === 'Enter' && focus.matches('button')) event.preventDefault();
+    if (!blocked && key === 'Enter' && focus.matches('.choice')) {
+      const image = focus.querySelector('img');
+      if (image) openImage(image);
+    }
+    return;
   }
-};
+  if ((key === 'Enter' || key === ' ') && focus.matches('#card img')) {
+    event.preventDefault();
+    openImage(focus);
+    return;
+  }
+  if (key === 'ArrowLeft' || key === 'ArrowRight') {
+    const button = $(key === 'ArrowLeft' ? 'prev' : 'next');
+    if (button.disabled) return;
+    event.preventDefault();
+    $('card').focus({ preventScroll: true });
+    button.click();
+    return;
+  }
+  if (key === 'Enter') {
+    if (focus.matches('button:not(.choice)')) return;
+    const button = question.type === 'multi' ? $('confirm') : $('reveal');
+    if (!button.hidden) {
+      event.preventDefault();
+      button.click();
+    }
+    return;
+  }
+  if (!question.choices || !/^[a-f1-6]$/i.test(key)) return;
+  const i = /^[1-6]$/.test(key) ? Number(key) - 1
+    : question.choices.findIndex(option => option.label === key.toUpperCase());
+  const button = $('options').children[i];
+  if (!button || button.getAttribute('aria-disabled') === 'true') return;
+  event.preventDefault();
+  button.focus();
+  button.click();
+});
 $('confirm').onclick = () => {
   if (selected.length) grade(matchesAnswer(question, selected));
 };
