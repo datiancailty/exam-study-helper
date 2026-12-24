@@ -192,7 +192,7 @@ select {
 .choice.right { border-color: #42b788; color: var(--green); background: var(--green-soft); }
 .choice.wrong { border-color: #e77883; color: var(--red); background: var(--red-soft); }
 .choice[aria-pressed="true"] .letter { background: var(--accent); color: white; }
-.choice.right .letter { background: var(--green); }
+.choice.right .letter { background: var(--green); color: white; }
 .choice.wrong .letter { background: var(--red); }
 .answer-actions { display: flex; justify-content: center; gap: 12px; }
 .answer-actions button { min-width: 124px; margin: 24px 0 4px; padding-inline: 24px; font-size: 15px; }

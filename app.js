@@ -196,11 +196,30 @@ function renderView() {
   if (question.options?.length === 0) note = '选项见上图';
   else if (question.options && !question.excluded) {
     const labels = question.options.map(o => o.label);
-    if (new Set(labels).size !== labels.length) note = '原卷选项标号重复，按原标号判分。';
+    if (new Set(labels).size !== labels.length) {
+      note = progress.mode === 'study'
+        ? '原标答 ' + question.answer.join('、') + '，标号重复，无法确定具体选项。'
+        : '原卷选项标号重复，按原标号判分。';
+    } else if (progress.mode === 'study' && question.type === 'multi') {
+      note = orderedAnswerNote(question);
+    }
   }
   $('choiceNote').hidden = !note;
   $('choiceNote').textContent = note;
   renderAttempt();
+}
+
+function orderedAnswerNote({ id, answer }) {
+  if (id === '2017-B265' || id === 'atg-B1525') return '按空位顺序：' + answer.join(' → ');
+  if (id === 'atg-B2029') return 'FC：' + answer.slice(0, 5).join('、') + '　FO：' + answer.slice(5).join('、');
+  if (id === 'mechanical-B1008') return '原标答 ' + answer.join('、') + '，未注明两空如何分组。';
+  return '';
+}
+
+function isAnswerChoice(q, index) {
+  if (q.type === 'judge') return matchesAnswer(q, [index]);
+  const label = q.choices[index].label;
+  return q.answer.includes(label) && q.choices.filter(option => option.label === label).length === 1;
 }
 
 function renderAttempt() {
@@ -209,12 +228,15 @@ function renderAttempt() {
   const locked = studying || Boolean(q.excluded) || result !== null;
   const selfCheck = !q.choices && !locked;
   const multiple = q.type === 'multi';
+  const showAnswer = !q.excluded && (studying || result === false);
   for (const button of $('options').children) {
-    const chosen = selected.includes(Number(button.dataset.index));
+    const index = Number(button.dataset.index);
+    const chosen = selected.includes(index);
+    const right = showAnswer ? isAnswerChoice(q, index) : chosen && result === true;
     button.setAttribute('aria-disabled', locked);
     button.setAttribute('aria-pressed', chosen);
-    button.classList.toggle('right', chosen && result === true);
-    button.classList.toggle('wrong', chosen && result === false);
+    button.classList.toggle('right', right);
+    button.classList.toggle('wrong', chosen && result === false && !right);
   }
   $('confirm').hidden = !multiple || locked;
   $('confirm').disabled = !selected.length;
@@ -239,7 +261,7 @@ function renderAttempt() {
       feedback.className = result ? 'success' : 'failure';
       feedback.append(element('strong', result ? '回答正确' : '回答错误'));
     }
-    if (q.choices && (studying || result !== null)) {
+    if (q.choices && result !== null) {
       feedback.append(element('span', '标准答案　' + q.answer.join('、')));
     }
   }
