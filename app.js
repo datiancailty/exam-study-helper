@@ -491,7 +491,7 @@ const searchDialog = $('searchDialog');
 const searchInput = $('searchInput');
 const searchIndex = new Map();
 const searchPageSize = 50;
-let search, searchText = '';
+let search, searchText = '', searchBank = '', searchType = '';
 
 function indexPaper({ meta, questions }) {
   if (searchIndex.has(meta.key)) return;
@@ -512,8 +512,9 @@ function parseSearch(text) {
 function findQuestions(groups, terms) {
   const direct = [], other = [];
   // 始终按清单和原始题序遍历，不受试卷加载顺序和练习乱序影响。
-  for (const bank of banks) {
+  for (const bank of search.scope) {
     for (const row of searchIndex.get(bank.key) ?? []) {
+      if (searchType && row.q.type !== searchType) continue;
       if (!groups.every(group => group.some(word => row.text.includes(word)))) continue;
       const bucket = terms.some(word => row.stem.includes(word)) ? direct : other;
       bucket.push(row);
@@ -581,16 +582,19 @@ function renderSearch(reset = false) {
   $('searchCount').hidden = !terms.length;
   $('searchEmpty').hidden = search.matches.length > 0;
   $('searchEmpty').textContent = !terms.length ? '输入关键词开始搜索' :
-    searchIndex.size < banks.length ? '已加载的试卷中暂无匹配题目' : '未找到相关题目，试试其他关键词';
+    search.loaded < search.scope.length ? '已加载的试卷中暂无匹配题目' : '当前筛选条件下未找到相关题目';
   appendSearchResults(count);
   if (reset) searchDialog.scrollTop = $('searchBody').scrollTop = 0;
 }
 
 function renderSearchStatus() {
   const failures = [];
-  for (const bank of banks) {
-    if (cache.has(bank.key)) indexPaper(cache.get(bank.key));
-    else if (search.failed.has(bank)) {
+  search.loaded = 0;
+  for (const bank of search.scope) {
+    if (cache.has(bank.key)) {
+      indexPaper(cache.get(bank.key));
+      search.loaded++;
+    } else if (search.failed.has(bank)) {
       const row = element('div', bank.name + ' 加载失败');
       const retry = element('button', '重试', 'text-button');
       retry.setAttribute('aria-label', '重试加载' + bank.name);
@@ -600,35 +604,51 @@ function renderSearchStatus() {
     }
   }
   $('searchFailures').replaceChildren(...failures);
-  $('searchProgress').textContent = '已加载 ' + searchIndex.size + ' / ' + banks.length + ' 卷';
+  $('searchProgress').textContent = '已加载 ' + search.loaded + ' / ' + search.scope.length + ' 卷';
 }
 
 async function loadSearchPaper(bank, session) {
+  session.loading.add(bank);
   if (session.failed.delete(bank)) renderSearchStatus();
   try {
     await loadPaper(bank.key);
   } catch {
     session.failed.add(bank);
   }
-  if (session !== search || !searchDialog.open) return;
+  session.loading.delete(bank);
+  if (session !== search || !searchDialog.open || !session.scope.includes(bank)) return;
   renderSearchStatus();
   if (!session.composing && !session.timer) renderSearch();
+}
+
+function resetSearch() {
+  clearTimeout(search.timer);
+  search.timer = null;
+  renderSearch(true);
+}
+
+function updateSearchScope() {
+  search.scope = banks.filter(bank => !searchBank || bank.key === searchBank);
+  renderSearchStatus();
+  resetSearch();
+  // 切换范围时复用本次弹窗已在等待的请求，避免同一卷回包重复刷新结果。
+  for (const bank of search.scope) {
+    if (!cache.has(bank.key) && !search.loading.has(bank)) loadSearchPaper(bank, search);
+  }
 }
 
 function openSearch() {
   if ($('searchToggle').disabled || $('workspace').hidden || $('workspace').inert ||
       document.querySelector('dialog[open]')) return;
   pauseReview();
-  search = { failed: new Set(), composing: false, timer: null };
+  search = { failed: new Set(), loading: new Set(), composing: false, timer: null };
   searchInput.value = searchText;
   $('searchClear').hidden = !searchText;
+  setChoices($('searchBank'), [['', '全部题库（' + banks.length + ' 卷）'],
+    ...banks.map(b => [b.key, b.name + (b.key === paper.meta.key ? '（当前）' : '')])], searchBank);
   searchDialog.showModal();
   searchInput.focus();
-  renderSearchStatus();
-  renderSearch(true);
-  for (const bank of banks) {
-    if (!cache.has(bank.key)) loadSearchPaper(bank, search);
-  }
+  updateSearchScope();
 }
 
 function queueSearch(event) {
@@ -653,6 +673,17 @@ function onBackdrop(event) {
 }
 
 $('searchToggle').onclick = openSearch;
+$('searchBank').onchange = () => {
+  searchBank = $('searchBank').value;
+  updateSearchScope();
+};
+$('searchTypes').onclick = event => {
+  const button = event.target.closest('button');
+  if (!button) return;
+  searchType = button.value;
+  for (const choice of $('searchTypes').children) choice.setAttribute('aria-pressed', choice === button);
+  resetSearch();
+};
 searchInput.addEventListener('compositionstart', () => {
   search.composing = true;
   clearTimeout(search.timer);
@@ -663,12 +694,10 @@ searchInput.addEventListener('compositionend', event => {
 });
 searchInput.oninput = queueSearch;
 $('searchClear').onclick = () => {
-  clearTimeout(search.timer);
-  search.timer = null;
   searchText = searchInput.value = '';
   $('searchClear').hidden = true;
   searchInput.focus();
-  renderSearch(true);
+  resetSearch();
 };
 $('searchMore').onclick = event => {
   const first = search.shown;

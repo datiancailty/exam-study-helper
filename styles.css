@@ -351,9 +351,26 @@ dialog::backdrop { background: #111d3e88; }
   color: var(--ink);
 }
 #searchClear { flex: none; padding-inline: 10px; color: var(--accent); }
+.search-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 10px; }
+.search-filters .picker { flex: 1 1 350px; }
+#searchBank { height: 36px; padding-inline: 10px 32px; border-radius: 9px; font-size: 14px; }
+#searchTypes { display: flex; flex-wrap: wrap; min-width: 0; gap: 4px; }
+#searchTypes button {
+  min-height: 36px;
+  padding: 5px 8px;
+  border-radius: 9px;
+  color: #465571;
+  white-space: nowrap;
+}
+#searchTypes button[aria-pressed="true"] {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-color: #c9d2fa;
+  font-weight: 600;
+}
 #searchHint, #searchCount { margin-top: 8px; }
 #searchCount { color: var(--accent); font-weight: 500; }
-#searchBody { overflow-y: auto; overscroll-behavior: contain; }
+#searchBody { min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
 #searchFailures > div {
   display: flex;
   align-items: center;
@@ -418,7 +435,7 @@ dialog::backdrop { background: #111d3e88; }
   select:hover, .secondary:hover:not(:disabled), .choice[aria-disabled="false"]:hover,
   #numbers button:hover { border-color: #8495ed; }
   .text-button:hover, .close:hover, .modes button:hover { color: var(--accent); }
-  .search-result:hover { background: #f7f8ff; }
+  #searchTypes button[aria-pressed="false"]:hover, .search-result:hover { background: #f7f8ff; }
   .choice[aria-pressed="false"][aria-disabled="false"]:hover { background: #f8f9ff; }
 }
 @media (max-width: 1100px) {
@@ -517,6 +534,8 @@ dialog::backdrop { background: #111d3e88; }
   .search-head { padding-block: 8px 12px; }
   .search-head .dialog-title { margin-bottom: 6px; gap: 8px; }
   #searchTitle { font-size: 18px; }
+  #searchTypes { width: 100%; }
+  #searchTypes button { flex: 1 0 auto; padding-inline: 5px; }
   .search-meta { font-size: 12px; gap: 7px; }
   .search-result { padding-block: 13px; }
   .results, .results thead { font-size: 12px; }
@@ -525,6 +544,7 @@ dialog::backdrop { background: #111d3e88; }
 }
 @media (max-width: 440px) {
   .modes button { padding-inline: 10px; }
+  #searchBank { font-size: 13px; }
 }
 @media (max-width: 370px) {
   .wrap { width: calc(100% - 20px); }
@@ -534,13 +554,14 @@ dialog::backdrop { background: #111d3e88; }
   .transfer { gap: 8px; }
   .transfer button { gap: 3px; }
   .transfer svg { width: 16px; height: 16px; }
+  #searchTypes button { flex-basis: 28%; }
   #searchHint { font-size: 12px; text-wrap: balance; }
   .modes svg { display: none; }
   .modes button, .paper-actions button { padding-inline: 8px; }
   .question-card { padding-inline: 13px; }
   #numbers { gap: 5px; }
 }
-@media (max-height: 420px) {
+@media (max-height: 480px) {
   #searchDialog[open] { display: block; max-height: 94dvh; margin-top: 3dvh; overflow-y: auto; }
   #searchBody { overflow: visible; }
 }
