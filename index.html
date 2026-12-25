@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#f5f7fb">
   <meta name="description" content="七卷专业试题练习，支持分章刷题、背题和错题重练，进度保存在本机。">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'none'; object-src 'none'">
-  <title>刷题学习助手 · v2.0.3</title>
+  <title>刷题学习助手 · v2.0.4</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234255d9'/%3E%3Cpath d='m8 16 6 6L25 10' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="./styles.css">
   <script type="module" src="./app.js"></script>
@@ -26,6 +26,9 @@
         <select id="bank" aria-label="切换试卷" disabled><option>正在读取试卷清单</option></select>
       </label>
       <div class="transfer">
+        <button id="searchToggle" class="text-button" aria-haspopup="dialog" aria-controls="searchDialog" aria-keyshortcuts="/" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>搜题
+        </button>
         <button id="shortcutToggle" class="text-button" aria-expanded="false" aria-controls="shortcutPanel">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M6 9h.1M10 9h.1M14 9h.1M18 9h.1M6 12h.1M10 12h.1M14 12h.1M18 12h.1M8 15h8"/></svg>快捷键
         </button>
@@ -44,6 +47,7 @@
       <div><span><kbd>1</kbd> 答对了 · <kbd>2</kbd> 没记住</span><span>填空 / 简答展开答案后</span></div>
       <div><span><kbd>←</kbd> / <kbd>→</kbd></span><span>上一题 / 下一题</span></div>
       <div><span><kbd>Alt</kbd> + <kbd>Enter</kbd></span><span>放大带图选项配图</span></div>
+      <div><span><kbd>/</kbd></span><span>全七卷快搜</span></div>
     </div>
   </header>
 
@@ -156,6 +160,29 @@
       </div>
     </div>
   </main>
+
+  <dialog id="searchDialog" aria-labelledby="searchTitle">
+    <div class="search-head">
+      <div class="dialog-title">
+        <h2 id="searchTitle">全七卷快搜</h2>
+        <span id="searchProgress" role="status"></span>
+        <form method="dialog"><button aria-label="关闭快搜" class="close">×</button></form>
+      </div>
+      <div class="search-box">
+        <input id="searchInput" type="text" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false"
+          aria-label="搜题关键词" aria-describedby="searchHint" placeholder="搜索题干、选项、参考答案或章节" autofocus>
+        <button id="searchClear" class="text-button" hidden>清空</button>
+      </div>
+      <p id="searchHint">空格表示“且”，/ 表示“或”，如：干气密封/DGS 压差</p>
+      <p id="searchCount" role="status" hidden></p>
+    </div>
+    <div id="searchBody">
+      <div id="searchFailures"></div>
+      <p id="searchEmpty">输入关键词开始搜索</p>
+      <div id="searchResults"></div>
+      <button id="searchMore" class="secondary" hidden>加载更多</button>
+    </div>
+  </dialog>
 
   <dialog id="summary" aria-labelledby="summaryTitle">
     <div class="dialog-title">

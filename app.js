@@ -8,6 +8,7 @@ const $ = id => document.getElementById(id);
 const storageKey = 'exam-study-helper:v2';
 const pageSize = 30;
 const cache = new Map();
+const pendingPapers = new Map();
 const percent = new Intl.NumberFormat('zh-CN', { style: 'percent', maximumFractionDigits: 2 });
 
 let banks, progress, paper, state, view, list, index, question;
@@ -39,12 +40,16 @@ function pauseReview() {
   if (state.review && result === true) renderView();
 }
 
+function disableTransfer(disabled) {
+  $('searchToggle').disabled = $('import').disabled = $('export').disabled = disabled;
+}
+
 function setLoading(message, retry = false) {
   $('workspace').hidden = true;
   $('loading').hidden = false;
   $('loadText').textContent = message;
   $('retry').hidden = !retry;
-  $('import').disabled = $('export').disabled = true;
+  disableTransfer(true);
 }
 
 async function readData(file) {
@@ -57,13 +62,18 @@ async function readData(file) {
   }
 }
 
-async function loadPaper(key) {
-  if (!cache.has(key)) {
+function loadPaper(key) {
+  if (cache.has(key)) return Promise.resolve(cache.get(key));
+  if (!pendingPapers.has(key)) {
     const meta = banks.find(b => b.key === key);
-    const items = await readData(meta.file);
-    cache.set(key, preparePaper(meta, items));
+    const request = readData(meta.file).then(items => {
+      const data = preparePaper(meta, items);
+      cache.set(key, data);
+      return data;
+    }).finally(() => pendingPapers.delete(key));
+    pendingPapers.set(key, request);
   }
-  return cache.get(key);
+  return pendingPapers.get(key);
 }
 
 function setChoices(select, entries, value) {
@@ -95,7 +105,7 @@ async function start() {
   await switchBank(progress.currentBank, false);
 }
 
-async function switchBank(key, persist = true) {
+async function switchBank(key, persist = true, targetId) {
   stopAdvance();
   const request = ++requestId;
   setLoading('正在加载试卷');
@@ -117,20 +127,26 @@ async function switchBank(key, persist = true) {
       persist = false;
     }
   }
-  activate(data);
+  activate(data, targetId);
   if (persist) save();
 }
 
-function activate(data) {
+function activate(data, targetId) {
   paper = data;
   const key = paper.meta.key;
   progress.currentBank = $('bank').value = key;
   state = progress.banks[key] ??= newBank();
   $('loading').hidden = true;
   $('workspace').hidden = false;
-  $('import').disabled = $('export').disabled = false;
+  disableTransfer(false);
   $('sheetToggle').setAttribute('aria-expanded', 'false');
+  const target = paper.byId.get(targetId);
+  if (target) locateSearchResult(state, target);
   renderView();
+  if (target) {
+    $('card').focus({ preventScroll: true });
+    $('card').scrollIntoView({ block: 'start' });
+  }
 }
 
 function renderFilters() {
@@ -332,9 +348,25 @@ function reshuffle() {
   navigate(true);
 }
 
+function setViewQuestion(target, id) {
+  if (id !== target.id) target.draft = [];
+  target.id = id;
+}
+
+function locateSearchResult(bank, q) {
+  if (bank.review && bank.answers[q.id]?.correct !== false) bank.review = null;
+  const target = bank.review || bank.normal;
+  if (target.type && target.type !== q.type) target.type = '';
+  if (target.module && target.module !== q.group) {
+    target.module = target.section = '';
+  } else if (target.section && target.section !== q.section) {
+    target.section = '';
+  }
+  setViewQuestion(target, q.id);
+}
+
 function goTo(id) {
-  if (id !== view.id) view.draft = [];
-  view.id = id;
+  setViewQuestion(view, id);
   navigate();
 }
 
@@ -431,7 +463,8 @@ function exportProgress() {
 async function importProgress(file) {
   stopAdvance();
   $('workspace').inert = true;
-  $('bank').disabled = $('import').disabled = $('export').disabled = true;
+  $('bank').disabled = true;
+  disableTransfer(true);
   notice('正在校验进度文件');
   let data;
   try {
@@ -445,13 +478,212 @@ async function importProgress(file) {
     return;
   } finally {
     $('workspace').inert = false;
-    $('bank').disabled = $('import').disabled = $('export').disabled = false;
+    $('bank').disabled = false;
+    disableTransfer(false);
     $('progressFile').value = '';
   }
   progress = data;
   activate(cache.get(progress.currentBank));
   notice('进度已导入，已恢复上次的试卷和位置。');
 }
+
+const searchDialog = $('searchDialog');
+const searchInput = $('searchInput');
+const searchIndex = new Map();
+const searchPageSize = 50;
+let search, searchText = '';
+
+function indexPaper({ meta, questions }) {
+  if (searchIndex.has(meta.key)) return;
+  const rows = questions.map(q => {
+    const options = (q.options ?? []).map(o => o.text).join('\n');
+    const answer = [...(q.answer ?? []), q.referenceAnswer].filter(Boolean).join('\n');
+    const text = [q.stem, options, answer, q.section, q.group].join('\n').toLowerCase();
+    return { meta, q, options, answer, text, stem: q.stem.toLowerCase() };
+  });
+  searchIndex.set(meta.key, rows);
+}
+
+function parseSearch(text) {
+  return text.trim().toLowerCase().replace(/\s+/g, ' ').replace(/ ?\/ ?/g, '/')
+    .split(' ').map(group => group.split('/').filter(Boolean)).filter(group => group.length);
+}
+
+function findQuestions(groups, terms) {
+  const direct = [], other = [];
+  // 始终按清单和原始题序遍历，不受试卷加载顺序和练习乱序影响。
+  for (const bank of banks) {
+    for (const row of searchIndex.get(bank.key) ?? []) {
+      if (!groups.every(group => group.some(word => row.text.includes(word)))) continue;
+      const bucket = terms.some(word => row.stem.includes(word)) ? direct : other;
+      bucket.push(row);
+    }
+  }
+  return direct.concat(other);
+}
+
+function appendSnippet(button, text, pattern, label = '') {
+  const first = text.search(pattern);
+  if (label && first < 0) return false;
+  const line = element('span', label, label ? 'search-detail' : 'search-stem');
+  let cursor = Math.max(0, first - 24);
+  const end = cursor + 96;
+  if (cursor) line.append('…');
+  for (const match of text.matchAll(pattern)) {
+    if (match.index >= end) break;
+    line.append(text.slice(cursor, match.index), element('mark', match[0]));
+    cursor = match.index + match[0].length;
+  }
+  line.append(text.slice(cursor, end));
+  if (text.length > Math.max(cursor, end)) line.append('…');
+  button.append(line);
+  return first >= 0;
+}
+
+function searchResult({ meta, q, options, answer }, pattern) {
+  const button = element('button', undefined, 'search-result');
+  const info = element('span', undefined, 'search-meta');
+  info.append(element('span', types[q.type], 'search-type'), element('span', meta.name),
+    element('span', '原卷第 ' + q.number + ' 题'));
+  button.append(info);
+  const inStem = appendSnippet(button, q.stem, pattern);
+  const inOptions = appendSnippet(button, options, pattern, '选项：');
+  const inSection = appendSnippet(button, q.section, pattern, '章节：');
+  if (progress.mode === 'study') {
+    appendSnippet(button, answer, pattern, '参考答案：');
+  } else if (!inStem && !inOptions && !inSection) {
+    button.append(element('span', '命中：参考答案', 'search-detail'));
+  }
+  button.onclick = () => {
+    searchDialog.close();
+    switchBank(meta.key, true, q.id);
+  };
+  return button;
+}
+
+function appendSearchResults(count) {
+  const { matches, shown, pattern } = search;
+  const batch = matches.slice(shown, shown + count);
+  $('searchResults').append(...batch.map(row => searchResult(row, pattern)));
+  search.shown += batch.length;
+  $('searchCount').textContent = '共 ' + matches.length + ' 条 · 已显示 ' + search.shown + ' 条';
+  $('searchMore').hidden = search.shown === matches.length;
+}
+
+function renderSearch(reset = false) {
+  const groups = parseSearch(searchText);
+  const terms = [...new Set(groups.flat())].sort((a, b) => b.length - a.length);
+  const count = reset ? searchPageSize : Math.max(searchPageSize, search.shown);
+  search.shown = 0;
+  search.matches = terms.length ? findQuestions(groups, terms) : [];
+  search.pattern = new RegExp(terms.map(word => word.replace(/[.*+?^$(){}|[\]\\]/g, '\\$&')).join('|'), 'giu');
+  $('searchResults').replaceChildren();
+  $('searchCount').hidden = !terms.length;
+  $('searchEmpty').hidden = search.matches.length > 0;
+  $('searchEmpty').textContent = !terms.length ? '输入关键词开始搜索' :
+    searchIndex.size < banks.length ? '已加载的试卷中暂无匹配题目' : '未找到相关题目，试试其他关键词';
+  appendSearchResults(count);
+  if (reset) searchDialog.scrollTop = $('searchBody').scrollTop = 0;
+}
+
+function renderSearchStatus() {
+  const failures = [];
+  for (const bank of banks) {
+    if (cache.has(bank.key)) indexPaper(cache.get(bank.key));
+    else if (search.failed.has(bank)) {
+      const row = element('div', bank.name + ' 加载失败');
+      const retry = element('button', '重试', 'text-button');
+      retry.setAttribute('aria-label', '重试加载' + bank.name);
+      retry.onclick = () => loadSearchPaper(bank, search);
+      row.append(retry);
+      failures.push(row);
+    }
+  }
+  $('searchFailures').replaceChildren(...failures);
+  $('searchProgress').textContent = '已加载 ' + searchIndex.size + ' / ' + banks.length + ' 卷';
+}
+
+async function loadSearchPaper(bank, session) {
+  if (session.failed.delete(bank)) renderSearchStatus();
+  try {
+    await loadPaper(bank.key);
+  } catch {
+    session.failed.add(bank);
+  }
+  if (session !== search || !searchDialog.open) return;
+  renderSearchStatus();
+  if (!session.composing && !session.timer) renderSearch();
+}
+
+function openSearch() {
+  if ($('searchToggle').disabled || $('workspace').hidden || $('workspace').inert ||
+      document.querySelector('dialog[open]')) return;
+  pauseReview();
+  search = { failed: new Set(), composing: false, timer: null };
+  searchInput.value = searchText;
+  $('searchClear').hidden = !searchText;
+  searchDialog.showModal();
+  searchInput.focus();
+  renderSearchStatus();
+  renderSearch(true);
+  for (const bank of banks) {
+    if (!cache.has(bank.key)) loadSearchPaper(bank, search);
+  }
+}
+
+function queueSearch(event) {
+  if (!searchDialog.open) return;
+  const session = search;
+  clearTimeout(session.timer);
+  $('searchClear').hidden = !searchInput.value;
+  if (session.composing || event.isComposing) return;
+  searchText = searchInput.value;
+  session.timer = setTimeout(() => {
+    if (session !== search || !searchDialog.open) return;
+    session.timer = null;
+    renderSearch(true);
+  }, 150);
+}
+
+function onBackdrop(event) {
+  if (event.target !== searchDialog) return false;
+  const rect = searchDialog.getBoundingClientRect();
+  return event.clientX < rect.left || event.clientX > rect.right ||
+    event.clientY < rect.top || event.clientY > rect.bottom;
+}
+
+$('searchToggle').onclick = openSearch;
+searchInput.addEventListener('compositionstart', () => {
+  search.composing = true;
+  clearTimeout(search.timer);
+});
+searchInput.addEventListener('compositionend', event => {
+  search.composing = false;
+  queueSearch(event);
+});
+searchInput.oninput = queueSearch;
+$('searchClear').onclick = () => {
+  clearTimeout(search.timer);
+  search.timer = null;
+  searchText = searchInput.value = '';
+  $('searchClear').hidden = true;
+  searchInput.focus();
+  renderSearch(true);
+};
+$('searchMore').onclick = event => {
+  const first = search.shown;
+  appendSearchResults(searchPageSize);
+  if (event.detail === 0) $('searchResults').children[first]?.focus();
+};
+searchDialog.onpointerdown = event => { search.backdrop = onBackdrop(event); };
+searchDialog.onclick = event => {
+  if (search.backdrop && onBackdrop(event)) searchDialog.close();
+};
+searchDialog.onclose = () => {
+  if (searchDialog.open) return;
+  clearTimeout(search.timer);
+  $('searchResults').replaceChildren();
+};
 
 setChoices($('type'), [['', '全部题型'], ...Object.entries(types)], '');
 $('bank').onchange = () => switchBank($('bank').value);
@@ -532,11 +764,17 @@ document.addEventListener('keydown', event => {
     toggleShortcuts();
     return;
   }
-  if (!question || $('question').hidden || $('workspace').hidden || $('workspace').inert ||
+  if ($('workspace').hidden || $('workspace').inert ||
       focus.matches('select, input, textarea') || focus.isContentEditable) return;
 
   const blocked = event.repeat || event.isComposing || event.keyCode === 229 ||
     event.ctrlKey || event.metaKey || event.shiftKey;
+  if (key === '/' && !blocked && !event.altKey && !$('searchToggle').disabled) {
+    event.preventDefault();
+    openSearch();
+    return;
+  }
+  if (!question || $('question').hidden) return;
   if (blocked || event.altKey) {
     if (key === 'Enter' && focus.matches('button')) event.preventDefault();
     if (!blocked && key === 'Enter' && focus.matches('.choice')) {
