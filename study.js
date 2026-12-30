@@ -151,14 +151,20 @@ export function checkBank(state, paper) {
       throw new Error('乱序题号须完整且不重复，并且都属于本卷');
     }
   }
+  // 先按保存时的判分校验错题范围和草稿，整卷合法后再应用新答案。
+  const corrections = [];
   for (const [id, record] of Object.entries(state.answers)) {
     const q = paper.byId.get(id);
     const selected = record?.selected;
     if (!q || q.excluded || typeof record?.correct !== 'boolean' ||
         (q.choices
-          ? !validSelection(q, selected) || matchesAnswer(q, selected) !== record.correct
+          ? !validSelection(q, selected)
           : !Array.isArray(selected) || selected.length !== 0)) {
       throw new Error('答题记录与试题不符');
+    }
+    if (q.choices) {
+      const correct = matchesAnswer(q, selected);
+      if (correct !== record.correct) corrections.push([record, correct]);
     }
   }
   for (const view of [state.normal, ...(state.review === null ? [] : [state.review])]) {
@@ -177,6 +183,16 @@ export function checkBank(state, paper) {
         (current?.type !== 'multi' || current.excluded || !validSelection(current, view.draft) ||
          (view === state.normal && state.answers[view.id])))) {
       throw new Error('未提交的多选记录无效');
+    }
+  }
+  for (const [record, correct] of corrections) record.correct = correct;
+  if (corrections.length && state.review) {
+    const list = visibleQuestions(paper, state, state.review);
+    if (list.length && !list.some(q => q.id === state.review.id)) {
+      state.review.id = list[0].id;
+      state.review.draft = [];
+    } else if (!list.length && state.review.id !== null) {
+      state.review = null;
     }
   }
 }
